@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "updatedAt": "2026-12-12T20:37:52+02:00",
+  "updatedAt": "2026-12-12T20:41:03+02:00",
   "digitaf": [
     {
       "id": "digitaf-5480",
@@ -1611,48 +1611,48 @@
       "link": "https://www.karamel.co.il/%D7%A1%D7%95%D7%A4%D7%A8%D7%9C%D7%A0%D7%93.asp"
     },
     {
-      "id": "karamel-5180",
-      "title": "Gana - גנה חרוזים",
-      "summary": "פינה קסומה בגינת החרוזים, הממוקמת ברמת גן - תמצאו במקום מקומות ישיבה מוצלות ואוירה של שלווה",
-      "location": "חרוזים 24, רמת גן",
+      "id": "karamel-4958",
+      "title": "רשת בתי הקולנוע - סינמטק",
+      "summary": "בתי קולנוע מהותיקים בארץ - מפגש של תרבויות, קולנוע איכותי מהארץ ומחו\"ל אתם מוזמנים להגיע אלינו להנות מסרט לבחירתכם",
+      "location": "חיפה, ירושלים ותל אביב",
       "price": null,
       "startDate": null,
       "endDate": null,
-      "imageURL": "https://www.karamel.co.il/images/karamel.co.il/images/main/5180/Gana_-_%D7%92%D7%A0%D7%94_%D7%97%D7%A8%D7%95%D7%96%D7%99%D7%9D_-_%D7%A2%D7%92%D7%9C%D7%AA_%D7%A7%D7%A4%D7%94.webp",
-      "link": "https://www.karamel.co.il/Gana_-_%D7%92%D7%A0%D7%94_%D7%97%D7%A8%D7%95%D7%96%D7%99%D7%9D_-_%D7%A2%D7%92%D7%9C%D7%AA_%D7%A7%D7%A4%D7%94.asp"
+      "imageURL": "https://www.karamel.co.il/images/karamel.co.il/images/main/4958/%D7%A8%D7%A9%D7%AA_%D7%91%D7%AA%D7%99_%D7%94%D7%A7%D7%95%D7%9C%D7%A0%D7%95%D7%A2_-_%D7%A1%D7%99%D7%A0%D7%9E%D7%98%D7%A7_.webp",
+      "link": "https://www.karamel.co.il/%D7%A1%D7%99%D7%A0%D7%9E%D7%98%D7%A7.asp"
     },
     {
-      "id": "karamel-5181",
-      "title": "Gana - גנה וואלי קפה קרית אונו",
-      "summary": "הפנינה של קרית אונו, תמצאו את גנה שלנו שמציעה לכם, תפריט טעים וטרי, חוויה לזוגות, משפחות וסתם על הדרך.",
-      "location": "בצלאל גרינברג 1 קרית אונו",
+      "id": "karamel-3048",
+      "title": "נמל יפו",
+      "summary": "חוויה מרתק ומהנה מחכה לכם בנמל יפו היפייפה. בואו ליהנות מהטיילת, מהריחות הנפלאים, מאוויר הים הנעים ומרגעים נפלאים.",
+      "location": "יפו",
       "price": null,
       "startDate": null,
       "endDate": null,
-      "imageURL": "https://www.karamel.co.il/images/karamel.co.il/images/main/5181/Gana_-_%D7%92%D7%A0%D7%94_%D7%A7%D7%A4%D7%94_%D7%A7%D7%A8%D7%99%D7%AA_%D7%90%D7%95%D7%A0%D7%95.webp",
-      "link": "https://www.karamel.co.il/Gana_-_%D7%92%D7%A0%D7%94_%D7%A7%D7%A4%D7%94_%D7%A7%D7%A8%D7%99%D7%AA_%D7%90%D7%95%D7%A0%D7%95.asp"
+      "imageURL": "https://www.karamel.co.il/images/karamel.co.il/images/main/3048/%D7%A0%D7%9E%D7%9C_%D7%99%D7%A4%D7%95.webp",
+      "link": "https://www.karamel.co.il/%D7%A0%D7%9E%D7%9C_%D7%99%D7%A4%D7%95.asp"
     },
     {
-      "id": "karamel-4835",
-      "title": "פארק הירקון",
-      "summary": "הריאה הירוקה של תל אביב מזמינה אתכם לבילוי משפחתי מושלם עם שלל אטרקציות ופעילויות שיתאימו לכולם.",
-      "location": "פארק הירקון - גני יהושע, תל אביב",
+      "id": "karamel-2684",
+      "title": "מבצר אנטיפטרוס - הצצה אל ההיסטוריה",
+      "summary": "חוויה יוצאת דופן במבצר אנטיפטרוס שילוב של טבע מרהיב עם הצצה אל ההיסטוריה",
+      "location": "גן לאומי תל אפק",
       "price": null,
       "startDate": null,
       "endDate": null,
-      "imageURL": "https://www.karamel.co.il/images/karamel.co.il/images/main/4835/%D7%A4%D7%90%D7%A8%D7%A7_%D7%94%D7%99%D7%A8%D7%A7%D7%95%D7%9F.webp",
-      "link": "https://www.karamel.co.il/%D7%A4%D7%90%D7%A8%D7%A7_%D7%94%D7%99%D7%A8%D7%A7%D7%95%D7%9F.asp"
+      "imageURL": "https://www.karamel.co.il/images/karamel.co.il/images/main/2684/%D7%9E%D7%91%D7%A6%D7%A8_%D7%90%D7%A0%D7%98%D7%99%D7%A4%D7%98%D7%A8%D7%95%D7%A1.webp",
+      "link": "https://www.karamel.co.il/%D7%9E%D7%91%D7%A6%D7%A8_%D7%90%D7%A0%D7%98%D7%99%D7%A4%D7%98%D7%A8%D7%95%D7%A1.asp"
     },
     {
-      "id": "karamel-4520",
-      "title": "עין אביאל – מעיין נסתר ומיוחד",
-      "summary": "עין אביאל מזמין אתכם לטיול קסום עם כל המשפחה במעיין נסתר ומרענן, נדנדות תלויות ושפע של טבע.",
-      "location": "מושב אביאל",
+      "id": "karamel-4786",
+      "title": "פארק אריאל שרון",
+      "summary": "פארק אריאל שרון מזמין אתכם ליהנות עם כל המשפחה בחיק הטבע מבלי לעזוב את העיר.",
+      "location": "פארק אריאל שרון, מתחם ההר, תל אביב-יפו",
       "price": null,
       "startDate": null,
       "endDate": null,
-      "imageURL": "https://www.karamel.co.il/images/karamel.co.il/images/main/4520/%D7%98%D7%99%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%99%D7%A7.webp",
-      "link": "https://www.karamel.co.il/%D7%A2%D7%99%D7%9F_%D7%90%D7%91%D7%99%D7%90%D7%9C.asp"
+      "imageURL": "https://www.karamel.co.il/images/karamel.co.il/images/main/4786/%D7%A4%D7%90%D7%A8%D7%A7_%D7%90%D7%A8%D7%99%D7%90%D7%9C_%D7%A9%D7%A8%D7%95%D7%9F_.webp",
+      "link": "https://www.karamel.co.il/%D7%A4%D7%90%D7%A8%D7%A7_%D7%90%D7%A8%D7%99%D7%90%D7%9C_%D7%A9%D7%A8%D7%95%D7%9F.asp"
     }
   ]
 }
