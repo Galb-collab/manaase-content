@@ -1,0 +1,58 @@
+name: Daily content update
+
+on:
+  schedule:
+    - cron: "0 3 * * *" # 03:00 UTC = 05:00/06:00 Israel time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-content
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      # Each script keeps its previous file when it fails, so the other one
+      # can still be published; the last step marks the run as failed.
+      - name: Build app-content.json from the Google Sheet
+        id: content
+        continue-on-error: true
+        env:
+          RECIPES_CSV_URL: ${{ vars.RECIPES_CSV_URL }}
+          ACTIVITIES_CSV_URL: ${{ vars.ACTIVITIES_CSV_URL }}
+        run: python build_content.py
+
+      - name: Build feeds.json from Digitaf and Karamel
+        id: feeds
+        continue-on-error: true
+        run: python build_feeds.py
+
+      - name: Commit changed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for file in app-content.json feeds.json; do
+            if [ -f "$file" ]; then git add "$file"; fi
+          done
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Daily content update $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Report failures
+        if: steps.content.outcome == 'failure' || steps.feeds.outcome == 'failure'
+        run: |
+          echo "::error::content: ${{ steps.content.outcome }}, feeds: ${{ steps.feeds.outcome }} - see the logs above"
+          exit 1
