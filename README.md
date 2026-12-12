@@ -12,11 +12,15 @@
 ## הקמה (פעם אחת)
 
 1. **ריפו:** צרו ריפו **ציבורי** ב-GitHub בשם `manaase-content`, והעתיקו לשורש שלו את כל התוכן של התיקייה הזו, כולל `.github/workflows/daily.yml`.
-2. **פרסום הגיליון:** ב-Google Sheets בחרו קובץ ← שיתוף ← פרסום באינטרנט. פרסמו כל לשונית בנפרד (`מתכונים` ואחר כך `פעילויות`) בפורמט **CSV**, והעתיקו את שני הקישורים.
-3. **משתנים:** בריפו היכנסו ל-Settings ← Secrets and variables ← Actions ← לשונית **Variables**, וצרו שני משתנים:
-   - `RECIPES_CSV_URL`: הקישור של לשונית המתכונים
-   - `ACTIVITIES_CSV_URL`: הקישור של לשונית הפעילויות
-4. **הרצה ראשונה:** בלשונית Actions בחרו "Daily content update" ← Run workflow, וודאו שנוצרו `app-content.json` ו-`feeds.json`.
+2. **שיתוף הגיליון:** ב-Google Sheets לחצו "שיתוף" והגדירו "כל מי שיש לו את הקישור" כ**צופה**. שמות הלשוניות חייבים להיות בדיוק `מתכונים` ו-`פעילויות`.
+3. **משתנים:** בריפו היכנסו ל-Settings ← Secrets and variables ← Actions ← לשונית **Variables**, וצרו שני משתנים. כל קישור מוריד לשונית אחת כ-CSV לפי השם שלה. `SHEET_ID` הוא הקוד שמופיע בכתובת הגיליון, בין `/d/` ל-`/edit`:
+   - `RECIPES_CSV_URL`:
+     `https://docs.google.com/spreadsheets/d/SHEET_ID/gviz/tq?tqx=out:csv&sheet=%D7%9E%D7%AA%D7%9B%D7%95%D7%A0%D7%99%D7%9D`
+   - `ACTIVITIES_CSV_URL`:
+     `https://docs.google.com/spreadsheets/d/SHEET_ID/gviz/tq?tqx=out:csv&sheet=%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%99%D7%95%D7%AA`
+
+   (הסיומות המקודדות הן `מתכונים` ו-`פעילויות`. אם משנים שם של לשונית, צריך לעדכן גם את הקישור שלה.)
+4. **הרצה ראשונה:** בלשונית Actions בחרו "Daily content update" ← Run workflow. אחרי כחצי דקה ההרצה צריכה להיות ירוקה, ו-`app-content.json` ו-`feeds.json` מופיעים בשורש הריפו.
 5. **חיבור האפליקציה:** בקובץ `ContentFeed.swift` החליפו את `YOUR-GITHUB-USER` בשם המשתמש שלכם ב-GitHub, בשתי הכתובות (`url` ו-`feedsURL`).
 
 ## מבנה הגיליון
