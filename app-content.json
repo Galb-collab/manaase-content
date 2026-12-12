@@ -1,0 +1,6123 @@
+{
+  "formatVersion": 1,
+  "updatedAt": "2026-12-12T19:53:13+02:00",
+  "recipes": [
+    {
+      "name": "קסדייה מלאה עם תירס, תרד וגבינה",
+      "summary": "מקלות גזר ומלפפון בצד, ומים על השולחן.",
+      "minutes": 10,
+      "difficulty": "קל",
+      "emoji": "🌯",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "tortilla",
+        "cheese",
+        "mozzarella",
+        "corn",
+        "spinach"
+      ],
+      "ingredients": [
+        "2 טורטיות מקמח מלא",
+        "60 גרם גבינה צהובה או מוצרלה מגוררת עד 9% שומן",
+        "1/2 כוס תירס מבושל",
+        "חופן עלי תרד קצוצים (טרי או קפוא)"
+      ],
+      "steps": [
+        "מפזרים גבינה, תירס ותרד על חצי מכל טורטייה.",
+        "מקפלים ומחממים דקה מכל צד במחבת יבשה בלי שמן.",
+        "חותכים למשולשים."
+      ],
+      "serveWith": "מקלות גזר ומלפפון בצד, ומים על השולחן.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "פחמימה מלאה יחד עם חלבון מהגבינה מאטה את עליית הסוכר בדם ושומרת על שובע ארוך יותר.",
+      "tipKind": "science"
+    },
+    {
+      "name": "כדורי שיבולת שועל ובננה",
+      "summary": "לצד גביע יוגורט או כוס חלב, כדי להשלים חלבון.",
+      "minutes": 10,
+      "difficulty": "קל",
+      "emoji": "🍌",
+      "isExpress": true,
+      "servings": "12 כדורים · 4 מנות",
+      "mealType": "מתוקים",
+      "isGlutenFree": true,
+      "isAllergenFree": true,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "oats",
+        "banana"
+      ],
+      "ingredients": [
+        "1 בננה בשלה",
+        "1 כוס שיבולת שועל דקה (קוואקר, מסומנת ללא גלוטן)",
+        "1 כפית דבש (לא לילדים מתחת לגיל שנה)",
+        "1/2 כפית קינמון"
+      ],
+      "steps": [
+        "מועכים את הבננה בקערה ומוסיפים את שיבולת השועל.",
+        "מוסיפים דבש וקינמון ומערבבים לעיסה שנדבקת.",
+        "מגלגלים 12 כדורים ומצננים 10 דקות במקרר."
+      ],
+      "serveWith": "לצד גביע יוגורט או כוס חלב, כדי להשלים חלבון.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "ראפ ביצה מהיר",
+      "summary": "עגבניות שרי או פלפל חתוך בצד.",
+      "minutes": 8,
+      "difficulty": "קל",
+      "emoji": "🌯",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "egg",
+        "tortilla",
+        "yogurt",
+        "spinach"
+      ],
+      "ingredients": [
+        "2 ביצים",
+        "2 טורטיות מקמח מלא",
+        "2 כפות יוגורט טבעי",
+        "חופן עלים ירוקים",
+        "1 כפית שמן זית"
+      ],
+      "steps": [
+        "טורפים את הביצים ומטגנים חביתה דקה בכפית שמן זית.",
+        "מניחים על הטורטייה עם יוגורט ועלים ירוקים.",
+        "מגלגלים חזק וחותכים לשניים."
+      ],
+      "serveWith": "עגבניות שרי או פלפל חתוך בצד.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "ביצה מכילה כולין – רכיב שתומך בהתפתחות הזיכרון והריכוז אצל ילדים.",
+      "tipKind": "science"
+    },
+    {
+      "name": "מחית חומוס ולימון",
+      "summary": "3-4 מנות · בלי בישול",
+      "minutes": 7,
+      "difficulty": "קל",
+      "emoji": "🧆",
+      "isExpress": true,
+      "servings": "3-4 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": false,
+      "isAllergenFree": true,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "chickpeas",
+        "bread"
+      ],
+      "ingredients": [
+        "1 קופסת גרגירי חומוס מסוננים (240 גרם)",
+        "1 כף שמן זית",
+        "מיץ מ-1/2 לימון",
+        "קורט מלח וכמון",
+        "4 פרוסות לחם מקמח מלא"
+      ],
+      "steps": [
+        "מועכים את גרגירי החומוס במזלג לרסק גס.",
+        "מוסיפים שמן זית, לימון, מלח וכמון ומערבבים.",
+        "מורחים על הלחם וחותכים לאצבעות."
+      ],
+      "serveWith": "מקלות ירקות וביצה קשה להשלמת חלבון (הביצה תוסיף אלרגן).",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "ויטמין C מהלימון משפר את ספיגת הברזל הצמחי שבקטניות.",
+      "tipKind": "science"
+    },
+    {
+      "name": "פרפה יוגורט ותפוח",
+      "summary": "2 מנות · בלי בישול",
+      "minutes": 5,
+      "difficulty": "קל",
+      "emoji": "🍨",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "yogurt",
+        "apple",
+        "oats"
+      ],
+      "ingredients": [
+        "2 גביעי יוגורט טבעי עד 3% שומן",
+        "1 תפוח חתוך לקוביות",
+        "4 כפות שיבולת שועל דקה (קוואקר)",
+        "1/2 כפית קינמון"
+      ],
+      "steps": [
+        "חותכים את התפוח לקוביות קטנות.",
+        "משכבים בכוס יוגורט, תפוח ושיבולת שועל.",
+        "מסיימים בקינמון במקום סוכר."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "סירות מלפפון וטונה",
+      "summary": "לארוחה מלאה: פרוסת לחם מלא או כוס אורז בצד.",
+      "minutes": 8,
+      "difficulty": "קל",
+      "emoji": "🥒",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": true,
+      "isAllergenFree": false,
+      "isLowCarb": true,
+      "pantryKeys": [
+        "tuna",
+        "cucumber"
+      ],
+      "ingredients": [
+        "1 קופסת טונה במים, מסוננת",
+        "2 מלפפונים גדולים",
+        "1 כפית שמן זית",
+        "מיץ מ-1/4 לימון"
+      ],
+      "steps": [
+        "חוצים את המלפפונים לאורך ומגרדים את הגלעינים בכפית.",
+        "מערבבים את הטונה עם שמן זית ולימון.",
+        "ממלאים את הסירות ומגישים קר."
+      ],
+      "serveWith": "לארוחה מלאה: פרוסת לחם מלא או כוס אורז בצד.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "אצבעות בטטה בתנור",
+      "summary": "לצד ביצה קשה, טופו או חזה עוף – הבטטה לבדה אינה ארוחה שלמה.",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🍠",
+      "isExpress": false,
+      "servings": "4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": true,
+      "isAllergenFree": true,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "sweetpotato"
+      ],
+      "ingredients": [
+        "2 בטטות בינוניות עם הקליפה",
+        "1.5 כפות שמן זית",
+        "קורט מלח ופפריקה מתוקה"
+      ],
+      "steps": [
+        "חותכים את הבטטות לאצבעות דקות עם הקליפה.",
+        "מערבבים עם שמן זית, מלח ופפריקה.",
+        "אופים 20 דקות ב-200 מעלות עד שהקצוות פריכים."
+      ],
+      "serveWith": "לצד ביצה קשה, טופו או חזה עוף – הבטטה לבדה אינה ארוחה שלמה.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "הבטא-קרוטן הכתום שבבטטה נספג הרבה יותר טוב כשאופים אותו עם מעט שומן.",
+      "tipKind": "science"
+    },
+    {
+      "name": "פסטה ברוטב עגבניות טרי",
+      "summary": "סלט ירקות קצוץ בצד או קטניות ברוטב להשלמת חלבון.",
+      "minutes": 15,
+      "difficulty": "בינוני",
+      "emoji": "🍝",
+      "isExpress": false,
+      "servings": "3 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "pasta",
+        "tomato",
+        "cheese",
+        "mozzarella"
+      ],
+      "ingredients": [
+        "250 גרם פסטה (מכל סוג – מלאה או מקמחי קטניות ידרשו מעט יותר רוטב)",
+        "4 עגבניות בשלות קצוצות",
+        "1 שן שום",
+        "1 כף שמן זית",
+        "2 כפות גבינה צהובה או מוצרלה מגוררת",
+        "עלי בזיליקום"
+      ],
+      "steps": [
+        "מבשלים את הפסטה לפי ההוראות שעל האריזה.",
+        "מטגנים שום קצוץ ועגבניות בשמן זית 5 דקות.",
+        "מערבבים הכול ומפזרים גבינה ובזיליקום."
+      ],
+      "serveWith": "סלט ירקות קצוץ בצד או קטניות ברוטב להשלמת חלבון.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "טוסט אבוקדו וביצה",
+      "summary": "השומן החד בלתי רווי באבוקדו עוזר לגוף לספוג ויטמינים A, D ו-E מהארוחה.",
+      "minutes": 8,
+      "difficulty": "קל",
+      "emoji": "🥪",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "avocado",
+        "bread",
+        "egg"
+      ],
+      "ingredients": [
+        "1 אבוקדו בשל",
+        "2 פרוסות לחם מקמח מלא",
+        "2 ביצים קשות",
+        "מיץ מ-1/4 לימון",
+        "קורט מלח"
+      ],
+      "steps": [
+        "מועכים את האבוקדו עם לימון ומלח.",
+        "מורחים על פרוסות לחם מלא קלוי.",
+        "פורסים מעל ביצה קשה."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "השומן החד בלתי רווי באבוקדו עוזר לגוף לספוג ויטמינים A, D ו-E מהארוחה.",
+      "tipKind": "science"
+    },
+    {
+      "name": "סושי בננה וחמאת בוטנים",
+      "summary": "לא להגשה במסגרות חינוכיות בגלל אלרגיה לבוטנים.",
+      "minutes": 5,
+      "difficulty": "קל",
+      "emoji": "🌯",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "מתוקים",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "banana",
+        "peanutbutter",
+        "tortilla"
+      ],
+      "ingredients": [
+        "2 טורטיות מקמח מלא",
+        "2 כפות חמאת בוטנים ללא סוכר",
+        "2 בננות"
+      ],
+      "steps": [
+        "מורחים חמאת בוטנים על כל טורטייה.",
+        "מניחים בננה שלמה ומגלגלים חזק.",
+        "פורסים לגלילים בעובי סנטימטר."
+      ],
+      "serveWith": "לא להגשה במסגרות חינוכיות בגלל אלרגיה לבוטנים.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "קערת קוטג' וירקות",
+      "summary": "פרוסת לחם מלא או קרקר מדגנים מלאים.",
+      "minutes": 6,
+      "difficulty": "קל",
+      "emoji": "🥗",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": true,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "cottage",
+        "cucumber",
+        "tomato"
+      ],
+      "ingredients": [
+        "1 גביע קוטג' 5%",
+        "1 מלפפון",
+        "1 עגבנייה",
+        "1 כפית שמן זית",
+        "עירית קצוצה"
+      ],
+      "steps": [
+        "קוצצים מלפפון ועגבנייה לקוביות זעירות.",
+        "מערבבים עם הקוטג' וטיפת שמן זית.",
+        "מפזרים עירית ומגישים."
+      ],
+      "serveWith": "פרוסת לחם מלא או קרקר מדגנים מלאים.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "אורז, תירס ועדשים",
+      "summary": "גזר מגורר משחרר יותר בטא-קרוטן מגזר שלם, כי דפנות התא נפתחות בגירוד.",
+      "minutes": 15,
+      "difficulty": "בינוני",
+      "emoji": "🍚",
+      "isExpress": false,
+      "servings": "3 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": true,
+      "isAllergenFree": true,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "rice",
+        "corn",
+        "carrot",
+        "lentils"
+      ],
+      "ingredients": [
+        "2 כוסות אורז מבושל",
+        "1/2 כוס תירס",
+        "1 גזר מגורר",
+        "1 כוס עדשים מבושלות",
+        "1 כף שמן זית"
+      ],
+      "steps": [
+        "מחממים את האורז במחבת עם שמן זית.",
+        "מוסיפים תירס, גזר מגורר ועדשים.",
+        "מערבבים שתי דקות ומגישים חם."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "גזר מגורר משחרר יותר בטא-קרוטן מגזר שלם, כי דפנות התא נפתחות בגירוד.",
+      "tipKind": "science"
+    },
+    {
+      "name": "פנקייק בננה בלי קמח",
+      "summary": "יוגורט טבעי ופירות חתוכים במקום סילאן או ריבה.",
+      "minutes": 12,
+      "difficulty": "קל",
+      "emoji": "🥞",
+      "isExpress": true,
+      "servings": "8 יחידות · 3 מנות",
+      "mealType": "מתוקים",
+      "isGlutenFree": true,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "banana",
+        "egg",
+        "oats",
+        "milk"
+      ],
+      "ingredients": [
+        "2 בננות",
+        "2 ביצים",
+        "1/2 כוס שיבולת שועל דקה (קוואקר, מסומנת ללא גלוטן)",
+        "2 כפות חלב או משקה סויה",
+        "1 כפית שמן קנולה לטיגון"
+      ],
+      "steps": [
+        "טוחנים בננות, ביצים ושיבולת שועל בבלנדר.",
+        "מוסיפים חלב לבלילה נוזלית.",
+        "מטגנים עיגולים קטנים דקה מכל צד."
+      ],
+      "serveWith": "יוגורט טבעי ופירות חתוכים במקום סילאן או ריבה.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "טוסט מלא עם גבינה, עגבנייה ותרד",
+      "summary": "פרי חתוך בצד להשלמת הארוחה.",
+      "minutes": 7,
+      "difficulty": "קל",
+      "emoji": "🥪",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "bread",
+        "cheese",
+        "mozzarella",
+        "tomato",
+        "spinach"
+      ],
+      "ingredients": [
+        "4 פרוסות לחם מקמח מלא",
+        "2 פרוסות גבינה צהובה או מוצרלה עד 9% שומן",
+        "1 עגבנייה פרוסה",
+        "חופן עלי תרד (טרי או קפוא)"
+      ],
+      "steps": [
+        "מרכיבים כריך מגבינה, עגבנייה ותרד.",
+        "מחממים במחבת יבשה עם משקולת מעל, בלי חמאה.",
+        "חותכים באלכסון ומצננים דקה."
+      ],
+      "serveWith": "פרי חתוך בצד להשלמת הארוחה.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "שקשוקה עגבניות מהירה",
+      "summary": "לחם מקמח מלא לטבילה וסלט ירקות קצוץ.",
+      "minutes": 15,
+      "difficulty": "בינוני",
+      "emoji": "🍳",
+      "isExpress": false,
+      "servings": "2 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "tomato",
+        "egg",
+        "bread"
+      ],
+      "ingredients": [
+        "4 עגבניות קצוצות",
+        "2 ביצים",
+        "1 כף שמן זית",
+        "1/2 כפית פפריקה מתוקה וכמון",
+        "2 פרוסות לחם מלא"
+      ],
+      "steps": [
+        "מטגנים את העגבניות בשמן זית עם התבלינים 5 דקות.",
+        "שוברים פנימה את הביצים ומכסים 4 דקות.",
+        "מגישים ישר מהמחבת."
+      ],
+      "serveWith": "לחם מקמח מלא לטבילה וסלט ירקות קצוץ.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "בישול העגבנייה בשמן מעלה את זמינות הליקופן פי כמה לעומת עגבנייה נאה.",
+      "tipKind": "science"
+    },
+    {
+      "name": "לביבות תירס במחבת",
+      "summary": "מגישים לצד ירקות חתוכים או סלט – כך הארוחה שלמה.",
+      "minutes": 12,
+      "difficulty": "קל",
+      "emoji": "🥞",
+      "isExpress": true,
+      "servings": "10 לביבות · 3 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "corn",
+        "egg",
+        "cheese",
+        "mozzarella"
+      ],
+      "ingredients": [
+        "2 כוסות גרגירי תירס",
+        "2 ביצים",
+        "3 כפות קמח מלא",
+        "50 גרם גבינה צהובה או מוצרלה מגוררת",
+        "1 כף שמן זית לטיגון"
+      ],
+      "steps": [
+        "מערבבים תירס, ביצים, קמח וגבינה לבלילה סמיכה.",
+        "יוצקים כפות על מחבת חמה משומנת קלות.",
+        "הופכים אחרי דקה וחצי עד הזהבה."
+      ],
+      "serveWith": "מגישים לצד ירקות חתוכים או סלט – כך הארוחה שלמה.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "דייסת שיבולת שועל",
+      "summary": "לשדרוג הדייסה: מוסיפים לבלילה מעט תמצית וניל וכף חמאת בוטנים/שקדים טבעית (או מלמעלה), ואפשר גם כף קוטג' או יוגורט לתוספת חלבון.",
+      "minutes": 7,
+      "difficulty": "קל",
+      "emoji": "🥣",
+      "isExpress": true,
+      "servings": "1 מנה",
+      "mealType": "מתוקים",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "oats",
+        "milk",
+        "banana"
+      ],
+      "ingredients": [
+        "1/2 כוס שיבולת שועל דקה (קוואקר)",
+        "1 כוס חלב או משקה סויה ללא סוכר",
+        "1/2 בננה",
+        "1/2 כפית קינמון"
+      ],
+      "steps": [
+        "מבשלים את שיבולת השועל בחלב על אש נמוכה 5 דקות.",
+        "מועכים פנימה חצי בננה במקום סוכר.",
+        "מפזרים קינמון ומגישים חם."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "לשדרוג הדייסה: מוסיפים לבלילה מעט תמצית וניל וכף חמאת בוטנים/שקדים טבעית (או מלמעלה), ואפשר גם כף קוטג' או יוגורט לתוספת חלבון.",
+      "tipKind": "winning"
+    },
+    {
+      "name": "חומוס קלוי פריך",
+      "summary": "נשנוש לצד פרי או ירקות – לא תחליף לארוחה.",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🧆",
+      "isExpress": false,
+      "servings": "4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": true,
+      "isAllergenFree": true,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "chickpeas"
+      ],
+      "ingredients": [
+        "1 קופסת גרגירי חומוס מסוננים ומיובשים",
+        "1 כף שמן זית",
+        "1/2 כפית פפריקה",
+        "קורט מלח"
+      ],
+      "steps": [
+        "מייבשים היטב את הגרגירים במגבת.",
+        "מערבבים עם שמן ותבלינים ופורסים בתבנית.",
+        "אופים 20 דקות ב-200 מעלות עד פריכות."
+      ],
+      "serveWith": "נשנוש לצד פרי או ירקות – לא תחליף לארוחה.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "מקלות ירקות בטבילת יוגורט וטחינה",
+      "summary": "לצד פרוסת לחם מלא וביצה קשה לארוחה מלאה.",
+      "minutes": 6,
+      "difficulty": "קל",
+      "emoji": "🥣",
+      "isExpress": true,
+      "servings": "3 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": true,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "carrot",
+        "cucumber",
+        "pepper",
+        "yogurt",
+        "tahini"
+      ],
+      "ingredients": [
+        "4 גזרים",
+        "1 מלפפון",
+        "1 פלפל",
+        "1 גביע יוגורט טבעי",
+        "1 כף טחינה גולמית",
+        "מיץ מ-1/4 לימון"
+      ],
+      "steps": [
+        "חותכים את הירקות למקלות דקים.",
+        "מערבבים יוגורט, טחינה ולימון לטבילה.",
+        "מגישים בקערית משותפת."
+      ],
+      "serveWith": "לצד פרוסת לחם מלא וביצה קשה לארוחה מלאה.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "פנקייק בננה ושיבולת שועל",
+      "summary": "יוגורט טבעי ופירות טריים.",
+      "minutes": 10,
+      "difficulty": "קל",
+      "emoji": "🥞",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "מתוקים",
+      "isGlutenFree": true,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "banana",
+        "oats",
+        "egg"
+      ],
+      "ingredients": [
+        "1 בננה",
+        "1 ביצה",
+        "1/3 כוס שיבולת שועל דקה (קוואקר)",
+        "1 כפית שמן קנולה"
+      ],
+      "steps": [
+        "מועכים בננה ומערבבים עם ביצה ושיבולת שועל.",
+        "יוצקים כפות למחבת חמה.",
+        "הופכים אחרי דקה."
+      ],
+      "serveWith": "יוגורט טבעי ופירות טריים.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "פיצה טורטייה בשש דקות",
+      "summary": "כל ילד בוחר את התוספות שלו – כך גם ירקות חדשים נטעמים.",
+      "minutes": 8,
+      "difficulty": "קל",
+      "emoji": "🍕",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "tortilla",
+        "tomatopaste",
+        "cheese",
+        "mozzarella",
+        "pepper",
+        "olives"
+      ],
+      "ingredients": [
+        "2 טורטיות מקמח מלא",
+        "3 כפות רסק עגבניות",
+        "60 גרם גבינה צהובה או מוצרלה מגוררת",
+        "פלפל, זיתים וירקות לתוספות",
+        "אורגנו"
+      ],
+      "steps": [
+        "מורחים רסק עגבניות על הטורטיות.",
+        "מפזרים גבינה וירקות חתוכים.",
+        "אופים 6 דקות ב-200 מעלות עד שהגבינה נמסה."
+      ],
+      "serveWith": "כל ילד בוחר את התוספות שלו – כך גם ירקות חדשים נטעמים.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "טבעות תפוח וחמאת אגוזים",
+      "summary": "2 מנות · מתוק",
+      "minutes": 5,
+      "difficulty": "קל",
+      "emoji": "🍎",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "מתוקים",
+      "isGlutenFree": true,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "apple",
+        "peanutbutter"
+      ],
+      "ingredients": [
+        "1 תפוח עץ פרוס לטבעות",
+        "2 כפות חמאת בוטנים או שקדים טבעית"
+      ],
+      "steps": [
+        "פורסים את התפוח לטבעות ומוציאים את הליבה.",
+        "מורחים שכבת חמאת בוטנים/שקדים דקה על כל פרוסת תפוח."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "חביתת גבינה וירק",
+      "summary": "לצד ירקות חתוכים; להוספת פחמימה – פרוסת לחם מלא.",
+      "minutes": 8,
+      "difficulty": "קל",
+      "emoji": "🍳",
+      "isExpress": true,
+      "servings": "1 מנה",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": true,
+      "isAllergenFree": false,
+      "isLowCarb": true,
+      "pantryKeys": [
+        "egg",
+        "whitecheese",
+        "spinach"
+      ],
+      "ingredients": [
+        "2 ביצים",
+        "1 כף גבינה לבנה 5%",
+        "חופן עלי תרד (טרי או קפוא)",
+        "1 כפית שמן זית"
+      ],
+      "steps": [
+        "טורפים ביצים עם הגבינה.",
+        "מוסיפים תרד קצוץ.",
+        "מטגנים במחבת 2 דקות מכל צד."
+      ],
+      "serveWith": "לצד ירקות חתוכים; להוספת פחמימה – פרוסת לחם מלא.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "שייק יוגורט, בננה ותפוח",
+      "summary": "2 מנות · בלי בישול",
+      "minutes": 5,
+      "difficulty": "קל",
+      "emoji": "🥤",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": true,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "yogurt",
+        "banana",
+        "apple",
+        "oats",
+        "nuts",
+        "avocado"
+      ],
+      "ingredients": [
+        "1 גביע יוגורט",
+        "1 בננה",
+        "1 תפוח עץ",
+        "2 כפות שיבולת שועל דקה (קוואקר)",
+        "1 כף ממרח שקדים טבעי או כף אבוקדו",
+        "1/2 כוס מים קרים"
+      ],
+      "steps": [
+        "חותכים את הפירות.",
+        "טוחנים הכול עם היוגורט והמים.",
+        "מגישים מיד בכוס."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "ראפ חומוס וירקות",
+      "summary": "2 מנות · בלי בישול",
+      "minutes": 7,
+      "difficulty": "קל",
+      "emoji": "🌯",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "chickpeas",
+        "tortilla",
+        "cucumber",
+        "pepper",
+        "tahini"
+      ],
+      "ingredients": [
+        "2 טורטיות מקמח מלא",
+        "6 כפות ממרח חומוס",
+        "1 מלפפון",
+        "1/2 פלפל",
+        "1 כף טחינה גולמית"
+      ],
+      "steps": [
+        "מורחים חומוס על הטורטייה.",
+        "מסדרים רצועות ירקות ומטפטפים טחינה.",
+        "מגלגלים וחותכים לשניים."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "סלט תירס ואבוקדו",
+      "summary": "מגישים עם פרוסת לחם מקמח מלא וביצה קשה – כך זו ארוחה ולא רק תוספת.",
+      "minutes": 8,
+      "difficulty": "קל",
+      "emoji": "🥗",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": true,
+      "isAllergenFree": true,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "corn",
+        "avocado",
+        "tomato"
+      ],
+      "ingredients": [
+        "1 כוס תירס",
+        "1 אבוקדו בקוביות",
+        "2 עגבניות",
+        "מיץ מ-1/2 לימון",
+        "1 כף שמן זית"
+      ],
+      "steps": [
+        "חותכים אבוקדו ועגבניות לקוביות.",
+        "מוסיפים תירס, לימון ושמן זית.",
+        "מערבבים בעדינות ומגישים."
+      ],
+      "serveWith": "מגישים עם פרוסת לחם מקמח מלא וביצה קשה – כך זו ארוחה ולא רק תוספת.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "פסטה עם ברוקולי ותירס",
+      "summary": "אפשר להגיש כארוחה מפורקת: פסטה בצד, ירק בצד וגבינה בקערית. ללא הגבינה המתכון פרווה ומתאים לארוחת בשר.",
+      "minutes": 15,
+      "difficulty": "בינוני",
+      "emoji": "🍝",
+      "isExpress": false,
+      "servings": "3 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "pasta",
+        "broccoli",
+        "corn",
+        "cheese",
+        "mozzarella"
+      ],
+      "ingredients": [
+        "250 גרם פסטה (מכל סוג)",
+        "2 כוסות פרחי ברוקולי (או כל ירק אחר: אפונה, קישוא, שעועית ירוקה – גם קפואים)",
+        "1/2 כוס תירס",
+        "3 כפות גבינה צהובה או מוצרלה מגוררת (אופציונלי – ניתן להשמיט)",
+        "1 כף שמן זית"
+      ],
+      "steps": [
+        "מבשלים פסטה ומוסיפים את הירק ל-4 הדקות האחרונות.",
+        "מסננים ומערבבים עם שמן זית ותירס.",
+        "מי שרוצה – מפזר גבינה צהובה או מוצרלה מגוררת. אפשר גם בלי ירק בכלל, לצד שניצל וסלט."
+      ],
+      "serveWith": "אפשר להגיש כארוחה מפורקת: פסטה בצד, ירק בצד וגבינה בקערית. ללא הגבינה המתכון פרווה ומתאים לארוחת בשר.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "טוסט בטטה",
+      "summary": "2 מנות · ארוחה מבושלת",
+      "minutes": 18,
+      "difficulty": "בינוני",
+      "emoji": "🥪",
+      "isExpress": false,
+      "servings": "2 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": true,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "sweetpotato",
+        "avocado",
+        "egg"
+      ],
+      "ingredients": [
+        "1 בטטה פרוסה לאורך בעובי 1 ס\"מ",
+        "1/2 אבוקדו",
+        "2 ביצים קשות",
+        "קורט מלח"
+      ],
+      "steps": [
+        "אופים פרוסות בטטה 15 דקות ב-200 מעלות.",
+        "מועכים אבוקדו ומורחים מעל.",
+        "מסדרים פרוסות ביצה קשה."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "שיבולת שועל קרה (Overnight oats)",
+      "summary": "מכינים שלוש צנצנות בערב אחד – ארוחת בוקר מוכנה לשלושה ימים.",
+      "minutes": 5,
+      "difficulty": "קל",
+      "emoji": "🍪",
+      "isExpress": true,
+      "servings": "1 מנה",
+      "mealType": "מתוקים",
+      "isGlutenFree": true,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "oats",
+        "milk",
+        "banana",
+        "berries"
+      ],
+      "ingredients": [
+        "1/2 כוס שיבולת שועל דקה (קוואקר)",
+        "3/4 כוס חלב או משקה סויה",
+        "1/2 בננה",
+        "חופן פירות יער (טריים או קפואים)"
+      ],
+      "steps": [
+        "מערבבים שיבולת שועל וחלב בצנצנת.",
+        "מוסיפים בננה מעוכה ופירות יער.",
+        "סוגרים ומקררים לילה שלם."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "מכינים שלוש צנצנות בערב אחד – ארוחת בוקר מוכנה לשלושה ימים.",
+      "tipKind": "winning"
+    },
+    {
+      "name": "מאפינס ביצים וירקות",
+      "summary": "לצד סלט או פרוסת לחם מלא.",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🍳",
+      "isExpress": false,
+      "servings": "12 מאפינס · 4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": true,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "egg",
+        "pepper",
+        "spinach",
+        "cheese",
+        "mozzarella"
+      ],
+      "ingredients": [
+        "6 ביצים",
+        "1 פלפל קצוץ",
+        "חופן תרד קצוץ",
+        "50 גרם גבינה צהובה או מוצרלה מגוררת",
+        "קורט מלח ופלפל"
+      ],
+      "steps": [
+        "טורפים ביצים עם הירקות הקצוצים והגבינה.",
+        "יוצקים לתבנית מאפינס משומנת עד 3/4 גובה.",
+        "אופים 18 דקות ב-180 מעלות עד התייצבות."
+      ],
+      "serveWith": "לצד סלט או פרוסת לחם מלא.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "מקפיאים כבר ביום ההכנה: מצננים לגמרי, אורזים בשקית אטומה ומכניסים למקפיא באותו היום (לא אחרי יומיים במקרר). מפשירים בלילה שלפני במקרר, ומחממים בוקר אחרי 8 דקות בתנור או 30 שניות במיקרוגל – לא מפשירים בטמפרטורת החדר.",
+      "tipKind": "winning"
+    },
+    {
+      "name": "מרק עדשים כתום מהיר",
+      "summary": "פרוסת לחם מלא בצד.",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🍲",
+      "isExpress": false,
+      "servings": "4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": true,
+      "isAllergenFree": true,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "lentils",
+        "orangelentils",
+        "carrot",
+        "sweetpotato"
+      ],
+      "ingredients": [
+        "1 כוס עדשים כתומות",
+        "2 גזרים",
+        "1 בטטה",
+        "1 בצל",
+        "1 כף שמן זית",
+        "5 כוסות מים",
+        "1/2 כפית כורכום"
+      ],
+      "steps": [
+        "מטגנים בצל, גזר ובטטה בשמן זית 5 דקות.",
+        "מוסיפים עדשים, מים וכורכום ומבשלים 18 דקות.",
+        "טוחנים לקרם ומתקנים תיבול."
+      ],
+      "serveWith": "פרוסת לחם מלא בצד.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "קערת קינואה, ירקות וטחינה",
+      "summary": "2 מנות · ארוחה מבושלת",
+      "minutes": 20,
+      "difficulty": "בינוני",
+      "emoji": "🥣",
+      "isExpress": false,
+      "servings": "2 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": true,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "quinoa",
+        "cucumber",
+        "tomato",
+        "tahini"
+      ],
+      "ingredients": [
+        "1 כוס קינואה מבושלת",
+        "1 מלפפון",
+        "2 עגבניות",
+        "2 כפות טחינה גולמית",
+        "מיץ מ-1/2 לימון"
+      ],
+      "steps": [
+        "מבשלים קינואה ומצננים מעט.",
+        "קוצצים ירקות ומערבבים.",
+        "מדללים טחינה במים ולימון ויוצקים מעל."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "סלמון בתנור עם לימון",
+      "summary": "אורז או קינואה בצד.",
+      "minutes": 20,
+      "difficulty": "בינוני",
+      "emoji": "🍣",
+      "isExpress": false,
+      "servings": "2 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": true,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "salmon",
+        "broccoli"
+      ],
+      "ingredients": [
+        "2 פילה סלמון (150 גרם כל אחד)",
+        "1 כף שמן זית",
+        "1/2 לימון פרוס",
+        "2 כוסות פרחי ברוקולי (טרי או קפוא)"
+      ],
+      "steps": [
+        "מניחים סלמון וברוקולי בתבנית עם שמן זית ומלח.",
+        "מסדרים פרוסות לימון מעל.",
+        "אופים 15 דקות ב-200 מעלות."
+      ],
+      "serveWith": "אורז או קינואה בצד.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "נאגטס ברוקולי אפויים",
+      "summary": "עם טבילת יוגורט וירקות חתוכים.",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "🧆",
+      "isExpress": false,
+      "servings": "12 יחידות · 3 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "broccoli",
+        "egg",
+        "cheese",
+        "mozzarella",
+        "oats"
+      ],
+      "ingredients": [
+        "3 כוסות ברוקולי מבושל וקצוץ (טרי או קפוא)",
+        "2 ביצים",
+        "1/2 כוס שיבולת שועל דקה (קוואקר) – טחונה או רגילה",
+        "50 גרם גבינה צהובה או מוצרלה מגוררת"
+      ],
+      "steps": [
+        "מועכים ברוקולי ומערבבים עם ביצים, שיבולת שועל וגבינה.",
+        "מעצבים נאגטס ומסדרים על נייר אפייה.",
+        "אופים 20 דקות ב-190 מעלות, הופכים באמצע."
+      ],
+      "serveWith": "עם טבילת יוגורט וירקות חתוכים.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "טוסט טחינה ובננה",
+      "summary": "2 מנות · מתוק",
+      "minutes": 5,
+      "difficulty": "קל",
+      "emoji": "🥪",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "מתוקים",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "bread",
+        "tahini",
+        "banana"
+      ],
+      "ingredients": [
+        "2 פרוסות לחם מלא",
+        "2 כפות טחינה גולמית",
+        "1 בננה פרוסה",
+        "קורט קינמון"
+      ],
+      "steps": [
+        "קולים את פרוסות הלחם בטוסטר או במצנם.",
+        "מורחים טחינה על הטוסט החם.",
+        "מסדרים פרוסות בננה ומפזרים קינמון."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "סירות פלפל בגבינה לבנה",
+      "summary": "פרוסת לחם מלא או קרקר מלא להשלמת פחמימה.",
+      "minutes": 6,
+      "difficulty": "קל",
+      "emoji": "🫑",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": true,
+      "isAllergenFree": false,
+      "isLowCarb": true,
+      "pantryKeys": [
+        "pepper",
+        "whitecheese"
+      ],
+      "ingredients": [
+        "2 פלפלים חתוכים לרצועות רחבות",
+        "5 כפות גבינה לבנה 5%",
+        "עשבי תיבול קצוצים"
+      ],
+      "steps": [
+        "חותכים פלפל לסירות.",
+        "ממלאים בגבינה לבנה.",
+        "מפזרים עשבי תיבול."
+      ],
+      "serveWith": "פרוסת לחם מלא או קרקר מלא להשלמת פחמימה.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "פסטה עדשים ברוטב עגבניות",
+      "summary": "3 מנות · ארוחה מבושלת",
+      "minutes": 18,
+      "difficulty": "בינוני",
+      "emoji": "🍝",
+      "isExpress": false,
+      "servings": "3 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": true,
+      "isAllergenFree": true,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "lentils",
+        "pasta",
+        "tomato"
+      ],
+      "ingredients": [
+        "250 גרם פסטת עדשים",
+        "3 עגבניות קצוצות",
+        "2 כפות רסק עגבניות",
+        "1 כף שמן זית",
+        "1 שן שום"
+      ],
+      "steps": [
+        "מבשלים פסטת עדשים לפי ההוראות.",
+        "מבשלים עגבניות, רסק ושום בשמן זית 8 דקות.",
+        "מערבבים ומגישים עם בזיליקום."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "שייק ירוק של גיבורים",
+      "summary": "2 מנות · בלי בישול",
+      "minutes": 5,
+      "difficulty": "קל",
+      "emoji": "🥤",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": true,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "spinach",
+        "banana",
+        "apple",
+        "milk"
+      ],
+      "ingredients": [
+        "חופן גדול עלי תרד",
+        "1 בננה",
+        "1 תפוח",
+        "1 כוס חלב או משקה סויה"
+      ],
+      "steps": [
+        "שמים הכול בבלנדר.",
+        "טוחנים דקה עד מרקם חלק.",
+        "מגישים קר עם קשית."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "ראפ סלמון וגבינה לבנה",
+      "summary": "2 מנות · בלי בישול",
+      "minutes": 8,
+      "difficulty": "קל",
+      "emoji": "🌯",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "salmon",
+        "whitecheese",
+        "tortilla",
+        "cucumber"
+      ],
+      "ingredients": [
+        "120 גרם סלמון מבושל או מעושן",
+        "3 כפות גבינה לבנה 5%",
+        "2 טורטיות מקמח מלא",
+        "1 מלפפון"
+      ],
+      "steps": [
+        "מורחים גבינה לבנה על הטורטייה.",
+        "מסדרים סלמון ורצועות מלפפון.",
+        "מגלגלים וחותכים לשניים."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "מאפינס קינואה וירקות",
+      "summary": "מקפיאים ביום ההכנה אחרי צינון מלא, ומפשירים במקרר בלילה שלפני – לא בטמפרטורת החדר.",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "🧁",
+      "isExpress": false,
+      "servings": "12 מאפינס · 4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": true,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "quinoa",
+        "egg",
+        "carrot",
+        "cheese",
+        "mozzarella"
+      ],
+      "ingredients": [
+        "2 כוסות קינואה מבושלת",
+        "3 ביצים",
+        "1 גזר מגורר",
+        "50 גרם גבינה צהובה או מוצרלה מגוררת",
+        "קורט מלח"
+      ],
+      "steps": [
+        "מערבבים את כל המרכיבים בקערה.",
+        "יוצקים לתבנית מאפינס משומנת.",
+        "אופים 22 דקות ב-180 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "מקפיאים ביום ההכנה אחרי צינון מלא, ומפשירים במקרר בלילה שלפני – לא בטמפרטורת החדר.",
+      "tipKind": "winning"
+    },
+    {
+      "name": "רוטב טחינה ורוד עם סלק",
+      "summary": "כשירקות מגיעים עם טבילה טעימה, ילדים טועמים מהם הרבה יותר – בלי לחץ ובלי שכנועים.",
+      "minutes": 7,
+      "difficulty": "קל",
+      "emoji": "🥣",
+      "isExpress": true,
+      "servings": "4 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": true,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "tahini",
+        "carrot",
+        "pepper"
+      ],
+      "ingredients": [
+        "4 כפות טחינה גולמית",
+        "1/2 כוס מים קרים",
+        "מיץ מ-1/2 לימון",
+        "1/2 סלק מבושל או 2 כפות רסק סלק",
+        "ירקות חתוכים"
+      ],
+      "steps": [
+        "טוחנים טחינה, מים, לימון וסלק לרסק ורוד וחלק.",
+        "חותכים גזר ופלפל למקלות.",
+        "מגישים בקערית משותפת באמצע השולחן."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "כשירקות מגיעים עם טבילה טעימה, ילדים טועמים מהם הרבה יותר – בלי לחץ ובלי שכנועים.",
+      "tipKind": "science"
+    },
+    {
+      "name": "טורטיית תירס",
+      "summary": "הקרירה המלאה היא הסוד: כשהגבינה מתייצבת, הטורטיה מתקפלת בלי להישבר.",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🌯",
+      "isExpress": false,
+      "servings": "3-4 טורטיות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": true,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "corn",
+        "cheese",
+        "mozzarella"
+      ],
+      "ingredients": [
+        "200 גרם גרגירי תירס (משימורים או קפוא)",
+        "100 גרם מוצרלה או גבינה צהובה מגוררת",
+        "למילוי: גבינת שמנת, ביצת עין, עגבנייה ובצל ירוק",
+        "כוס או קערה בגודל הטורטיה הרצויה"
+      ],
+      "steps": [
+        "מסננים את התירס היטב מהמים ומניחים על תבנית מרופדת בנייר אפייה במשטח אחיד.",
+        "מניחים כוס או קערה על התירס, מסובבים ויוצרים עיגולים – את הגרגירים המיותרים מצדדים או שומרים לטורטיה נוספת. חשוב: שכבה אחת שטוחה ואחידה של תירס.",
+        "מפזרים גבינה מגוררת מעל כל עיגול עד שהתירס מכוסה.",
+        "צולים בתנור על 200 מעלות כ-20 דקות, עד שהגבינה נמסה ומתחילה להזהיב.",
+        "מצננים לחלוטין, ממלאים במה שאוהבים ומגישים."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "הקרירה המלאה היא הסוד: כשהגבינה מתייצבת, הטורטיה מתקפלת בלי להישבר.",
+      "tipKind": "winning"
+    },
+    {
+      "name": "מאפינס תירס",
+      "summary": "מצוין לקופסה של הגן, לצד מקלות ירקות.",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🧁",
+      "isExpress": false,
+      "servings": "12 מאפינס",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "corn",
+        "egg",
+        "yogurt",
+        "wholeflour"
+      ],
+      "ingredients": [
+        "1 כוס גרגירי תירס",
+        "2 ביצים",
+        "1 גביע יוגורט טבעי",
+        "1 כוס קמח מלא",
+        "1/4 כוס שמן זית או שמן קנולה",
+        "1 כפית אבקת אפייה"
+      ],
+      "steps": [
+        "מערבבים ביצים, יוגורט ושמן.",
+        "מוסיפים קמח, אבקת אפייה ותירס ומערבבים עד איחוד.",
+        "יוצקים לתבנית מאפינס ואופים 18-20 דקות ב-180 מעלות."
+      ],
+      "serveWith": "מצוין לקופסה של הגן, לצד מקלות ירקות.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "שניצל תירס ביתי",
+      "summary": "לצד פירה, סלט או בתוך פיתה מלאה.",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🧆",
+      "isExpress": false,
+      "servings": "4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "corn",
+        "egg",
+        "oats",
+        "tofu"
+      ],
+      "ingredients": [
+        "1 כוס גרגירי תירס",
+        "200 גרם טופו מפורק (אופציונלי – להעשרת חלבון)",
+        "2 ביצים",
+        "3/4 כוס שיבולת שועל דקה (קוואקר) או פירורי לחם מלא",
+        "1/2 כפית פפריקה",
+        "2 כפות שמן זית או שמן קנולה לטיגון קל"
+      ],
+      "steps": [
+        "טוחנים חצי מכמות התירס ומערבבים עם הגרגירים השלמים, הביצים והתבלינים.",
+        "יוצרים קציצות ומצפים בשיבולת שועל או בפירורי לחם.",
+        "מטגנים קלות 3-4 דקות מכל צד או אופים 20 דקות ב-200 מעלות."
+      ],
+      "serveWith": "לצד פירה, סלט או בתוך פיתה מלאה.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "צ'יפס טורטיה בתנור (נאצ'וס ביתי)",
+      "summary": "2-3 מנות · ארוחה מבושלת",
+      "minutes": 15,
+      "difficulty": "בינוני",
+      "emoji": "🍘",
+      "isExpress": false,
+      "servings": "2-3 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "tortilla",
+        "cheese",
+        "mozzarella",
+        "egg",
+        "tuna"
+      ],
+      "ingredients": [
+        "2 טורטיות מקמח מלא",
+        "1 כף שמן זית",
+        "קורט מלח ופפריקה",
+        "להגשה: גבינה צהובה או מוצרלה מגוררת, ירקות חתוכים, ביצה קשה או סלט טונה/סלט ביצים"
+      ],
+      "steps": [
+        "חותכים את הטורטיות למשולשים ומברישים קלות בשמן זית.",
+        "מפזרים מלח ופפריקה ואופים 8-10 דקות ב-200 מעלות עד לשיזוף פריך.",
+        "מגישים עם גבינה, ירקות וביצה, או לצד סלט טונה או סלט ביצים."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "פיצה מבצק יוגורט",
+      "summary": "אותו בצק בדיוק הופך גם לפיתות: מרדדים דק ומטגנים במחבת יבשה דקה-שתיים מכל צד.",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🍕",
+      "isExpress": false,
+      "servings": "2 פיצות אישיות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "yogurt",
+        "wholeflour",
+        "cheese",
+        "mozzarella"
+      ],
+      "ingredients": [
+        "1 גביע יוגורט טבעי",
+        "1.5 כוסות קמח מלא",
+        "1 כפית אבקת אפייה",
+        "קורט מלח",
+        "3 כפות רסק עגבניות",
+        "60 גרם גבינה צהובה או מוצרלה מגוררת"
+      ],
+      "steps": [
+        "לשים יוגורט, קמח, אבקת אפייה ומלח 2 דקות לבצק גמיש.",
+        "מרדדים, מורחים רסק ומפזרים גבינה.",
+        "אופים 10-12 דקות ב-220 מעלות עד שהגבינה נמסה."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "אותו בצק בדיוק הופך גם לפיתות: מרדדים דק ומטגנים במחבת יבשה דקה-שתיים מכל צד.",
+      "tipKind": "winning"
+    },
+    {
+      "name": "מקלות זיתים מבצק יוגורט",
+      "summary": "לצד גבינה לבנה או טבילת יוגורט וטחינה.",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "🍳",
+      "isExpress": false,
+      "servings": "12 מקלות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "yogurt",
+        "wholeflour"
+      ],
+      "ingredients": [
+        "1 גביע יוגורט טבעי",
+        "1.5 כוסות קמח מלא",
+        "1 כפית אבקת אפייה",
+        "1/2 כוס זיתים קלופים פרוסים",
+        "1 כף שמן זית"
+      ],
+      "steps": [
+        "לשים יוגורט, קמח ואבקת אפייה לבצק ומוסיפים את הזיתים.",
+        "מגלגלים למקלות ומשמנים קלות בשמן זית.",
+        "אופים 15 דקות ב-190 מעלות עד להזהבה."
+      ],
+      "serveWith": "לצד גבינה לבנה או טבילת יוגורט וטחינה.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "פנקייק יוגורט",
+      "summary": "פירות טריים או מעט טחינה גולמית מלמעלה.",
+      "minutes": 15,
+      "difficulty": "בינוני",
+      "emoji": "🥞",
+      "isExpress": false,
+      "servings": "8 פנקייקים קטנים",
+      "mealType": "מתוקים",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "yogurt",
+        "whitecheese",
+        "egg",
+        "wholeflour"
+      ],
+      "ingredients": [
+        "1 גביע יוגורט טבעי או 200 גרם גבינה לבנה",
+        "2 ביצים",
+        "3/4 כוס קמח מלא",
+        "1/2 כפית אבקת אפייה",
+        "1 כפית שמן קנולה או שמן זית למריחת המחבת"
+      ],
+      "steps": [
+        "מערבבים יוגורט וביצים, מוסיפים קמח ואבקת אפייה עד לבלילה סמיכה.",
+        "יוצקים כפות למחבת חמה על אש בינונית-נמוכה.",
+        "הופכים כשמופיעים בועות ומזהיבים דקה נוספת."
+      ],
+      "serveWith": "פירות טריים או מעט טחינה גולמית מלמעלה.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "מאפינס אוכמניות מבצק יוגורט",
+      "summary": "12 מאפינס · מתוק",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "🧁",
+      "isExpress": false,
+      "servings": "12 מאפינס",
+      "mealType": "מתוקים",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "yogurt",
+        "egg",
+        "wholeflour",
+        "berries"
+      ],
+      "ingredients": [
+        "1 גביע יוגורט טבעי",
+        "2 ביצים",
+        "1.5 כוסות קמח מלא",
+        "1/3 כוס שמן זית או שמן קנולה",
+        "1 כפית אבקת אפייה",
+        "1 כוס אוכמניות או פירות יער (טריים או קפואים)"
+      ],
+      "steps": [
+        "מערבבים יוגורט, ביצים ושמן.",
+        "מוסיפים קמח ואבקת אפייה ואז את האוכמניות, בערבוב קצר.",
+        "אופים 18-20 דקות ב-180 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "כריך לחם מלא, בננה וחמאת בוטנים",
+      "summary": "1 כריך · בלי בישול",
+      "minutes": 5,
+      "difficulty": "קל",
+      "emoji": "🥪",
+      "isExpress": true,
+      "servings": "1 כריך",
+      "mealType": "בלי בישול",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "bread",
+        "banana",
+        "peanutbutter"
+      ],
+      "ingredients": [
+        "2 פרוסות לחם מלא",
+        "1 בננה פרוסה",
+        "2 כפות חמאת בוטנים טבעית"
+      ],
+      "steps": [
+        "מורחים חמאת בוטנים על שתי פרוסות הלחם.",
+        "מסדרים פרוסות בננה וסוגרים לכריך.",
+        "חותכים למשולשים ומגישים."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "פרוסות בננה קפואות בציפוי שוקולד",
+      "summary": "שומרים בקופסה אטומה במקפיא עד שבועיים – קינוח מוכן מראש לכל שבוע.",
+      "minutes": 15,
+      "difficulty": "בינוני",
+      "emoji": "🍫",
+      "isExpress": false,
+      "servings": "8 יחידות",
+      "mealType": "מתוקים",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "banana"
+      ],
+      "ingredients": [
+        "2 בננות פרוסות לעיגולים",
+        "80 גרם שוקולד מריר מומס",
+        "מקלות ארטיק"
+      ],
+      "steps": [
+        "נועצים מקל ארטיק בכל פרוסת בננה ומקפיאים שעה.",
+        "מטבילים בשוקולד מומס ומניחים על נייר אפייה.",
+        "מחזירים למקפיא לשעתיים לפחות ומגישים ישר מהמקפיא."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "שומרים בקופסה אטומה במקפיא עד שבועיים – קינוח מוכן מראש לכל שבוע.",
+      "tipKind": "winning"
+    },
+    {
+      "name": "עוגת בננות",
+      "summary": "ככל שהבננות יותר מנומרות – העוגה מתוקה יותר, בלי טיפת סוכר.",
+      "minutes": 45,
+      "difficulty": "בינוני",
+      "emoji": "🧁",
+      "isExpress": false,
+      "servings": "תבנית אחת · 10 פרוסות",
+      "mealType": "מתוקים",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "banana",
+        "egg",
+        "wholeflour"
+      ],
+      "ingredients": [
+        "3 בננות בשלות מאוד",
+        "2 ביצים",
+        "1/3 כוס שמן זית או שמן קנולה",
+        "1.5 כוסות קמח מלא",
+        "1 כפית אבקת אפייה",
+        "1 כפית קינמון"
+      ],
+      "steps": [
+        "מועכים את הבננות ומערבבים עם ביצים ושמן.",
+        "מוסיפים קמח, אבקת אפייה וקינמון ומערבבים עד איחוד.",
+        "אופים בתבנית אינגליש קייק 35-40 דקות ב-180 מעלות, עד שקיסם יוצא יבש."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "ככל שהבננות יותר מנומרות – העוגה מתוקה יותר, בלי טיפת סוכר.",
+      "tipKind": "winning"
+    },
+    {
+      "name": "עוגיות בננה ושיבולת שועל",
+      "summary": "12 עוגיות · מתוק",
+      "minutes": 20,
+      "difficulty": "בינוני",
+      "emoji": "🍪",
+      "isExpress": false,
+      "servings": "12 עוגיות",
+      "mealType": "מתוקים",
+      "isGlutenFree": true,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "banana",
+        "oats",
+        "peanutbutter"
+      ],
+      "ingredients": [
+        "2 בננות בשלות",
+        "1 כוס שיבולת שועל דקה (קוואקר)",
+        "2 כפות חמאת בוטנים טבעית",
+        "1/2 כפית קינמון"
+      ],
+      "steps": [
+        "מועכים בננות ומערבבים עם שאר המצרכים לבלילה דביקה.",
+        "יוצרים עוגיות בכף על תבנית עם נייר אפייה.",
+        "אופים 12-15 דקות ב-180 מעלות עד התייצבות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "פסטה קוטג' קרמית",
+      "summary": "מי הבישול העמילניים הם שהופכים את הקוטג' לרוטב קרמי באמת – בלי שמנת בכלל.",
+      "minutes": 15,
+      "difficulty": "בינוני",
+      "emoji": "🍝",
+      "isExpress": false,
+      "servings": "3 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "pasta",
+        "cottage",
+        "cheese",
+        "mozzarella"
+      ],
+      "ingredients": [
+        "250 גרם פסטה (מכל סוג)",
+        "1 מיכל קוטג' (250 גרם)",
+        "2 כפות רסק עגבניות",
+        "50 גרם גבינה צהובה או מוצרלה מגוררת",
+        "2 שיני שום כתושות"
+      ],
+      "steps": [
+        "מבשלים את הפסטה ושומרים חצי כוס ממי הבישול.",
+        "טוחנים קוטג', רסק ושום לרוטב קרמי.",
+        "מערבבים עם הפסטה החמה ומי הבישול, מפזרים גבינה ומגישים."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "מי הבישול העמילניים הם שהופכים את הקוטג' לרוטב קרמי באמת – בלי שמנת בכלל.",
+      "tipKind": "winning"
+    },
+    {
+      "name": "מתבל קוטג' וגבינה לבנה עם בצל ירוק",
+      "summary": "4 מנות · בלי בישול",
+      "minutes": 5,
+      "difficulty": "קל",
+      "emoji": "🥗",
+      "isExpress": true,
+      "servings": "4 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "cottage",
+        "whitecheese"
+      ],
+      "ingredients": [
+        "1 מיכל קוטג' (250 גרם)",
+        "1 גביע גבינה לבנה 5%",
+        "2 בצלים ירוקים קצוצים",
+        "1 כף שמן זית",
+        "קורט מלח ופלפל"
+      ],
+      "steps": [
+        "מערבבים קוטג' וגבינה לבנה.",
+        "מוסיפים בצל ירוק ומתבלים.",
+        "מסיימים בזילוף שמן זית ומגישים עם ירקות או פיתה מלאה."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "גלידת קוטג'",
+      "summary": "4 כדורים · מתוק",
+      "minutes": 10,
+      "difficulty": "קל",
+      "emoji": "🍦",
+      "isExpress": true,
+      "servings": "4 כדורים",
+      "mealType": "מתוקים",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "cottage",
+        "banana",
+        "peanutbutter"
+      ],
+      "ingredients": [
+        "1 מיכל קוטג' (250 גרם)",
+        "1 בננה בשלה",
+        "1 כף חמאת בוטנים טבעית",
+        "1/2 כפית תמצית וניל"
+      ],
+      "steps": [
+        "טוחנים הכול במעבד מזון לקרם חלק לגמרי.",
+        "מעבירים לקופסה שטוחה ומקפיאים 3-4 שעות.",
+        "מוציאים 5 דקות לפני ההגשה ומגלגלים כדורים."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "פשטידת גבינות עם קוטג'",
+      "summary": "חם או קר, לצד סלט ירקות.",
+      "minutes": 40,
+      "difficulty": "בינוני",
+      "emoji": "🥧",
+      "isExpress": false,
+      "servings": "6 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "cottage",
+        "whitecheese",
+        "egg",
+        "cheese",
+        "mozzarella"
+      ],
+      "ingredients": [
+        "1 מיכל קוטג' (250 גרם)",
+        "1 גביע גבינה לבנה 5%",
+        "3 ביצים",
+        "100 גרם גבינה צהובה או מוצרלה מגוררת",
+        "2 כפות קמח מלא"
+      ],
+      "steps": [
+        "מערבבים את כל המצרכים לתערובת אחידה.",
+        "יוצקים לתבנית משומנת קלות.",
+        "אופים 30 דקות ב-180 מעלות עד התייצבות והזהבה."
+      ],
+      "serveWith": "חם או קר, לצד סלט ירקות.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "לביבות קוטג'",
+      "summary": "יוגורט טבעי או רסק עגבניות מעל.",
+      "minutes": 20,
+      "difficulty": "בינוני",
+      "emoji": "🥞",
+      "isExpress": false,
+      "servings": "10 לביבות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "cottage",
+        "egg",
+        "wholeflour"
+      ],
+      "ingredients": [
+        "1 מיכל קוטג' (250 גרם)",
+        "2 ביצים",
+        "3 כפות קמח מלא",
+        "1 כף שמן זית או שמן קנולה לטיגון קל"
+      ],
+      "steps": [
+        "מערבבים קוטג', ביצים וקמח לבלילה.",
+        "יוצקים כפות למחבת עם מעט שמן.",
+        "מזהיבים 2-3 דקות מכל צד."
+      ],
+      "serveWith": "יוגורט טבעי או רסק עגבניות מעל.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "בייגל קוטג'",
+      "summary": "טעימים גם יום-יומיים אחרי – שומרים בקופסה אטומה ומחממים 30 שניות לפני ההגשה.",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "🥯",
+      "isExpress": false,
+      "servings": "6 בייגלים",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "cottage",
+        "wholeflour",
+        "egg"
+      ],
+      "ingredients": [
+        "1 מיכל קוטג' (250 גרם)",
+        "1.5 כוסות קמח מלא",
+        "1 כפית אבקת אפייה",
+        "1 ביצה למריחה",
+        "שומשום או פרג לפיזור"
+      ],
+      "steps": [
+        "לשים קוטג', קמח ואבקת אפייה לבצק רך.",
+        "יוצרים טבעות ומורחים ביצה טרופה.",
+        "מפזרים שומשום ואופים 20 דקות ב-190 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "טעימים גם יום-יומיים אחרי – שומרים בקופסה אטומה ומחממים 30 שניות לפני ההגשה.",
+      "tipKind": "winning"
+    },
+    {
+      "name": "סלט ביצים עם גרגירי חומוס",
+      "summary": "בתוך פיתה מלאה או לצד מקלות ירקות.",
+      "minutes": 10,
+      "difficulty": "קל",
+      "emoji": "🍳",
+      "isExpress": true,
+      "servings": "3 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "chickpeas",
+        "egg"
+      ],
+      "ingredients": [
+        "1 קופסת גרגירי חומוס מסוננים",
+        "3 ביצים קשות",
+        "1 כף שמן זית",
+        "מיץ מ-1/2 לימון",
+        "קורט כמון ומלח"
+      ],
+      "steps": [
+        "מועכים את החומוס במזלג – לא לקרם חלק.",
+        "קוצצים את הביצים ומערבבים פנימה.",
+        "מתבלים בשמן זית, לימון, כמון ומלח."
+      ],
+      "serveWith": "בתוך פיתה מלאה או לצד מקלות ירקות.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "מרק ירקות לקוסקוס",
+      "summary": "הקישוא והגזר מתרככים במרק – דרך נעימה להגיש ירקות לילדים שמסרבים להם בצלחת.",
+      "minutes": 35,
+      "difficulty": "בינוני",
+      "emoji": "🍲",
+      "isExpress": false,
+      "servings": "5-6 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "couscous",
+        "chickpeas",
+        "carrot",
+        "zucchini",
+        "potato",
+        "tomatopaste"
+      ],
+      "ingredients": [
+        "2 גזרים פרוסים",
+        "2 תפוחי אדמה חתוכים לקוביות",
+        "1 קישוא חתוך",
+        "1 קופסת גרגירי חומוס",
+        "2 כפות רסק עגבניות",
+        "8 כוסות מים",
+        "1 כפית כורכום",
+        "1 כוס קוסקוס מלא"
+      ],
+      "steps": [
+        "מבשלים ירקות במים עם רסק, כורכום ומלח 20 דקות.",
+        "מוסיפים חומוס ומבשלים 10 דקות.",
+        "מכינים קוסקוס לפי ההוראות ומגישים עם המרק מעל."
+      ],
+      "serveWith": null,
+      "boost": "הקישוא והגזר מתרככים במרק – דרך נעימה להגיש ירקות לילדים שמסרבים להם בצלחת.",
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "קציצות ברוטב עגבניות",
+      "summary": "אורז, פירה או פסטה – וירק בצד.",
+      "minutes": 35,
+      "difficulty": "בינוני",
+      "emoji": "🧆",
+      "isExpress": false,
+      "servings": "4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "beef",
+        "turkey",
+        "tomato",
+        "tomatopaste",
+        "egg"
+      ],
+      "ingredients": [
+        "500 גרם בשר בקר או הודו טחון",
+        "1 ביצה",
+        "3 כפות פירורי לחם מלא או שיבולת שועל דקה (קוואקר)",
+        "3 עגבניות בשלות מגוררות",
+        "2 כפות רסק עגבניות",
+        "2 כוסות מים"
+      ],
+      "steps": [
+        "לשים בשר עם ביצה ופירורים ויוצרים קציצות.",
+        "מבשלים עגבניות, רסק ומים 10 דקות לרוטב.",
+        "מוסיפים את הקציצות ומבשלים 25 דקות על אש קטנה."
+      ],
+      "serveWith": "אורז, פירה או פסטה – וירק בצד.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "צזיקי עם פרוסות מלפפון",
+      "summary": "לצד פיתה מלאה חמה או כתוספת לקציצות.",
+      "minutes": 10,
+      "difficulty": "קל",
+      "emoji": "🥒",
+      "isExpress": true,
+      "servings": "4 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": true,
+      "pantryKeys": [
+        "yogurt",
+        "cucumber"
+      ],
+      "ingredients": [
+        "1 גביע יוגורט יווני או טבעי",
+        "1 מלפפון מגורר וסחוט",
+        "1 שן שום כתושה",
+        "1 כף שמן זית",
+        "מיץ מ-1/4 לימון",
+        "לתוספת: שמיר קצוץ"
+      ],
+      "steps": [
+        "מערבבים יוגורט עם מלפפון מגורר וסחוט, שום, שמן זית ולימון.",
+        "אוהבים שמיר? מוסיפים כף שמיר קצוץ.",
+        "מגישים עם פרוסות מלפפון לטבילה."
+      ],
+      "serveWith": "לצד פיתה מלאה חמה או כתוספת לקציצות.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "מלפפונים חמוצים ביתיים",
+      "summary": "הילדים אוהבים לטעום כל יום ולראות איך הטעם משתנה – מדע קטן במטבח.",
+      "minutes": 15,
+      "difficulty": "בינוני",
+      "emoji": "🥒",
+      "isExpress": false,
+      "servings": "צנצנת קטנה",
+      "mealType": "בלי בישול",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "cucumber"
+      ],
+      "ingredients": [
+        "6-8 מלפפונים קטנים וקשיחים",
+        "2 כוסות מים",
+        "1 כף מלח",
+        "2 שיני שום",
+        "צרור שמיר",
+        "1/4 כוס חומץ (אופציונלי)"
+      ],
+      "steps": [
+        "שוטפים ומסדרים את המלפפונים בצנצנת אטומה עם שום ושמיר.",
+        "ממיסים מלח במים ומוזגים עד לכיסוי מלא.",
+        "סוגרים וממתינים 3-5 ימים במקום מוצל, ואז עוברים למקרר."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "הילדים אוהבים לטעום כל יום ולראות איך הטעם משתנה – מדע קטן במטבח.",
+      "tipKind": "winning"
+    },
+    {
+      "name": "סירות מלפפון עם סלט טונה",
+      "summary": "מתאים גם לקופסה של הגן – לארוז בקופסה אטומה עם קרחונית.",
+      "minutes": 10,
+      "difficulty": "קל",
+      "emoji": "🥒",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": true,
+      "pantryKeys": [
+        "cucumber",
+        "tuna",
+        "yogurt",
+        "corn"
+      ],
+      "ingredients": [
+        "2 מלפפונים",
+        "1 קופסת טונה במים מסוננת",
+        "2 כפות יוגורט טבעי",
+        "2 כפות גרגירי תירס",
+        "קורט מלח"
+      ],
+      "steps": [
+        "חוצים מלפפונים לאורך ומרוקנים זרעים בכפית.",
+        "מערבבים טונה עם יוגורט ותירס.",
+        "ממלאים את הסירות ומגישים קר."
+      ],
+      "serveWith": "מתאים גם לקופסה של הגן – לארוז בקופסה אטומה עם קרחונית.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "רול מלפפון, גבינת שמנת וסלמון או חביתה",
+      "summary": "2 מנות · בלי בישול",
+      "minutes": 10,
+      "difficulty": "קל",
+      "emoji": "🌯",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": true,
+      "pantryKeys": [
+        "cucumber",
+        "salmon",
+        "egg",
+        "whitecheese"
+      ],
+      "ingredients": [
+        "1 מלפפון",
+        "4 כפות גבינת שמנת או גבינה לבנה 5%",
+        "4 פרוסות סלמון מעושן או חביתה קטנה",
+        "שמיר או עירית לקישוט"
+      ],
+      "steps": [
+        "פורסים מלפפון לרצועות דקות עם קולפן.",
+        "מורחים גבינה ומניחים סלמון או רצועת חביתה.",
+        "מגלגלים ומנעצים בקיסם."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": "לפעוטות עד גיל 5: הגישו חתוך לחתיכות קטנות, בישיבה ובהשגחת מבוגר.",
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "אבוקדו עם ביצה בתנור",
+      "summary": "פרוסת לחם מלא וירקות בצד – ארוחה מאוזנת.",
+      "minutes": 15,
+      "difficulty": "בינוני",
+      "emoji": "🍳",
+      "isExpress": false,
+      "servings": "2 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": true,
+      "pantryKeys": [
+        "avocado",
+        "egg"
+      ],
+      "ingredients": [
+        "1 אבוקדו בשל",
+        "2 ביצים",
+        "קורט מלח ופלפל שחור"
+      ],
+      "steps": [
+        "חוצים את האבוקדו, מוציאים את הגלעין ומרחיבים מעט את הגומה.",
+        "מניחים בתבנית ושוברים ביצה לכל חצי.",
+        "אופים 12-15 דקות ב-180 מעלות."
+      ],
+      "serveWith": "פרוסת לחם מלא וירקות בצד – ארוחה מאוזנת.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "ספרינג רול ירקות ואבוקדו עם רוטב חמאת בוטנים",
+      "summary": "8 יחידות · בלי בישול",
+      "minutes": 15,
+      "difficulty": "בינוני",
+      "emoji": "🌯",
+      "isExpress": false,
+      "servings": "8 יחידות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "avocado",
+        "cucumber",
+        "carrot",
+        "lettuce",
+        "peanutbutter"
+      ],
+      "ingredients": [
+        "8 עלי אורז (ספרינג רול)",
+        "1 אבוקדו פרוס",
+        "1 גזר מגורר",
+        "1 מלפפון ברצועות דקות",
+        "עלי חסה",
+        "לרוטב: 2 כפות חמאת בוטנים טבעית, 2 כפות מים, 1 כפית רוטב סויה וסחיטת לימון"
+      ],
+      "steps": [
+        "משרים עלה אורז במים חמים 10 שניות ומניחים על משטח לח.",
+        "ממלאים בירקות ואבוקדו ומגלגלים היטב.",
+        "מערבבים את מרכיבי הרוטב וטובלים."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": "לפעוטות עד גיל 5: חותכים לחתיכות קטנות ומגישים בישיבה ובהשגחה.",
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "טורטייה עם סלט טונה, אבוקדו וביצה",
+      "summary": "2 מנות · בלי בישול",
+      "minutes": 12,
+      "difficulty": "קל",
+      "emoji": "🌯",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "tortilla",
+        "tuna",
+        "avocado",
+        "egg",
+        "yogurt"
+      ],
+      "ingredients": [
+        "2 טורטיות מקמח מלא",
+        "1 קופסת טונה במים מסוננת",
+        "1/2 אבוקדו",
+        "2 ביצים קשות",
+        "1 כף יוגורט טבעי"
+      ],
+      "steps": [
+        "מועכים טונה עם ביצים קשות, יוגורט ואבוקדו.",
+        "מורחים על הטורטייה ומגלגלים.",
+        "חותכים לשניים ומגישים."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "פרנצ' טוסט מלוח",
+      "summary": "מגישים לצד גבינה לבנה וירקות או סלט.",
+      "minutes": 10,
+      "difficulty": "קל",
+      "emoji": "🍞",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "bread",
+        "egg",
+        "milk"
+      ],
+      "ingredients": [
+        "4 פרוסות לחם מלא",
+        "2 ביצים",
+        "1/4 כוס חלב או משקה סויה",
+        "מעט שמן זית או קנולה למחבת"
+      ],
+      "steps": [
+        "טורפים ביצה בצלחת שטוחה ושופכים חלב לצלחת נוספת.",
+        "טובלים פרוסת לחם בביצה ואז בחלב.",
+        "מטגנים במחבת חמה עם מעט שמן 2 דקות מכל צד."
+      ],
+      "serveWith": "מגישים לצד גבינה לבנה וירקות או סלט.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "קרוטונים מלחם מלא",
+      "summary": "מפזרים מעל מרק או סלט – במקום קרקרים.",
+      "minutes": 15,
+      "difficulty": "בינוני",
+      "emoji": "🍘",
+      "isExpress": false,
+      "servings": "2 כוסות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "bread"
+      ],
+      "ingredients": [
+        "3 פרוסות לחם מלא יבש",
+        "1 כף שמן זית",
+        "קורט מלח ואורגנו"
+      ],
+      "steps": [
+        "חותכים את הלחם לקוביות.",
+        "מערבבים עם שמן זית ותבלינים.",
+        "אופים 10 דקות ב-180 מעלות עד זהוב."
+      ],
+      "serveWith": "מפזרים מעל מרק או סלט – במקום קרקרים.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "ברד פודינג בננה",
+      "summary": "הלחם הישן סופג את הבלילה ונהיה רך כמו עוגה – בלי טיפת סוכר.",
+      "minutes": 35,
+      "difficulty": "בינוני",
+      "emoji": "🍌",
+      "isExpress": false,
+      "servings": "4 מנות",
+      "mealType": "מתוקים",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "bread",
+        "banana",
+        "egg",
+        "milk"
+      ],
+      "ingredients": [
+        "4 פרוסות לחם מלא ישן קרועות",
+        "2 בננות בשלות מאוד",
+        "2 ביצים",
+        "1 כוס חלב או משקה סויה",
+        "1 כפית קינמון"
+      ],
+      "steps": [
+        "מועכים בננות עם ביצים, חלב וקינמון.",
+        "מערבבים עם קרעי הלחם ונותנים לספוג 10 דקות.",
+        "אופים בתבנית 25 דקות ב-180 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "הלחם הישן סופג את הבלילה ונהיה רך כמו עוגה – בלי טיפת סוכר.",
+      "tipKind": "winning"
+    },
+    {
+      "name": "מג'דרה בסיר אחד",
+      "summary": "השילוב עם העדשים מוסיף סיבים וחלבון ומאט את עליית הסוכר בדם – כך גם אורז לבן הופך לארוחה מאוזנת.",
+      "minutes": 40,
+      "difficulty": "בינוני",
+      "emoji": "🍚",
+      "isExpress": false,
+      "servings": "4-5 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "rice",
+        "lentils"
+      ],
+      "ingredients": [
+        "1 כוס אורז לבן",
+        "1 כוס עדשים שחורות או ירוקות",
+        "2 בצלים פרוסים",
+        "3 כפות שמן זית",
+        "2.5 כוסות מים",
+        "1 כפית כמון"
+      ],
+      "steps": [
+        "מטגנים בצל בשמן עד השחמה ומוציאים חצי בצד.",
+        "מוסיפים עדשים ומים ומבשלים 10 דקות.",
+        "מוסיפים אורז וכמון ומבשלים 15 דקות נוספות. מפזרים את הבצל המטוגן מעל."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "השילוב עם העדשים מוסיף סיבים וחלבון ומאט את עליית הסוכר בדם – כך גם אורז לבן הופך לארוחה מאוזנת.",
+      "tipKind": "science"
+    },
+    {
+      "name": "בולונז אורז עם בשר בקר וגזר",
+      "summary": "הגזר המגורר נעלם ברוטב ומוסיף סיבים ובטא-קרוטן בלי מאבקים.",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "🍚",
+      "isExpress": false,
+      "servings": "4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "rice",
+        "beef",
+        "carrot",
+        "tomatopaste"
+      ],
+      "ingredients": [
+        "300 גרם בשר בקר רזה טחון",
+        "1 גזר מגורר דק",
+        "3 כפות רסק עגבניות",
+        "1 כוס מים",
+        "2 כוסות אורז לבן מבושל"
+      ],
+      "steps": [
+        "מצריבים בשר במחבת.",
+        "מוסיפים גזר מגורר, רסק ומים ומבשלים 15 דקות.",
+        "מגישים מעל האורז."
+      ],
+      "serveWith": null,
+      "boost": "הגזר המגורר נעלם ברוטב ומוסיף סיבים ובטא-קרוטן בלי מאבקים.",
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "ממולאים",
+      "summary": "לחם מלא לספיגת הרוטב.",
+      "minutes": 50,
+      "difficulty": "בינוני",
+      "emoji": "🥬",
+      "isExpress": false,
+      "servings": "5-6 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "rice",
+        "beef",
+        "pepper",
+        "zucchini",
+        "tomatopaste"
+      ],
+      "ingredients": [
+        "4 פלפלים או קישואים גדולים למילוי",
+        "300 גרם בשר בקר טחון",
+        "1/2 כוס אורז לבן",
+        "2 כפות רסק עגבניות ו-1.5 כוסות מים לרוטב",
+        "מלח ופלפל"
+      ],
+      "steps": [
+        "מערבבים בשר עם אורז נא ותבלינים.",
+        "ממלאים את הירקות ומסדרים בסיר.",
+        "מוזגים רוטב, מכסים ומבשלים 40 דקות."
+      ],
+      "serveWith": "לחם מלא לספיגת הרוטב.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "אורז עם אפונה וגזר",
+      "summary": "3-4 מנות · ארוחה מבושלת",
+      "minutes": 20,
+      "difficulty": "בינוני",
+      "emoji": "🍚",
+      "isExpress": false,
+      "servings": "3-4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "rice",
+        "peas",
+        "carrot"
+      ],
+      "ingredients": [
+        "1 כוס אורז לבן",
+        "1 כוס אפונה (משימורים או קפואה)",
+        "1 גזר חתוך לקוביות קטנות",
+        "1 כף שמן זית",
+        "2 כוסות מים"
+      ],
+      "steps": [
+        "מטגנים גזר בשמן 3 דקות.",
+        "מוסיפים אורז ומים ומבשלים 12 דקות.",
+        "מוסיפים אפונה ל-5 הדקות האחרונות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "קיפודי אורז עם בשר",
+      "summary": "הילדים מתאהבים ב״קיפודים״ – ואתם מסמנים וי על בשר ודגנים באותה מנה.",
+      "minutes": 40,
+      "difficulty": "בינוני",
+      "emoji": "🧆",
+      "isExpress": false,
+      "servings": "4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "rice",
+        "beef",
+        "chicken",
+        "tomatopaste",
+        "egg"
+      ],
+      "ingredients": [
+        "400 גרם בשר בקר או עוף טחון",
+        "1/2 כוס אורז לבן",
+        "1 ביצה",
+        "2 כפות רסק עגבניות",
+        "2 כוסות מים"
+      ],
+      "steps": [
+        "מערבבים בשר עם אורז נא וביצה.",
+        "יוצרים כדורים ומסדרים בסיר.",
+        "מוזגים רסק ומים ומבשלים 30 דקות – האורז בולט החוצה כמו קוצים."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "הילדים מתאהבים ב״קיפודים״ – ואתם מסמנים וי על בשר ודגנים באותה מנה.",
+      "tipKind": "winning"
+    },
+    {
+      "name": "סלט פסטה",
+      "summary": "מתאים לקופסה של הגן ובית הספר.",
+      "minutes": 20,
+      "difficulty": "בינוני",
+      "emoji": "🍝",
+      "isExpress": false,
+      "servings": "4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "pasta",
+        "cucumber",
+        "tomato",
+        "pepper",
+        "corn",
+        "feta"
+      ],
+      "ingredients": [
+        "250 גרם פסטה קצרה (מכל סוג)",
+        "1 מלפפון",
+        "10 עגבניות שרי",
+        "1/2 פלפל",
+        "1/2 כוס תירס",
+        "50 גרם פטה או בולגרית",
+        "2 כפות שמן זית ומיץ לימון"
+      ],
+      "steps": [
+        "מבשלים פסטה ומצננים.",
+        "חותכים ירקות לקוביות.",
+        "מערבבים הכול עם שמן זית ולימון."
+      ],
+      "serveWith": "מתאים לקופסה של הגן ובית הספר.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "פסטה עם לקט ירקות ירוקים",
+      "summary": "3-4 מנות · ארוחה מבושלת",
+      "minutes": 20,
+      "difficulty": "בינוני",
+      "emoji": "🍝",
+      "isExpress": false,
+      "servings": "3-4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "pasta",
+        "broccoli",
+        "peas",
+        "zucchini",
+        "greenbeans",
+        "cheese"
+      ],
+      "ingredients": [
+        "250 גרם פסטה (מכל סוג)",
+        "2 כוסות ירקות ירוקים – ברוקולי, אפונה, קישוא או שעועית ירוקה (טריים או קפואים)",
+        "2 כפות שמן זית",
+        "30 גרם גבינה צהובה או מוצרלה מגוררת"
+      ],
+      "steps": [
+        "מבשלים פסטה ומוסיפים את הירקות ל-4 הדקות האחרונות.",
+        "מסננים ומערבבים עם שמן זית.",
+        "מפזרים גבינה ומגישים."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "פסטה סלמון",
+      "summary": "3 מנות · ארוחה מבושלת",
+      "minutes": 20,
+      "difficulty": "בינוני",
+      "emoji": "🍝",
+      "isExpress": false,
+      "servings": "3 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "pasta",
+        "salmon",
+        "yogurt"
+      ],
+      "ingredients": [
+        "250 גרם פסטה (מכל סוג)",
+        "1 פילה סלמון (150 גרם) חתוך לקוביות",
+        "1/2 גביע יוגורט יווני",
+        "מיץ מ-1/2 לימון",
+        "שמיר או פטרוזיליה"
+      ],
+      "steps": [
+        "מבשלים פסטה.",
+        "מטגנים קוביות סלמון 4 דקות.",
+        "מערבבים מחוץ לאש עם יוגורט ולימון."
+      ],
+      "serveWith": null,
+      "boost": "סלמון מספק אומגה 3 לדחוף למוח – שווה לשלב פעם-פעמיים בשבוע.",
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "קציצות טונה אפויות",
+      "summary": "בתוך פיתה מלאה או לצד פירה.",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🧆",
+      "isExpress": false,
+      "servings": "12 קציצות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "tuna",
+        "egg",
+        "oats",
+        "carrot"
+      ],
+      "ingredients": [
+        "2 קופסאות טונה במים מסוננות",
+        "1 ביצה",
+        "1/2 כוס שיבולת שועל דקה (קוואקר)",
+        "1 גזר מגורר",
+        "קורט מלח"
+      ],
+      "steps": [
+        "מערבבים את כל המרכיבים.",
+        "יוצרים קציצות ומסדרים על נייר אפייה.",
+        "אופים 18 דקות ב-190 מעלות."
+      ],
+      "serveWith": "בתוך פיתה מלאה או לצד פירה.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "סלט טונה",
+      "summary": "בטורטייה, על פרוסת לחם מלא או בסירות חסה.",
+      "minutes": 8,
+      "difficulty": "קל",
+      "emoji": "🥗",
+      "isExpress": true,
+      "servings": "2-3 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "tuna",
+        "yogurt",
+        "corn",
+        "cucumber"
+      ],
+      "ingredients": [
+        "1 קופסת טונה במים מסוננת",
+        "2 כפות יוגורט טבעי",
+        "3 כפות גרגירי תירס",
+        "1/2 מלפפון קצוץ",
+        "סחיטת לימון"
+      ],
+      "steps": [
+        "מערבבים את כל המרכיבים בקערה.",
+        "טועמים ומתקנים לימון ומלח."
+      ],
+      "serveWith": "בטורטייה, על פרוסת לחם מלא או בסירות חסה.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "פסטה טונה",
+      "summary": "3 מנות · ארוחה מבושלת",
+      "minutes": 15,
+      "difficulty": "בינוני",
+      "emoji": "🍝",
+      "isExpress": false,
+      "servings": "3 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "pasta",
+        "tuna",
+        "tomato",
+        "tomatopaste",
+        "olives"
+      ],
+      "ingredients": [
+        "250 גרם פסטה (מכל סוג)",
+        "1 קופסת טונה במים",
+        "2 כפות רסק עגבניות",
+        "1 עגבנייה בשלה קצוצה",
+        "חופן זיתים"
+      ],
+      "steps": [
+        "מבשלים פסטה.",
+        "מחממים רסק ועגבנייה 5 דקות.",
+        "מוסיפים טונה וזיתים, מערבבים עם הפסטה."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "בטטה אפויה עם גבינה לבנה וטחינה",
+      "summary": "2 מנות · ארוחה מבושלת",
+      "minutes": 45,
+      "difficulty": "בינוני",
+      "emoji": "🥣",
+      "isExpress": false,
+      "servings": "2 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "sweetpotato",
+        "whitecheese",
+        "tahini"
+      ],
+      "ingredients": [
+        "2 בטטות",
+        "4 כפות גבינה לבנה 5%",
+        "2 כפות טחינה גולמית",
+        "קורט מלח"
+      ],
+      "steps": [
+        "אופים את הבטטות כ-40 דקות ב-200 מעלות עד ריכוך.",
+        "חוצים לאורך ופורסים.",
+        "ממלאים בגבינה לבנה ומטפטפים טחינה."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "לביבות בטטה",
+      "summary": "10 לביבות · ארוחה מבושלת",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🥞",
+      "isExpress": false,
+      "servings": "10 לביבות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "sweetpotato",
+        "egg",
+        "oats"
+      ],
+      "ingredients": [
+        "2 כוסות בטטה מבושלת ומעוכה",
+        "2 ביצים",
+        "4 כפות שיבולת שועל דקה (קוואקר)",
+        "קורט קינמון"
+      ],
+      "steps": [
+        "מערבבים את כל המרכיבים.",
+        "יוצקים כפות למחבת חמה עם מעט שמן.",
+        "מטגנים 3 דקות מכל צד (או אופים 20 דקות ב-190)."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "מאפינס בטטה",
+      "summary": "10 מאפינס · מתוק",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "🧁",
+      "isExpress": false,
+      "servings": "10 מאפינס",
+      "mealType": "מתוקים",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "sweetpotato",
+        "egg",
+        "wholeflour"
+      ],
+      "ingredients": [
+        "1 כוס בטטה מבושלת ומעוכה",
+        "2 ביצים",
+        "1 כוס קמח מלא",
+        "1/4 כוס שמן קנולה",
+        "1 כפית אבקת אפייה",
+        "1 כפית קינמון"
+      ],
+      "steps": [
+        "מערבבים בטטה, ביצים ושמן.",
+        "מוסיפים קמח, אבקת אפייה וקינמון.",
+        "יוצקים לתבנית ואופים 20 דקות ב-180 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "קציצות עוף עם בטטה וגזר",
+      "summary": "הבטטה שומרת על הקציצה עסיסית בלי להוסיף שמן – ומגניבה לתוכה ירק.",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "🧆",
+      "isExpress": false,
+      "servings": "14 קציצות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "chicken",
+        "sweetpotato",
+        "carrot",
+        "egg"
+      ],
+      "ingredients": [
+        "400 גרם חזה עוף טחון",
+        "1 בטטה קטנה מגוררת",
+        "1 גזר מגורר",
+        "1 ביצה",
+        "3 כפות שיבולת שועל דקה (קוואקר)"
+      ],
+      "steps": [
+        "מערבבים את כל המרכיבים.",
+        "יוצרים קציצות ומסדרים על נייר אפייה.",
+        "אופים 22 דקות ב-190 מעלות."
+      ],
+      "serveWith": null,
+      "boost": "הבטטה שומרת על הקציצה עסיסית בלי להוסיף שמן – ומגניבה לתוכה ירק.",
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "עוגיות חמאת בוטנים",
+      "summary": "14 עוגיות · מתוק",
+      "minutes": 20,
+      "difficulty": "בינוני",
+      "emoji": "🍪",
+      "isExpress": false,
+      "servings": "14 עוגיות",
+      "mealType": "מתוקים",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "peanutbutter",
+        "egg",
+        "oats"
+      ],
+      "ingredients": [
+        "1 כוס חמאת בוטנים טבעית",
+        "1 ביצה",
+        "1/2 כוס שיבולת שועל דקה (קוואקר)",
+        "3 כפות סילאן או מייפל"
+      ],
+      "steps": [
+        "מערבבים את כל המרכיבים.",
+        "יוצרים כדורים ומשטחים במזלג.",
+        "אופים 10 דקות ב-180 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "קוביות טופו ברוטב חמאת בוטנים וסויה",
+      "summary": "אורז או ירקות מוקפצים.",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "⬜",
+      "isExpress": false,
+      "servings": "3 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "tofu",
+        "peanutbutter"
+      ],
+      "ingredients": [
+        "300 גרם טופו חתוך לקוביות",
+        "2 כפות חמאת בוטנים טבעית",
+        "2 כפות רוטב סויה",
+        "1 כף מייפל",
+        "2 כפות מים"
+      ],
+      "steps": [
+        "מערבבים חמאת בוטנים, סויה, מייפל ומים לרוטב.",
+        "מצפים את קוביות הטופו.",
+        "אופים 25 דקות ב-200 מעלות, הופכים באמצע."
+      ],
+      "serveWith": "אורז או ירקות מוקפצים.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "חיתוכיות חמאת בוטנים ושוקולד",
+      "summary": "12 חתיכות · מתוק",
+      "minutes": 15,
+      "difficulty": "בינוני",
+      "emoji": "🍫",
+      "isExpress": false,
+      "servings": "12 חתיכות",
+      "mealType": "מתוקים",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "peanutbutter",
+        "oats"
+      ],
+      "ingredients": [
+        "1 כוס חמאת בוטנים טבעית",
+        "1.5 כוסות שיבולת שועל דקה (קוואקר)",
+        "3 כפות מייפל",
+        "80 גרם שוקולד מריר"
+      ],
+      "steps": [
+        "מערבבים חמאת בוטנים, שיבולת שועל ומייפל ומהדסים לתבנית מרופדת.",
+        "ממיסים שוקולד ויוצקים מעל.",
+        "מקפיאים שעה וחותכים לריבועים."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "ממרח שוקולד ביתי",
+      "summary": "בלי שמן דקלים ובלי תוספות – טעים על פרוסת לחם מלא או לצד פירות.",
+      "minutes": 10,
+      "difficulty": "קל",
+      "emoji": "🍫",
+      "isExpress": true,
+      "servings": "צנצנת קטנה",
+      "mealType": "מתוקים",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "peanutbutter",
+        "tahini"
+      ],
+      "ingredients": [
+        "1/2 כוס חמאת בוטנים טבעית או טחינה גולמית",
+        "80 גרם שוקולד מריר מומס",
+        "1-2 כפות מייפל"
+      ],
+      "steps": [
+        "ממיסים שוקולד במיקרו או על בן-מארי.",
+        "מערבבים פנימה את החמאה והמייפל.",
+        "שומרים בצנצנת אטומה במקרר."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "בלי שמן דקלים ובלי תוספות – טעים על פרוסת לחם מלא או לצד פירות.",
+      "tipKind": "winning"
+    },
+    {
+      "name": "סלט גזר מגורר",
+      "summary": "3-4 מנות · בלי בישול",
+      "minutes": 10,
+      "difficulty": "קל",
+      "emoji": "🥗",
+      "isExpress": true,
+      "servings": "3-4 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "carrot",
+        "apple"
+      ],
+      "ingredients": [
+        "3 גזרים מגוררים",
+        "1 תפוח עץ מגורר",
+        "מיץ מ-1/2 לימון",
+        "1 כף שמן זית",
+        "1 כפית סילאן (אופציונלי)"
+      ],
+      "steps": [
+        "מערבבים גזר ותפוח.",
+        "מתבלים בלימון, שמן זית וסילאן.",
+        "מגישים קר."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "מאפינס גזר (או עוגת גזר)",
+      "summary": "12 מאפינס · מתוק",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "🧁",
+      "isExpress": false,
+      "servings": "12 מאפינס",
+      "mealType": "מתוקים",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "carrot",
+        "egg",
+        "wholeflour",
+        "milk",
+        "soymilk"
+      ],
+      "ingredients": [
+        "2 כוסות גזר מגורר דק",
+        "3 ביצים",
+        "1 כוס קמח מלא",
+        "1/3 כוס שמן זית או קנולה",
+        "2/3 כוס סילאן",
+        "1 כפית קינמון",
+        "1 כפית אבקת אפייה",
+        "1/2 כפית סודה לשתייה",
+        "1/4 כוס חלב או משקה סויה"
+      ],
+      "steps": [
+        "מערבבים ביצים, שמן, סילאן וחלב, ומוסיפים גזר.",
+        "מוסיפים קמח, אבקת אפייה, סודה לשתייה וקינמון בערבוב קצר.",
+        "יוצקים לתבנית ואופים 18-20 דקות ב-180 מעלות (כעוגה בתבנית אינגליש קייק – כ-40 דקות)."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "לביבות גזר",
+      "summary": "10 לביבות · ארוחה מבושלת",
+      "minutes": 20,
+      "difficulty": "בינוני",
+      "emoji": "🥞",
+      "isExpress": false,
+      "servings": "10 לביבות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "carrot",
+        "egg",
+        "cheese",
+        "oats"
+      ],
+      "ingredients": [
+        "2 גזרים מגוררים דק",
+        "2 ביצים",
+        "50 גרם גבינה צהובה או מוצרלה מגוררת",
+        "4 כפות שיבולת שועל דקה (קוואקר)"
+      ],
+      "steps": [
+        "מערבבים את כל המרכיבים.",
+        "יוצקים כפות למחבת חמה עם מעט שמן.",
+        "מטגנים 3 דקות מכל צד."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "צ'יפס גזר בתנור",
+      "summary": "2-3 מנות · ארוחה מבושלת",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "🍘",
+      "isExpress": false,
+      "servings": "2-3 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "carrot"
+      ],
+      "ingredients": [
+        "3 גזרים",
+        "1 כף שמן זית",
+        "קורט מלח ופפריקה"
+      ],
+      "steps": [
+        "פורסים גזר לרצועות דקות עם קולפן.",
+        "מערבבים עם שמן ותבלינים.",
+        "אופים 20-25 דקות ב-200 מעלות עד קריספיות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "לביבות ברוקולי",
+      "summary": "10 לביבות · ארוחה מבושלת",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🥞",
+      "isExpress": false,
+      "servings": "10 לביבות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "broccoli",
+        "egg",
+        "cheese",
+        "oats"
+      ],
+      "ingredients": [
+        "2 כוסות פרחי ברוקולי מבושלים וקצוצים (טרי או קפוא)",
+        "2 ביצים",
+        "50 גרם גבינה צהובה או מוצרלה מגוררת",
+        "4 כפות שיבולת שועל דקה (קוואקר)"
+      ],
+      "steps": [
+        "מערבבים את כל המרכיבים.",
+        "יוצרים לביבות ומסדרים על נייר אפייה.",
+        "אופים 20 דקות ב-190 מעלות או מטגנים קלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "פשטידת ברוקולי",
+      "summary": "6 מנות · ארוחה מבושלת",
+      "minutes": 40,
+      "difficulty": "בינוני",
+      "emoji": "🥧",
+      "isExpress": false,
+      "servings": "6 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "broccoli",
+        "egg",
+        "cheese",
+        "yogurt"
+      ],
+      "ingredients": [
+        "4 כוסות פרחי ברוקולי (טרי או קפוא)",
+        "4 ביצים",
+        "1 גביע יוגורט טבעי",
+        "80 גרם גבינה צהובה או מוצרלה מגוררת",
+        "קורט מלח"
+      ],
+      "steps": [
+        "מבשלים ברוקולי ומועכים גס.",
+        "מערבבים עם ביצים, יוגורט וגבינה.",
+        "אופים בתבנית 30 דקות ב-180 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "קציצות עדשים כתומות",
+      "summary": "בפיתה מלאה עם ירקות וטחינה.",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "🧆",
+      "isExpress": false,
+      "servings": "12 קציצות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "orangelentils",
+        "carrot",
+        "egg",
+        "oats"
+      ],
+      "ingredients": [
+        "1 כוס עדשים כתומות מבושלות ומסוננות",
+        "1 גזר מגורר",
+        "1 ביצה",
+        "1/2 כוס שיבולת שועל דקה (קוואקר)",
+        "1/2 כפית כמון"
+      ],
+      "steps": [
+        "מועכים את העדשים.",
+        "מערבבים עם שאר המרכיבים ויוצרים קציצות.",
+        "אופים 20 דקות ב-190 מעלות."
+      ],
+      "serveWith": "בפיתה מלאה עם ירקות וטחינה.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "שוקולד פצפוצי קינואה",
+      "summary": "קערה · מתוק",
+      "minutes": 15,
+      "difficulty": "בינוני",
+      "emoji": "🍫",
+      "isExpress": false,
+      "servings": "קערה",
+      "mealType": "מתוקים",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "quinoa"
+      ],
+      "ingredients": [
+        "1/2 כוס קינואה",
+        "100 גרם שוקולד מריר",
+        "קורט מלח"
+      ],
+      "steps": [
+        "קולים קינואה יבשה במחבת 5 דקות עד שמתפצפצת.",
+        "ממיסים שוקולד ומערבבים פנימה.",
+        "מפזרים על נייר אפייה, מקפיאים 20 דקות ושוברים לחתיכות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "שייק חלבה",
+      "summary": "הטחינה מוסיפה סידן ושומן טוב שמאריך את השובע – שייק שמרגיש כמו קינוח.",
+      "minutes": 5,
+      "difficulty": "קל",
+      "emoji": "🥤",
+      "isExpress": true,
+      "servings": "2 כוסות",
+      "mealType": "מתוקים",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "tahini",
+        "banana",
+        "yogurt",
+        "milk"
+      ],
+      "ingredients": [
+        "1/2 כוס יוגורט טבעי או חלב/משקה סויה",
+        "1 כף טחינה גולמית",
+        "1 בננה קפואה",
+        "1 כפית סילאן"
+      ],
+      "steps": [
+        "מכניסים הכול לבלנדר.",
+        "טוחנים דקה עד חלק.",
+        "מגישים מיד."
+      ],
+      "serveWith": null,
+      "boost": "הטחינה מוסיפה סידן ושומן טוב שמאריך את השובע – שייק שמרגיש כמו קינוח.",
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "עוגיות טחינה",
+      "summary": "16 עוגיות · מתוק",
+      "minutes": 20,
+      "difficulty": "בינוני",
+      "emoji": "🍪",
+      "isExpress": false,
+      "servings": "16 עוגיות",
+      "mealType": "מתוקים",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "tahini",
+        "wholeflour"
+      ],
+      "ingredients": [
+        "1 כוס טחינה גולמית",
+        "1/2 כוס סילאן או מייפל",
+        "1.5 כוסות קמח מלא",
+        "1/2 כפית אבקת אפייה"
+      ],
+      "steps": [
+        "מערבבים לבצק רך.",
+        "יוצרים כדורים ומשטחים קלות.",
+        "אופים 10-12 דקות ב-170 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "קוביות עוף עם ירקות וקוסקוס",
+      "summary": "3-4 מנות · ארוחה מבושלת",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🍚",
+      "isExpress": false,
+      "servings": "3-4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "couscous",
+        "chicken",
+        "zucchini",
+        "carrot",
+        "pepper"
+      ],
+      "ingredients": [
+        "300 גרם חזה עוף בקוביות",
+        "1 קישוא",
+        "1 גזר",
+        "1/2 פלפל",
+        "1 כוס קוסקוס מלא",
+        "1 כף שמן זית",
+        "1 כפית כורכום"
+      ],
+      "steps": [
+        "מטגנים עוף בשמן 5 דקות.",
+        "מוסיפים ירקות חתוכים וכורכום ל-7 דקות.",
+        "מכינים קוסקוס לפי ההוראות ומערבבים."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "קוסקוס וסלט ירקות",
+      "summary": "4 מנות · ארוחה מבושלת",
+      "minutes": 15,
+      "difficulty": "בינוני",
+      "emoji": "🍚",
+      "isExpress": false,
+      "servings": "4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "couscous",
+        "cucumber",
+        "tomato",
+        "pepper",
+        "feta"
+      ],
+      "ingredients": [
+        "1 כוס קוסקוס מלא",
+        "1 מלפפון",
+        "2 עגבניות",
+        "1/2 פלפל",
+        "50 גרם פטה או בולגרית",
+        "2 כפות שמן זית ומיץ לימון"
+      ],
+      "steps": [
+        "מכינים קוסקוס לפי ההוראות ומצננים.",
+        "חותכים ירקות לקוביות.",
+        "מערבבים עם שמן זית, לימון ופטה מפורקת."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "בורגול בסיסי",
+      "summary": "מגישים לצד חלבון (קציצה, עוף או ביצה) וירקות – כך הבורגול הופך לארוחה שלמה.",
+      "minutes": 15,
+      "difficulty": "בינוני",
+      "emoji": "🍚",
+      "isExpress": false,
+      "servings": "3-4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "bulgur"
+      ],
+      "ingredients": [
+        "1 כוס בורגול",
+        "1.5 כוסות מים רותחים",
+        "1 כף שמן זית",
+        "קורט מלח"
+      ],
+      "steps": [
+        "שופכים מים רותחים על הבורגול ומכסים.",
+        "ממתינים 12 דקות.",
+        "מפרידים במזלג ומגישים."
+      ],
+      "serveWith": "מגישים לצד חלבון (קציצה, עוף או ביצה) וירקות – כך הבורגול הופך לארוחה שלמה.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "תבשיל בורגול עם ירקות",
+      "summary": "4 מנות · ארוחה מבושלת",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🍲",
+      "isExpress": false,
+      "servings": "4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "bulgur",
+        "zucchini",
+        "carrot",
+        "peas",
+        "tomatopaste"
+      ],
+      "ingredients": [
+        "1 כוס בורגול",
+        "1 קישוא בקוביות",
+        "1 גזר בקוביות",
+        "1/2 כוס אפונה (משימורים או קפואה)",
+        "1 כף רסק עגבניות",
+        "1.5 כוסות מים"
+      ],
+      "steps": [
+        "מטגנים ירקות 5 דקות.",
+        "מוסיפים רסק, בורגול ומים.",
+        "מבשלים מכוסה 12 דקות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "מג'דרה בורגול",
+      "summary": "4 מנות · ארוחה מבושלת",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "🍚",
+      "isExpress": false,
+      "servings": "4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "bulgur",
+        "lentils"
+      ],
+      "ingredients": [
+        "1 כוס עדשים שחורות או ירוקות",
+        "1 כוס בורגול",
+        "2 בצלים פרוסים",
+        "2 כפות שמן זית",
+        "1 כפית כמון"
+      ],
+      "steps": [
+        "מבשלים עדשים 10 דקות.",
+        "מוסיפים בורגול ומבשלים 10 דקות נוספות.",
+        "מטגנים בצל ומערבבים פנימה."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "קציצות עם בורגול",
+      "summary": "14 קציצות · ארוחה מבושלת",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "🧆",
+      "isExpress": false,
+      "servings": "14 קציצות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "bulgur",
+        "beef",
+        "egg"
+      ],
+      "ingredients": [
+        "400 גרם בשר בקר טחון",
+        "1/2 כוס בורגול שהושרה 10 דקות ונסחט",
+        "1 ביצה",
+        "מלח ופלפל"
+      ],
+      "steps": [
+        "מערבבים את כל המרכיבים.",
+        "יוצרים קציצות.",
+        "מטגנים 4 דקות מכל צד או אופים 20 דקות ב-190 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "עוף עם בורגול בתנור",
+      "summary": "4 מנות · ארוחה מבושלת",
+      "minutes": 45,
+      "difficulty": "בינוני",
+      "emoji": "🍚",
+      "isExpress": false,
+      "servings": "4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "bulgur",
+        "chicken",
+        "tomatopaste"
+      ],
+      "ingredients": [
+        "500 גרם חתיכות עוף",
+        "1 כוס בורגול",
+        "1 כף רסק עגבניות",
+        "1.5 כוסות מים",
+        "פפריקה"
+      ],
+      "steps": [
+        "מערבבים בורגול עם מים ורסק בתבנית.",
+        "מניחים את העוף מעל ומתבלים.",
+        "מכסים ואופים 35 דקות ב-190 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "תבשיל כוסמת עם ירקות כתומים",
+      "summary": "4 מנות · ארוחה מבושלת",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🍲",
+      "isExpress": false,
+      "servings": "4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "buckwheat",
+        "carrot",
+        "sweetpotato"
+      ],
+      "ingredients": [
+        "1 כוס כוסמת",
+        "2 גזרים פרוסים",
+        "1 בטטה קטנה בקוביות",
+        "2 כוסות מים",
+        "1 כף שמן זית"
+      ],
+      "steps": [
+        "מטגנים ירקות 5 דקות.",
+        "מוסיפים כוסמת ומים.",
+        "מבשלים מכוסה 15 דקות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "כוסמת עם בצל מקורמל ועוף",
+      "summary": "3-4 מנות · ארוחה מבושלת",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "🍚",
+      "isExpress": false,
+      "servings": "3-4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "buckwheat",
+        "chicken"
+      ],
+      "ingredients": [
+        "1 כוס כוסמת",
+        "300 גרם קוביות עוף",
+        "2 בצלים פרוסים",
+        "1 כף שמן זית",
+        "1.5 כוסות מים"
+      ],
+      "steps": [
+        "מטגנים בצל 10 דקות עד קרמליזציה.",
+        "מוסיפים עוף ל-5 דקות.",
+        "מוסיפים כוסמת ומים ומבשלים מכוסה 15 דקות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "קרקרים מקמח מלא",
+      "summary": "20 קרקרים · ארוחה מבושלת",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🍘",
+      "isExpress": false,
+      "servings": "20 קרקרים",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "wholeflour"
+      ],
+      "ingredients": [
+        "1 כוס קמח מלא",
+        "3 כפות שמן זית",
+        "1/3 כוס מים",
+        "קורט מלח",
+        "שומשום או זעתר"
+      ],
+      "steps": [
+        "לשים את כל המרכיבים לבצק.",
+        "מרדדים דק בין שני ניירות אפייה וחותכים לריבועים.",
+        "אופים 12-15 דקות ב-180 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "פוקאצ'ת זיתים מקמח מלא",
+      "summary": "8 מנות · ארוחה מבושלת",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "🍞",
+      "isExpress": false,
+      "servings": "8 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "wholeflour",
+        "olives",
+        "yogurt"
+      ],
+      "ingredients": [
+        "1 גביע יוגורט טבעי",
+        "1.5 כוסות קמח מלא",
+        "1 כפית אבקת אפייה",
+        "חופן זיתים חתוכים",
+        "1 כף שמן זית"
+      ],
+      "steps": [
+        "לשים יוגורט, קמח ואבקת אפייה לבצק.",
+        "משטחים בתבנית ונועצים זיתים פנימה.",
+        "מורחים שמן זית ואופים 20 דקות ב-190 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "סביח ביתי",
+      "summary": "2 מנות · ארוחה מבושלת",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🥙",
+      "isExpress": false,
+      "servings": "2 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "pita",
+        "eggplant",
+        "egg",
+        "tahini",
+        "cucumber",
+        "tomato"
+      ],
+      "ingredients": [
+        "2 פיתות מלאות",
+        "1 חציל פרוס לעיגולים",
+        "2 ביצים קשות",
+        "2 כפות טחינה גולמית",
+        "1 מלפפון ו-1 עגבנייה קצוצים"
+      ],
+      "steps": [
+        "צולים פרוסות חציל 20 דקות ב-200 מעלות.",
+        "מכינים סלט ופורסים ביצים.",
+        "ממלאים את הפיתה בחציל, ביצה, סלט וטחינה."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "פיתה זעתר בתנור",
+      "summary": "2 מנות · ארוחה מבושלת",
+      "minutes": 10,
+      "difficulty": "קל",
+      "emoji": "🫓",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "pita"
+      ],
+      "ingredients": [
+        "2 פיתות מלאות",
+        "2 כפות שמן זית",
+        "2 כפות זעתר"
+      ],
+      "steps": [
+        "מערבבים זעתר עם שמן זית.",
+        "מורחים על הפיתות.",
+        "אופים 6-8 דקות ב-200 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "פיצה פיתה",
+      "summary": "2 מנות · ארוחה מבושלת",
+      "minutes": 10,
+      "difficulty": "קל",
+      "emoji": "🍕",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "pita",
+        "tomatopaste",
+        "cheese",
+        "olives"
+      ],
+      "ingredients": [
+        "2 פיתות מלאות",
+        "3 כפות רסק עגבניות",
+        "60 גרם גבינה צהובה או מוצרלה מגוררת",
+        "זיתים וירקות לתוספות"
+      ],
+      "steps": [
+        "מורחים רסק עגבניות על הפיתות.",
+        "מפזרים גבינה ותוספות.",
+        "אופים 6-8 דקות ב-200 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "שעועית לבנה ברוטב עגבניות",
+      "summary": "לחם מלא לספיגה.",
+      "minutes": 20,
+      "difficulty": "בינוני",
+      "emoji": "🫘",
+      "isExpress": false,
+      "servings": "3-4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "whitebeans",
+        "tomatopaste",
+        "tomato"
+      ],
+      "ingredients": [
+        "1 קופסת שעועית לבנה מסוננת",
+        "2 כפות רסק עגבניות",
+        "2 עגבניות בשלות",
+        "1 כף שמן זית",
+        "1/2 כוס מים",
+        "1 כפית פפריקה"
+      ],
+      "steps": [
+        "מבשלים רסק, עגבניות ומים 10 דקות.",
+        "מוסיפים שעועית ומבשלים 8 דקות נוספות.",
+        "מועכים קלות חלק מהשעועית לרוטב סמיך."
+      ],
+      "serveWith": "לחם מלא לספיגה.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "שעועית לבנה מתובלת בתנור",
+      "summary": "נשנוש מעולה במקום חטיף – כמו חומוס צ'יפס, רק משעועית.",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "🫘",
+      "isExpress": false,
+      "servings": "3 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "whitebeans"
+      ],
+      "ingredients": [
+        "1 קופסת שעועית לבנה מסוננת ומיובשת היטב",
+        "1 כף שמן זית",
+        "פפריקה ומלח"
+      ],
+      "steps": [
+        "מערבבים שעועית עם שמן ותבלינים.",
+        "אופים 25 דקות ב-200 מעלות, מערבבים באמצע.",
+        "מצננים לקריספיות מלאה."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "נשנוש מעולה במקום חטיף – כמו חומוס צ'יפס, רק משעועית.",
+      "tipKind": "winning"
+    },
+    {
+      "name": "תבשיל שעועית אדומה",
+      "summary": "אורז או טורטייה מלאה.",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "🍲",
+      "isExpress": false,
+      "servings": "4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "redbeans",
+        "tomatopaste",
+        "tomato",
+        "pepper"
+      ],
+      "ingredients": [
+        "1 קופסת שעועית אדומה מסוננת",
+        "2 כפות רסק עגבניות",
+        "2 עגבניות",
+        "1/2 פלפל",
+        "1 כוס מים",
+        "כמון ופפריקה"
+      ],
+      "steps": [
+        "מבשלים עגבניות, פלפל ורסק 10 דקות.",
+        "מוסיפים שעועית ומים.",
+        "מבשלים 15 דקות נוספות."
+      ],
+      "serveWith": "אורז או טורטייה מלאה.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "בר מקסיקני",
+      "summary": "3-4 מנות · ארוחה מבושלת",
+      "minutes": 15,
+      "difficulty": "בינוני",
+      "emoji": "🌯",
+      "isExpress": false,
+      "servings": "3-4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "tortilla",
+        "redbeans",
+        "cheese",
+        "corn",
+        "avocado",
+        "tomato"
+      ],
+      "ingredients": [
+        "4 טורטיות מקמח מלא",
+        "1 קופסת שעועית אדומה מחוממת (או תבשיל שעועית)",
+        "1/2 כוס גבינה צהובה או מוצרלה מגוררת",
+        "1/2 כוס תירס",
+        "1 אבוקדו",
+        "1 עגבנייה קצוצה"
+      ],
+      "steps": [
+        "מחממים שעועית.",
+        "חותכים ירקות ואבוקדו לקערות.",
+        "מסדרים הכול על השולחן – וכל ילד מרכיב טורטייה בעצמו."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "דאל עדשים כתומות",
+      "summary": "אורז או פיתה מלאה.",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "🍲",
+      "isExpress": false,
+      "servings": "4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "orangelentils",
+        "tomato"
+      ],
+      "ingredients": [
+        "1 כוס עדשים כתומות",
+        "2 עגבניות בשלות",
+        "1 כפית כורכום",
+        "1/2 כפית קארי עדין",
+        "3 כוסות מים",
+        "1 כף שמן זית"
+      ],
+      "steps": [
+        "מבשלים עדשים עם עגבניות, תבלינים ומים.",
+        "מבשלים 25 דקות עד מרקם קרמי.",
+        "מתקנים מלח ומגישים."
+      ],
+      "serveWith": "אורז או פיתה מלאה.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "רוטב אדום עם עדשים כתומות לפסטה",
+      "summary": "העדשים נמסות ברוטב ומוסיפות חלבון וברזל – בלי שהילדים שמים לב.",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🍝",
+      "isExpress": false,
+      "servings": "4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "pasta",
+        "orangelentils",
+        "tomatopaste",
+        "tomato"
+      ],
+      "ingredients": [
+        "250 גרם פסטה (מכל סוג)",
+        "1/2 כוס עדשים כתומות (שלמות או טחונות גס)",
+        "3 כפות רסק עגבניות",
+        "2 עגבניות בשלות",
+        "2 כוסות מים"
+      ],
+      "steps": [
+        "מבשלים עדשים עם רסק, עגבניות ומים 18 דקות.",
+        "מבשלים פסטה בנפרד.",
+        "מערבבים ומגישים."
+      ],
+      "serveWith": null,
+      "boost": "העדשים נמסות ברוטב ומוסיפות חלבון וברזל – בלי שהילדים שמים לב.",
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "קציצות אפונה וגזר",
+      "summary": "12 קציצות · ארוחה מבושלת",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🧆",
+      "isExpress": false,
+      "servings": "12 קציצות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "peas",
+        "carrot",
+        "egg",
+        "oats"
+      ],
+      "ingredients": [
+        "1.5 כוסות אפונה מבושלת (משימורים או קפואה)",
+        "1 גזר מגורר",
+        "1 ביצה",
+        "1/2 כוס שיבולת שועל דקה (קוואקר)"
+      ],
+      "steps": [
+        "מועכים אפונה במזלג.",
+        "מערבבים עם שאר המרכיבים ויוצרים קציצות.",
+        "אופים 20 דקות ב-190 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "אפונה ברוטב אדום (כמו בצהרונים)",
+      "summary": "אורז לבן או פירה.",
+      "minutes": 20,
+      "difficulty": "בינוני",
+      "emoji": "🟢",
+      "isExpress": false,
+      "servings": "3-4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "peas",
+        "tomatopaste",
+        "tomato",
+        "carrot"
+      ],
+      "ingredients": [
+        "2 כוסות אפונה (משימורים או קפואה)",
+        "2 כפות רסק עגבניות",
+        "1 עגבנייה בשלה",
+        "1 גזר פרוס",
+        "1 כוס מים",
+        "קורט סוכר"
+      ],
+      "steps": [
+        "מבשלים רסק, עגבנייה ומים 8 דקות.",
+        "מוסיפים אפונה וגזר.",
+        "מבשלים 10 דקות נוספות."
+      ],
+      "serveWith": "אורז לבן או פירה.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "קציצות הודו",
+      "summary": "12 קציצות · ארוחה מבושלת",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🧆",
+      "isExpress": false,
+      "servings": "12 קציצות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "turkey",
+        "egg",
+        "oats",
+        "carrot"
+      ],
+      "ingredients": [
+        "400 גרם הודו טחון",
+        "1 ביצה",
+        "1/2 כוס שיבולת שועל דקה (קוואקר)",
+        "1 גזר מגורר",
+        "מלח ופלפל"
+      ],
+      "steps": [
+        "מערבבים את כל המרכיבים.",
+        "יוצרים קציצות.",
+        "מטגנים 4 דקות מכל צד או אופים 20 דקות ב-190 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "הודו עם בורגול",
+      "summary": "4 מנות · ארוחה מבושלת",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "🍚",
+      "isExpress": false,
+      "servings": "4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "turkey",
+        "bulgur"
+      ],
+      "ingredients": [
+        "300 גרם הודו טחון",
+        "1 כוס בורגול",
+        "1.5 כוסות מים",
+        "1 כף שמן זית",
+        "פפריקה"
+      ],
+      "steps": [
+        "מצריבים הודו במחבת.",
+        "מוסיפים בורגול ומים.",
+        "מבשלים מכוסה 15 דקות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "קציצות דג",
+      "summary": "12 קציצות · ארוחה מבושלת",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🧆",
+      "isExpress": false,
+      "servings": "12 קציצות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "fish",
+        "egg",
+        "oats",
+        "carrot"
+      ],
+      "ingredients": [
+        "400 גרם פילה דג (טרי או קפוא מופשר)",
+        "1 ביצה",
+        "1/2 כוס שיבולת שועל דקה (קוואקר)",
+        "1 גזר מגורר",
+        "מיץ מ-1/2 לימון"
+      ],
+      "steps": [
+        "טוחנים את הדג בבלנדר.",
+        "מערבבים עם שאר המרכיבים ויוצרים קציצות.",
+        "מטגנים 4 דקות מכל צד או אופים 20 דקות ב-190 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "פילה דג בתנור",
+      "summary": "אורז או פירה וירק בצד.",
+      "minutes": 20,
+      "difficulty": "בינוני",
+      "emoji": "🐟",
+      "isExpress": false,
+      "servings": "3 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": true,
+      "pantryKeys": [
+        "fish"
+      ],
+      "ingredients": [
+        "3 פילה דג (טרי או קפוא מופשר)",
+        "1 כף שמן זית",
+        "מיץ מ-1/2 לימון",
+        "קורט מלח"
+      ],
+      "steps": [
+        "מניחים את הפילה בתבנית.",
+        "מתבלים בשמן, לימון ומלח.",
+        "אופים 12-15 דקות ב-190 מעלות."
+      ],
+      "serveWith": "אורז או פירה וירק בצד.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "מאפינס זיתים",
+      "summary": "מצוין לקופסה של הגן.",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🧁",
+      "isExpress": false,
+      "servings": "10 מאפינס",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "olives",
+        "wholeflour",
+        "yogurt",
+        "egg",
+        "cheese"
+      ],
+      "ingredients": [
+        "1 גביע יוגורט טבעי",
+        "2 ביצים",
+        "1.5 כוסות קמח מלא",
+        "1/2 כוס זיתים חתוכים",
+        "50 גרם גבינה צהובה או מוצרלה מגוררת",
+        "1 כפית אבקת אפייה"
+      ],
+      "steps": [
+        "מערבבים יוגורט וביצים.",
+        "מוסיפים קמח, אבקת אפייה, זיתים וגבינה.",
+        "יוצקים לתבנית ואופים 18 דקות ב-180 מעלות."
+      ],
+      "serveWith": "מצוין לקופסה של הגן.",
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "סלט כרוב",
+      "summary": "4 מנות · בלי בישול",
+      "minutes": 10,
+      "difficulty": "קל",
+      "emoji": "🥗",
+      "isExpress": true,
+      "servings": "4 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "cabbage",
+        "carrot",
+        "apple"
+      ],
+      "ingredients": [
+        "1/4 כרוב לבן קצוץ דק",
+        "1 גזר מגורר",
+        "1 תפוח עץ מגורר",
+        "מיץ מ-1/2 לימון",
+        "1 כף שמן זית",
+        "1 כפית סילאן"
+      ],
+      "steps": [
+        "מערבבים כרוב, גזר ותפוח.",
+        "מתבלים בלימון, שמן זית וסילאן.",
+        "מגישים קר."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "כרוב ממולא",
+      "summary": "5-6 מנות · ארוחה מבושלת",
+      "minutes": 50,
+      "difficulty": "בינוני",
+      "emoji": "🥬",
+      "isExpress": false,
+      "servings": "5-6 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "cabbage",
+        "rice",
+        "beef",
+        "tomatopaste"
+      ],
+      "ingredients": [
+        "1 כרוב",
+        "300 גרם בשר בקר טחון",
+        "1/2 כוס אורז לבן",
+        "2 כפות רסק עגבניות",
+        "2 כוסות מים"
+      ],
+      "steps": [
+        "משרים עלי כרוב במים רותחים עד ריכוך.",
+        "ממלאים בבשר ואורז ומגלגלים.",
+        "מבשלים ברוטב 35 דקות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "כרוב בתנור",
+      "summary": "3-4 מנות · ארוחה מבושלת",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "🥬",
+      "isExpress": false,
+      "servings": "3-4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "cabbage"
+      ],
+      "ingredients": [
+        "1/2 כרוב פרוס לצלחות עבות",
+        "2 כפות שמן זית",
+        "מלח ופפריקה"
+      ],
+      "steps": [
+        "מסדרים פרוסות כרוב בתבנית.",
+        "מורחים שמן ומתבלים.",
+        "אופים 25 דקות ב-200 מעלות עד שהקצוות מזהיבים."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "לביבות כרובית",
+      "summary": "10 לביבות · ארוחה מבושלת",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🥞",
+      "isExpress": false,
+      "servings": "10 לביבות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "cauliflower",
+        "egg",
+        "cheese",
+        "oats"
+      ],
+      "ingredients": [
+        "2 כוסות כרובית מבושלת ומעוכה (טריה או קפואה)",
+        "2 ביצים",
+        "50 גרם גבינה צהובה או מוצרלה מגוררת",
+        "4 כפות שיבולת שועל דקה (קוואקר)"
+      ],
+      "steps": [
+        "מערבבים את כל המרכיבים.",
+        "יוצרים לביבות ומסדרים על נייר אפייה.",
+        "אופים 20 דקות ב-190 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "פשטידת כרובית",
+      "summary": "6 מנות · ארוחה מבושלת",
+      "minutes": 40,
+      "difficulty": "בינוני",
+      "emoji": "🥧",
+      "isExpress": false,
+      "servings": "6 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "cauliflower",
+        "egg",
+        "cheese",
+        "yogurt"
+      ],
+      "ingredients": [
+        "1 כרובית (טריה או קפואה)",
+        "4 ביצים",
+        "1 גביע יוגורט טבעי",
+        "80 גרם גבינה צהובה או מוצרלה מגוררת",
+        "קורט מלח"
+      ],
+      "steps": [
+        "מבשלים כרובית ומועכים.",
+        "מערבבים עם ביצים, יוגורט וגבינה.",
+        "אופים 30 דקות ב-180 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "צ'יפס קולורבי בתנור",
+      "summary": "2-3 מנות · ארוחה מבושלת",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "🍘",
+      "isExpress": false,
+      "servings": "2-3 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "kohlrabi"
+      ],
+      "ingredients": [
+        "2 קולורבי",
+        "1 כף שמן זית",
+        "קורט מלח ופפריקה"
+      ],
+      "steps": [
+        "פורסים קולורבי לצ'יפס דקים.",
+        "מערבבים עם שמן ותבלינים.",
+        "אופים 20-25 דקות ב-200 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "לביבות קולורבי וגבינה",
+      "summary": "10 לביבות · ארוחה מבושלת",
+      "minutes": 20,
+      "difficulty": "בינוני",
+      "emoji": "🥞",
+      "isExpress": false,
+      "servings": "10 לביבות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "kohlrabi",
+        "cheese",
+        "egg",
+        "oats"
+      ],
+      "ingredients": [
+        "2 קולורבי מגוררים וסחוטים",
+        "2 ביצים",
+        "50 גרם גבינה צהובה או מוצרלה מגוררת",
+        "4 כפות שיבולת שועל דקה (קוואקר)"
+      ],
+      "steps": [
+        "מערבבים את כל המרכיבים.",
+        "יוצקים כפות למחבת חמה.",
+        "מטגנים 3 דקות מכל צד."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "טורטיות חסה",
+      "summary": "2-3 מנות · בלי בישול",
+      "minutes": 10,
+      "difficulty": "קל",
+      "emoji": "🥬",
+      "isExpress": true,
+      "servings": "2-3 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "lettuce",
+        "chicken",
+        "tuna",
+        "egg",
+        "corn",
+        "avocado",
+        "cheese"
+      ],
+      "ingredients": [
+        "עלי חסה גדולים ושלמים",
+        "מילויים לבחירה: קוביות עוף / טונה / ביצה קשה",
+        "תירס",
+        "אבוקדו",
+        "גבינה מגוררת"
+      ],
+      "steps": [
+        "שוטפים ומייבשים את העלים.",
+        "מסדרים את המילויים בקערות.",
+        "כל ילד ממלא ומגלגל לבד – כמו טורטייה."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "סירות חסה",
+      "summary": "2 מנות · בלי בישול",
+      "minutes": 10,
+      "difficulty": "קל",
+      "emoji": "🥬",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "lettuce",
+        "corn",
+        "cheese",
+        "egg",
+        "avocado",
+        "tuna",
+        "cucumber"
+      ],
+      "ingredients": [
+        "עלי חסה קטנים בצורת סירה",
+        "מילויים: תירס + גבינה + ביצה קשה / עוף + אבוקדו / טונה + מלפפון"
+      ],
+      "steps": [
+        "מסדרים עלים על צלחת הגשה.",
+        "ממלאים כפית מכל מילוי.",
+        "מגישים מיד."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "סלט חסה עם פרי",
+      "summary": "3-4 מנות · בלי בישול",
+      "minutes": 10,
+      "difficulty": "קל",
+      "emoji": "🥗",
+      "isExpress": true,
+      "servings": "3-4 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "lettuce",
+        "apple",
+        "grapes",
+        "yogurt"
+      ],
+      "ingredients": [
+        "ראש חסה קרוע",
+        "1 תפוח עץ בקוביות",
+        "חופן ענבים חצויים לאורכם",
+        "רוטב: 3 כפות יוגורט טבעי וסחיטת לימון"
+      ],
+      "steps": [
+        "קורעים חסה לקערה.",
+        "מוסיפים פרי.",
+        "מערבבים עם רוטב היוגורט."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": "לפעוטות עד גיל 5: יש לחתוך ענבים לאורכם לשניים או לארבע.",
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "קישוא בתנור",
+      "summary": "3 מנות · ארוחה מבושלת",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🥒",
+      "isExpress": false,
+      "servings": "3 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": true,
+      "pantryKeys": [
+        "zucchini",
+        "cheese"
+      ],
+      "ingredients": [
+        "2 קישואים פרוסים לעיגולים",
+        "1 כף שמן זית",
+        "30 גרם גבינה צהובה או מוצרלה מגוררת"
+      ],
+      "steps": [
+        "מסדרים עיגולי קישוא בתבנית.",
+        "מורחים שמן ומפזרים גבינה.",
+        "אופים 18 דקות ב-200 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "סלט קישוא טרי",
+      "summary": "3 מנות · בלי בישול",
+      "minutes": 10,
+      "difficulty": "קל",
+      "emoji": "🥗",
+      "isExpress": true,
+      "servings": "3 מנות",
+      "mealType": "בלי בישול",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "zucchini"
+      ],
+      "ingredients": [
+        "2 קישואים צעירים מגוררים על גס",
+        "מיץ מ-1/2 לימון",
+        "1 כף שמן זית",
+        "1 שן שום כתושה",
+        "קורט מלח"
+      ],
+      "steps": [
+        "מערבבים קישוא עם לימון, שמן ושום.",
+        "מתבלים במלח.",
+        "מגישים קר."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "לזניית חציל",
+      "summary": "5-6 מנות · ארוחה מבושלת",
+      "minutes": 45,
+      "difficulty": "בינוני",
+      "emoji": "🥧",
+      "isExpress": false,
+      "servings": "5-6 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "eggplant",
+        "tomatopaste",
+        "cheese",
+        "cottage"
+      ],
+      "ingredients": [
+        "2 חצילים פרוסים לאורך",
+        "3 כפות רסק עגבניות ו-1/2 כוס מים",
+        "1 מיכל קוטג' (250 גרם)",
+        "60 גרם גבינה צהובה או מוצרלה מגוררת"
+      ],
+      "steps": [
+        "צולים פרוסות חציל 15 דקות ב-200 מעלות.",
+        "מסדרים שכבות של חציל, רוטב וקוטג'.",
+        "מפזרים גבינה ואופים 20 דקות ב-190 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "פיצה חציל",
+      "summary": "2-3 מנות · ארוחה מבושלת",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🍕",
+      "isExpress": false,
+      "servings": "2-3 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": true,
+      "pantryKeys": [
+        "eggplant",
+        "tomatopaste",
+        "cheese",
+        "olives"
+      ],
+      "ingredients": [
+        "1 חציל פרוס לעיגולים עבים",
+        "3 כפות רסק עגבניות",
+        "60 גרם גבינה צהובה או מוצרלה מגוררת",
+        "זיתים חתוכים"
+      ],
+      "steps": [
+        "אופים עיגולי חציל 10 דקות ב-200 מעלות.",
+        "מורחים רסק ומפזרים גבינה וזיתים.",
+        "אופים 8 דקות נוספות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "תפוחי אדמה בתנור",
+      "summary": "3-4 מנות · ארוחה מבושלת",
+      "minutes": 35,
+      "difficulty": "בינוני",
+      "emoji": "🥔",
+      "isExpress": false,
+      "servings": "3-4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "potato"
+      ],
+      "ingredients": [
+        "3 תפוחי אדמה",
+        "2 כפות שמן זית",
+        "מלח ופפריקה"
+      ],
+      "steps": [
+        "חותכים לשיניים.",
+        "מערבבים עם שמן ותבלינים.",
+        "אופים 30 דקות ב-220 מעלות, הופכים באמצע."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "תפוח אדמה עם עוף בתנור",
+      "summary": "4 מנות · ארוחה מבושלת",
+      "minutes": 50,
+      "difficulty": "בינוני",
+      "emoji": "🥔",
+      "isExpress": false,
+      "servings": "4 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "potato",
+        "chicken"
+      ],
+      "ingredients": [
+        "4 תפוחי אדמה בקוביות",
+        "500 גרם חתיכות עוף",
+        "2 כפות שמן זית",
+        "פפריקה ו-2 שיני שום כתושות"
+      ],
+      "steps": [
+        "מערבבים את כל המרכיבים בתבנית.",
+        "אופים 45 דקות ב-200 מעלות.",
+        "מערבבים פעם אחת באמצע."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "שעועית ירוקה מוקפצת",
+      "summary": "3 מנות · ארוחה מבושלת",
+      "minutes": 15,
+      "difficulty": "בינוני",
+      "emoji": "🫘",
+      "isExpress": false,
+      "servings": "3 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": true,
+      "pantryKeys": [
+        "greenbeans"
+      ],
+      "ingredients": [
+        "300 גרם שעועית ירוקה",
+        "1 כף שמן זית",
+        "2 שיני שום",
+        "1 כפית רוטב סויה"
+      ],
+      "steps": [
+        "מבשלים שעועית 5 דקות ומסננים.",
+        "מקפיצים עם שמן ושום 5 דקות.",
+        "מוסיפים סויה ומגישים."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "שעועית ירוקה בתנור",
+      "summary": "3 מנות · ארוחה מבושלת",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🫘",
+      "isExpress": false,
+      "servings": "3 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": true,
+      "pantryKeys": [
+        "greenbeans",
+        "cheese"
+      ],
+      "ingredients": [
+        "300 גרם שעועית ירוקה",
+        "1 כף שמן זית",
+        "2 כפות גבינה צהובה או מוצרלה מגוררת"
+      ],
+      "steps": [
+        "מערבבים שעועית עם שמן.",
+        "אופים 18 דקות ב-200 מעלות.",
+        "מפזרים גבינה ל-3 הדקות האחרונות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "אדממה כנשנוש",
+      "summary": "הפיצוץ בידיים שומר על הילדים עסוקים – והם אוכלים חלבון וסיבים בלי לשים לב.",
+      "minutes": 10,
+      "difficulty": "קל",
+      "emoji": "🫛",
+      "isExpress": true,
+      "servings": "2-3 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "edamame"
+      ],
+      "ingredients": [
+        "300 גרם אדממה בקפסולות (טרי או קפוא)",
+        "מלח גס"
+      ],
+      "steps": [
+        "מבשלים 5 דקות במים מומלחים.",
+        "מסננים ומפזרים מלח גס.",
+        "אוכלים ביד – פוצצים את הגרעינים מהקליפה."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": "הפיצוץ בידיים שומר על הילדים עסוקים – והם אוכלים חלבון וסיבים בלי לשים לב.",
+      "tipKind": "winning"
+    },
+    {
+      "name": "פודינג צ'יה",
+      "summary": "2 מנות · מתוק",
+      "minutes": 10,
+      "difficulty": "קל",
+      "emoji": "🍪",
+      "isExpress": true,
+      "servings": "2 מנות",
+      "mealType": "מתוקים",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "chia",
+        "milk",
+        "banana"
+      ],
+      "ingredients": [
+        "3 כפות זרעי צ'יה",
+        "1 כוס חלב או משקה סויה",
+        "1/2 בננה מעוכה או 1 כפית מייפל",
+        "קורט וניל"
+      ],
+      "steps": [
+        "מערבבים את כל המרכיבים בצנצנת.",
+        "מקררים שעתיים או לילה.",
+        "מגישים עם פרי חתוך מעל."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "קרקרים עם צ'יה",
+      "summary": "20 קרקרים · ארוחה מבושלת",
+      "minutes": 30,
+      "difficulty": "בינוני",
+      "emoji": "🍘",
+      "isExpress": false,
+      "servings": "20 קרקרים",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "chia",
+        "wholeflour",
+        "oats"
+      ],
+      "ingredients": [
+        "1/2 כוס קמח מלא",
+        "1/2 כוס שיבולת שועל דקה (קוואקר)",
+        "2 כפות זרעי צ'יה",
+        "3 כפות שמן זית",
+        "1/3 כוס מים",
+        "קורט מלח"
+      ],
+      "steps": [
+        "לשים את כל המרכיבים.",
+        "מרדדים דק וחותכים לריבועים.",
+        "אופים 15-18 דקות ב-180 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "לביבות גבינה",
+      "summary": "10 לביבות · ארוחה מבושלת",
+      "minutes": 20,
+      "difficulty": "בינוני",
+      "emoji": "🥞",
+      "isExpress": false,
+      "servings": "10 לביבות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "feta",
+        "egg",
+        "wholeflour"
+      ],
+      "ingredients": [
+        "150 גרם פטה או בולגרית מפורקת",
+        "2 ביצים",
+        "4 כפות קמח מלא",
+        "קורט פלפל שחור"
+      ],
+      "steps": [
+        "מערבבים את כל המרכיבים.",
+        "יוצקים כפות למחבת חמה.",
+        "מטגנים 2-3 דקות מכל צד."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "מאפינס גבינה",
+      "summary": "10 מאפינס · ארוחה מבושלת",
+      "minutes": 25,
+      "difficulty": "בינוני",
+      "emoji": "🧁",
+      "isExpress": false,
+      "servings": "10 מאפינס",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "feta",
+        "cheese",
+        "egg",
+        "wholeflour",
+        "yogurt"
+      ],
+      "ingredients": [
+        "1 גביע יוגורט טבעי",
+        "2 ביצים",
+        "1.5 כוסות קמח מלא",
+        "100 גרם פטה מפורקת",
+        "50 גרם גבינה צהובה או מוצרלה מגוררת",
+        "1 כפית אבקת אפייה"
+      ],
+      "steps": [
+        "מערבבים יוגורט וביצים.",
+        "מוסיפים קמח, אבקת אפייה וגבינות.",
+        "יוצקים לתבנית ואופים 18 דקות ב-180 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    },
+    {
+      "name": "פשטידת גבינה וירקות",
+      "summary": "6 מנות · ארוחה מבושלת",
+      "minutes": 40,
+      "difficulty": "בינוני",
+      "emoji": "🥧",
+      "isExpress": false,
+      "servings": "6 מנות",
+      "mealType": "ארוחות מבושלות",
+      "isGlutenFree": false,
+      "isAllergenFree": false,
+      "isLowCarb": false,
+      "pantryKeys": [
+        "feta",
+        "egg",
+        "zucchini",
+        "carrot",
+        "wholeflour"
+      ],
+      "ingredients": [
+        "1 קישוא מגורר וסחוט",
+        "1 גזר מגורר",
+        "150 גרם פטה או בולגרית מפורקת",
+        "3 ביצים",
+        "1/2 כוס קמח מלא"
+      ],
+      "steps": [
+        "מערבבים את כל המרכיבים.",
+        "יוצקים לתבנית משומנת.",
+        "אופים 30 דקות ב-180 מעלות."
+      ],
+      "serveWith": null,
+      "boost": null,
+      "safety": null,
+      "note": null,
+      "tip": null,
+      "tipKind": null
+    }
+  ],
+  "activities": [
+    {
+      "name": "בלון שלא נוגע ברצפה",
+      "summary": "מנפחים בלון אחד.",
+      "minutes": 15,
+      "category": "מה עושים ביחד",
+      "ageRanges": [
+        "עד גיל 3",
+        "3-6",
+        "6-10"
+      ],
+      "emoji": "🎈",
+      "steps": [
+        "מנפחים בלון אחד.",
+        "סופרים כמה נגיעות בלי נפילה.",
+        "מוסיפים כלל חדש בכל סיבוב – למשל: רק עם יד אחת, רק עם הראש, בלי לזוז מהמקום או בעיניים עצומות."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "תזמורת מטבח",
+      "summary": "אוספים סירים, כפות וקופסאות.",
+      "minutes": 15,
+      "category": "מה עושים ביחד",
+      "ageRanges": [
+        "עד גיל 3",
+        "3-6"
+      ],
+      "emoji": "🥁",
+      "steps": [
+        "אוספים סירים, כפות וקופסאות.",
+        "כל אחד בוחר כלי נגינה.",
+        "מנגנים שיר מוכר בקצב."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "מבצר כריות",
+      "summary": "אוספים כריות, שמיכות וכיסאות.",
+      "minutes": 40,
+      "category": "מה עושים ביחד",
+      "ageRanges": [
+        "עד גיל 3",
+        "3-6",
+        "6-10"
+      ],
+      "emoji": "🏰",
+      "steps": [
+        "אוספים כריות, שמיכות וכיסאות.",
+        "בונים גג יציב יחד.",
+        "נכנסים פנימה עם פנס וספר."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "סיפור בשרשרת",
+      "summary": "מתחילים משפט פותח.",
+      "minutes": 15,
+      "category": "מה עושים ביחד",
+      "ageRanges": [
+        "3-6",
+        "6-10",
+        "11+"
+      ],
+      "emoji": "🎙️",
+      "steps": [
+        "מתחילים משפט פותח.",
+        "כל אחד מוסיף משפט בתורו.",
+        "מקליטים ומשמיעים בסוף."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "מסלול מכשולים בסלון",
+      "summary": "מסמנים תחנות עם רהיטים וכריות.",
+      "minutes": 25,
+      "category": "מה עושים ביחד",
+      "ageRanges": [
+        "עד גיל 3",
+        "3-6"
+      ],
+      "emoji": "🤸",
+      "steps": [
+        "מסמנים תחנות עם רהיטים וכריות.",
+        "עוברים יחד עם סטופר.",
+        "משפרים את הזמן בכל סיבוב."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "מבשלים יחד ארוחת ערב",
+      "summary": "בוחרים מתכון קצר מהאתר.",
+      "minutes": 45,
+      "category": "מה עושים ביחד",
+      "ageRanges": [
+        "3-6",
+        "6-10",
+        "11+"
+      ],
+      "emoji": "👩‍🍳",
+      "steps": [
+        "בוחרים מתכון קצר מהאתר.",
+        "לכל ילד תפקיד אחד.",
+        "מגישים על שולחן ערוך."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "ערב חידונים משפחתי",
+      "summary": "כל אחד מכין חמש שאלות.",
+      "minutes": 30,
+      "category": "מה עושים ביחד",
+      "ageRanges": [
+        "6-10",
+        "11+"
+      ],
+      "emoji": "🎲",
+      "steps": [
+        "כל אחד מכין חמש שאלות.",
+        "מחלקים לשתי קבוצות.",
+        "סופרים נקודות על לוח."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "מפת הבית",
+      "summary": "מודדים חדר בצעדים.",
+      "minutes": 30,
+      "category": "מה עושים ביחד",
+      "ageRanges": [
+        "3-6",
+        "6-10"
+      ],
+      "emoji": "🗺️",
+      "steps": [
+        "מודדים חדר בצעדים.",
+        "משרטטים מפה על דף גדול.",
+        "מסמנים אוצר במקום סודי."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "תיאטרון צלליות",
+      "summary": "מכבים אור ומדליקים פנס על קיר.",
+      "minutes": 25,
+      "category": "מה עושים ביחד",
+      "ageRanges": [
+        "עד גיל 3",
+        "3-6"
+      ],
+      "emoji": "🌑",
+      "steps": [
+        "מכבים אור ומדליקים פנס על קיר.",
+        "מכינים דמויות מקרטון.",
+        "מציגים סיפור קצר."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "יוגה משפחתית",
+      "summary": "פורסים שמיכה על הרצפה.",
+      "minutes": 20,
+      "category": "מה עושים ביחד",
+      "ageRanges": [
+        "3-6",
+        "6-10",
+        "11+"
+      ],
+      "emoji": "🧘",
+      "steps": [
+        "פורסים שמיכה על הרצפה.",
+        "כל אחד ממציא תנוחת חיה.",
+        "מסיימים בדקה של נשימות."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "כביש נייר דבק",
+      "summary": "מדביקים מסלול על הרצפה.",
+      "minutes": 30,
+      "category": "רגע של שקט",
+      "ageRanges": [
+        "עד גיל 3",
+        "3-6"
+      ],
+      "emoji": "🚗",
+      "steps": [
+        "מדביקים מסלול על הרצפה.",
+        "הילד מוביל מכוניות לאורכו.",
+        "מוסיפים תחנות ורמזורים."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "מיון לפי צבעים",
+      "summary": "אוספים חפצים קטנים מהבית.",
+      "minutes": 25,
+      "category": "רגע של שקט",
+      "ageRanges": [
+        "עד גיל 3",
+        "3-6"
+      ],
+      "emoji": "🔢",
+      "steps": [
+        "אוספים חפצים קטנים מהבית.",
+        "מכינים קערה לכל צבע.",
+        "מודדים כמה זמן לוקח למיין."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "קומיקס בשישה ריבועים",
+      "summary": "מקפלים דף לשישה ריבועים.",
+      "minutes": 35,
+      "category": "רגע של שקט",
+      "ageRanges": [
+        "3-6",
+        "6-10",
+        "11+"
+      ],
+      "emoji": "✏️",
+      "steps": [
+        "מקפלים דף לשישה ריבועים.",
+        "מציירים סיפור בלי מילים.",
+        "מוסיפים בועות דיבור בסוף."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "אתגר בנייה עם 30 חלקים",
+      "summary": "סופרים בדיוק 30 חלקים.",
+      "minutes": 30,
+      "category": "רגע של שקט",
+      "ageRanges": [
+        "3-6",
+        "6-10"
+      ],
+      "emoji": "🧱",
+      "steps": [
+        "סופרים בדיוק 30 חלקים.",
+        "בונים גשר שמחזיק ספר.",
+        "מצלמים את התוצאה."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "האזנה לסיפור עם ציור",
+      "summary": "מפעילים סיפור מוקלט.",
+      "minutes": 30,
+      "category": "רגע של שקט",
+      "ageRanges": [
+        "עד גיל 3",
+        "3-6",
+        "6-10"
+      ],
+      "emoji": "📖",
+      "steps": [
+        "מפעילים סיפור מוקלט.",
+        "הילד מצייר את מה שהוא שומע.",
+        "מספרים בסוף מה קרה."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "יומן מדבקות",
+      "summary": "בוחרים מחברת ריקה.",
+      "minutes": 25,
+      "category": "רגע של שקט",
+      "ageRanges": [
+        "3-6",
+        "6-10"
+      ],
+      "emoji": "📓",
+      "steps": [
+        "בוחרים מחברת ריקה.",
+        "מדביקים מדבקה ליום.",
+        "כותבים משפט אחד לצידה."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "פאזל עם טיימר",
+      "summary": "בוחרים פאזל מוכר.",
+      "minutes": 40,
+      "category": "רגע של שקט",
+      "ageRanges": [
+        "3-6",
+        "6-10",
+        "11+"
+      ],
+      "emoji": "🧩",
+      "steps": [
+        "בוחרים פאזל מוכר.",
+        "מפעילים טיימר של 20 דקות.",
+        "מנסים לשבור שיא בפעם הבאה."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "אוריגמי משלוש קיפולים",
+      "summary": "מכינים דפים מרובעים.",
+      "minutes": 25,
+      "category": "רגע של שקט",
+      "ageRanges": [
+        "6-10",
+        "11+"
+      ],
+      "emoji": "📄",
+      "steps": [
+        "מכינים דפים מרובעים.",
+        "מקפלים מטוס, סירה וכובע.",
+        "בודקים איזה מטוס עף רחוק יותר."
+      ],
+      "note": null,
+      "safety": null,
+      "links": [
+        {
+          "label": "איך מקפלים מטוס נייר",
+          "url": "https://www.foldnfly.com/"
+        },
+        {
+          "label": "איך מקפלים סירת נייר",
+          "url": "https://www.origamiway.com/origami-boat.shtml"
+        },
+        {
+          "label": "איך מקפלים כובע מנייר",
+          "url": "https://www.origamiway.com/origami-hat.shtml"
+        }
+      ]
+    },
+    {
+      "name": "קופסת חושים מאורז",
+      "summary": "ממלאים קופסה באורז יבש.",
+      "minutes": 30,
+      "category": "רגע של שקט",
+      "ageRanges": [
+        "עד גיל 3"
+      ],
+      "emoji": "🌾",
+      "steps": [
+        "ממלאים קופסה באורז יבש.",
+        "מטמינים בפנים חפצים קטנים.",
+        "מחפשים עם כף וקערה."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "פינת קריאה עם אוהל",
+      "summary": "תולים סדין מעל שתי כיסאות.",
+      "minutes": 40,
+      "category": "רגע של שקט",
+      "ageRanges": [
+        "3-6",
+        "6-10",
+        "11+"
+      ],
+      "emoji": "📚",
+      "steps": [
+        "תולים סדין מעל שתי כיסאות.",
+        "מכניסים כרית וספרים.",
+        "מציבים כלל: רק לחישות בפנים."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "כתיבה בשפת סתרים",
+      "summary": "ממציאים סמל לכל אות.",
+      "minutes": 30,
+      "category": "רגע של שקט",
+      "ageRanges": [
+        "6-10",
+        "11+"
+      ],
+      "emoji": "🔐",
+      "steps": [
+        "ממציאים סמל לכל אות.",
+        "כותבים מכתב מוצפן.",
+        "משאירים מפתח פענוח להורים."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "מסלול גירים בחצר",
+      "summary": "מציירים מסלול קפיצות.",
+      "minutes": 30,
+      "category": "בחוץ בקטנה",
+      "ageRanges": [
+        "עד גיל 3",
+        "3-6",
+        "6-10"
+      ],
+      "emoji": "🖍️",
+      "steps": [
+        "מציירים מסלול קפיצות.",
+        "כל משבצת מקבלת תנועה.",
+        "עוברים את המסלול הפוך."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "אוסף טבע",
+      "summary": "יוצאים עם שקית קטנה.",
+      "minutes": 20,
+      "category": "בחוץ בקטנה",
+      "ageRanges": [
+        "עד גיל 3",
+        "3-6"
+      ],
+      "emoji": "🍃",
+      "steps": [
+        "יוצאים עם שקית קטנה.",
+        "אוספים חמישה פריטים שונים.",
+        "מסדרים אותם בבית לפי גודל."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "משימות אופניים",
+      "summary": "מכינים רשימת חמש תחנות בשכונה.",
+      "minutes": 45,
+      "category": "בחוץ בקטנה",
+      "ageRanges": [
+        "3-6",
+        "6-10",
+        "11+"
+      ],
+      "emoji": "🚲",
+      "steps": [
+        "מכינים רשימת חמש תחנות בשכונה.",
+        "מגיעים לכל תחנה ומצלמים.",
+        "חוזרים הביתה עם הרשימה מלאה."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "מרוץ שליחים עם מים",
+      "summary": "ממלאים דלי אחד ומניחים ריק בצד השני.",
+      "minutes": 25,
+      "category": "בחוץ בקטנה",
+      "ageRanges": [
+        "עד גיל 3",
+        "3-6",
+        "6-10"
+      ],
+      "emoji": "💦",
+      "steps": [
+        "ממלאים דלי אחד ומניחים ריק בצד השני.",
+        "מעבירים מים בכוס בלי לשפוך.",
+        "מנצח מי שממלא ראשון."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "ציד עננים",
+      "summary": "שוכבים על שמיכה בגינה.",
+      "minutes": 20,
+      "category": "בחוץ בקטנה",
+      "ageRanges": [
+        "עד גיל 3",
+        "3-6",
+        "6-10",
+        "11+"
+      ],
+      "emoji": "☁️",
+      "steps": [
+        "שוכבים על שמיכה בגינה.",
+        "כל אחד מוצא צורה בענן.",
+        "מספרים סיפור על הענן שנבחר."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "ציד צילומים בשכונה",
+      "summary": "מכינים רשימת עשרה נושאים.",
+      "minutes": 40,
+      "category": "בחוץ בקטנה",
+      "ageRanges": [
+        "6-10",
+        "11+"
+      ],
+      "emoji": "💦",
+      "steps": [
+        "מכינים רשימת עשרה נושאים.",
+        "מצלמים בטלפון אחד בלבד.",
+        "בוחרים בבית את שלוש התמונות הכי טובות."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "אולימפיאדת פארק",
+      "summary": "קובעים שלושה מקצים: ריצה, קפיצה, זריקה.",
+      "minutes": 45,
+      "category": "בחוץ בקטנה",
+      "ageRanges": [
+        "3-6",
+        "6-10",
+        "11+"
+      ],
+      "emoji": "🏅",
+      "steps": [
+        "קובעים שלושה מקצים: ריצה, קפיצה, זריקה.",
+        "מודדים תוצאה לכל אחד.",
+        "מחלקים מדליות מנייר."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "הטבעות עלים",
+      "summary": "אוספים עלים בצורות שונות.",
+      "minutes": 25,
+      "category": "בחוץ בקטנה",
+      "ageRanges": [
+        "עד גיל 3",
+        "3-6"
+      ],
+      "emoji": "🍁",
+      "steps": [
+        "אוספים עלים בצורות שונות.",
+        "מניחים דף מעל ומשפשפים בעיפרון.",
+        "תולים את היצירה על המקרר."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "טיול לילה עם פנס",
+      "summary": "יוצאים אחרי החשכה עם פנס אחד.",
+      "minutes": 30,
+      "category": "בחוץ בקטנה",
+      "ageRanges": [
+        "3-6",
+        "6-10",
+        "11+"
+      ],
+      "emoji": "🔦",
+      "steps": [
+        "יוצאים אחרי החשכה עם פנס אחד.",
+        "מחפשים חמישה קולות שונים.",
+        "רושמים מה שמעתם בשובכם."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "פיקניק בעשר דקות",
+      "summary": "אורזים סל: כריכים בלחם מלא, מקלות ירקות עם טחינה, פירות חתוכים, פופקורן ביתי, ביצים קשות, גבינות ובקבוק מים קר.",
+      "minutes": 60,
+      "category": "בחוץ בקטנה",
+      "ageRanges": [
+        "עד גיל 3",
+        "3-6",
+        "6-10"
+      ],
+      "emoji": "🧺",
+      "steps": [
+        "אורזים סל: כריכים בלחם מלא, מקלות ירקות עם טחינה, פירות חתוכים, פופקורן ביתי, ביצים קשות, גבינות ובקבוק מים קר.",
+        "מוסיפים שמיכה, מפית לכל אחד, שקית לאשפה וכדור או פריזבי.",
+        "פורסים שמיכה בפארק הקרוב, אוכלים בנחת ומשחקים משחק כדור אחרי האוכל."
+      ],
+      "note": "ואם אין כוח לצאת – פיקניק על שמיכה בסלון עובד בדיוק אותו דבר. אותו אוכל, אותה שמיכה, בלי נמלים :)",
+      "safety": null,
+      "links": []
+    },
+    {
+      "name": "ציור על אבנים",
+      "summary": "אוספים אבנים חלקות.",
+      "minutes": 35,
+      "category": "בחוץ בקטנה",
+      "ageRanges": [
+        "3-6",
+        "6-10"
+      ],
+      "emoji": "🪨",
+      "steps": [
+        "אוספים אבנים חלקות.",
+        "מציירים עליהן עם טושים.",
+        "מחביאים אותן בפארק למציאה."
+      ],
+      "note": null,
+      "safety": null,
+      "links": []
+    }
+  ]
+}
