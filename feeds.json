@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "updatedAt": "2026-12-18T11:18:20+02:00",
+  "updatedAt": "2026-12-19T10:58:44+02:00",
   "digitaf": [
     {
       "id": "digitaf-5480",
@@ -34,39 +34,6 @@
       "endDate": "2026-12-31T00:00:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/c5e94820a80b4a67814e7640a1c88580.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=14764"
-    },
-    {
-      "id": "digitaf-7998",
-      "title": "צלילים מרפאים- זחילה עד עמידה",
-      "summary": null,
-      "location": null,
-      "price": "חינם (בהרשמה מראש)",
-      "startDate": "2026-12-18T15:45:00+02:00",
-      "endDate": "2026-12-29T10:30:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/612fe3dd9fc94bc58f3557b7d0d96126.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7998"
-    },
-    {
-      "id": "digitaf-8908",
-      "title": "אגדה בצלילים לגילי 2-3",
-      "summary": null,
-      "location": null,
-      "price": "חינם (הרשמה מראש)",
-      "startDate": "2026-12-18T16:30:00+02:00",
-      "endDate": "2026-12-27T17:15:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/d6e05a0de11f43b48c69d308eaf8ed37.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=8908"
-    },
-    {
-      "id": "digitaf-14669",
-      "title": "סיור טבע לקטנטנים - גילי 1.5-3",
-      "summary": null,
-      "location": "ראש ציפור - פארק הצפרות של תל אביב",
-      "price": "25 ₪",
-      "startDate": "2026-12-19T09:30:00+02:00",
-      "endDate": "2026-12-19T09:30:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/5bdff40936d3441f8a0abdaa049208b5.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=14669"
     },
     {
       "id": "digitaf-7528",
@@ -377,6 +344,17 @@
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=3113"
     },
     {
+      "id": "digitaf-7998",
+      "title": "צלילים מרפאים- זחילה עד עמידה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2026-12-22T10:30:00+02:00",
+      "endDate": "2026-12-29T10:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/612fe3dd9fc94bc58f3557b7d0d96126.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7998"
+    },
+    {
       "id": "digitaf-13101",
       "title": "באנו חושך לגרש- זחילה עד עמידה",
       "summary": null,
@@ -562,6 +540,17 @@
       "endDate": "2027-01-07T17:15:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/268a6a8026ee4200a1da772baf213f4c.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7393"
+    },
+    {
+      "id": "digitaf-8908",
+      "title": "אגדה בצלילים לגילי 2-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (הרשמה מראש)",
+      "startDate": "2026-12-22T17:15:00+02:00",
+      "endDate": "2026-12-27T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/d6e05a0de11f43b48c69d308eaf8ed37.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=8908"
     },
     {
       "id": "digitaf-2525",
