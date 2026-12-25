@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "updatedAt": "2026-12-24T11:58:24+02:00",
+  "updatedAt": "2026-12-25T12:02:02+02:00",
   "digitaf": [
     {
       "id": "digitaf-5480",
@@ -34,50 +34,6 @@
       "endDate": "2026-12-31T00:00:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/c5e94820a80b4a67814e7640a1c88580.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=14764"
-    },
-    {
-      "id": "digitaf-14761",
-      "title": "פטריות אחרי הגשם- יצירה לגילי 2-3",
-      "summary": null,
-      "location": null,
-      "price": "חינם (בהרשמה מראש)",
-      "startDate": "2026-12-24T16:30:00+02:00",
-      "endDate": "2026-12-24T17:15:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/67b074a55c6843219fec1e25da51d456.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=14761"
-    },
-    {
-      "id": "digitaf-14790",
-      "title": "מסיבת השינה של הדובים - הליכה עד 2",
-      "summary": null,
-      "location": null,
-      "price": "חינם בהרשמה מראש",
-      "startDate": "2026-12-24T16:30:00+02:00",
-      "endDate": "2026-12-31T08:00:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/28c3aebf8b6544e392e173570ef0dcdb.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=14790"
-    },
-    {
-      "id": "digitaf-8011",
-      "title": "מסיבת השינה של הדובים- גילי 2-3",
-      "summary": null,
-      "location": null,
-      "price": "חינם (בהרשמה מראש)",
-      "startDate": "2026-12-24T17:15:00+02:00",
-      "endDate": "2026-12-30T17:15:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/d6ad7614b8374a2ebad305696f9de39d.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=8011"
-    },
-    {
-      "id": "digitaf-1290",
-      "title": "קורס החייאה ועזרה ראשונה לתינוקות",
-      "summary": null,
-      "location": null,
-      "price": "חינם (בהרשמה מראש)",
-      "startDate": "2026-12-25T09:30:00+02:00",
-      "endDate": "2026-12-29T09:30:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/ab69bd29ea3d430ca9d8935a3e377c15.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=1290"
     },
     {
       "id": "digitaf-5187",
@@ -168,6 +124,17 @@
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=8907"
     },
     {
+      "id": "digitaf-14790",
+      "title": "מסיבת השינה של הדובים - הליכה עד 2",
+      "summary": null,
+      "location": null,
+      "price": "חינם בהרשמה מראש",
+      "startDate": "2026-12-27T16:30:00+02:00",
+      "endDate": "2026-12-30T16:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/28c3aebf8b6544e392e173570ef0dcdb.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=14790"
+    },
+    {
       "id": "digitaf-14769",
       "title": "יוגה חיות - זחילה עד צעדים ראשונים",
       "summary": null,
@@ -177,6 +144,17 @@
       "endDate": "2026-12-31T12:00:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/218aa0aca41140438dce10cf7d8b9c21.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=14769"
+    },
+    {
+      "id": "digitaf-8011",
+      "title": "מסיבת השינה של הדובים- גילי 2-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2026-12-27T17:15:00+02:00",
+      "endDate": "2026-12-30T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/d6ad7614b8374a2ebad305696f9de39d.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=8011"
     },
     {
       "id": "digitaf-8908",
@@ -309,6 +287,17 @@
       "endDate": "2026-12-28T20:30:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/UploadPic/349101c6a2854a238c57230113bea9b5.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7706"
+    },
+    {
+      "id": "digitaf-1290",
+      "title": "קורס החייאה ועזרה ראשונה לתינוקות",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2026-12-29T09:30:00+02:00",
+      "endDate": "2026-12-29T09:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/ab69bd29ea3d430ca9d8935a3e377c15.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=1290"
     },
     {
       "id": "digitaf-3520",
