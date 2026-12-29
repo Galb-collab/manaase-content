@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "updatedAt": "2026-12-28T13:00:16+02:00",
+  "updatedAt": "2026-12-29T12:38:29+02:00",
   "digitaf": [
     {
       "id": "digitaf-5480",
@@ -36,15 +36,15 @@
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=14764"
     },
     {
-      "id": "digitaf-6939",
-      "title": "ממלכת החושים- שלב עמידה עד גיל 2",
+      "id": "digitaf-6287",
+      "title": "שון הארנבון - תיאטרון בובות לגיל 1.5-3",
       "summary": null,
       "location": null,
       "price": "חינם (בהרשמה מראש)",
-      "startDate": "2026-12-28T16:30:00+02:00",
-      "endDate": "2026-12-28T16:30:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/fd041cd3668a4cc4b9c16026993bb8f7.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=6939"
+      "startDate": "2026-12-29T16:30:00+02:00",
+      "endDate": "2027-01-28T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/55451922b26e4822ba8604f716ac7333.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=6287"
     },
     {
       "id": "digitaf-7496",
@@ -52,197 +52,10 @@
       "summary": null,
       "location": null,
       "price": "חינם (בהרשמה מראש)",
-      "startDate": "2026-12-28T16:30:00+02:00",
-      "endDate": "2026-12-31T17:15:00+02:00",
+      "startDate": "2026-12-29T16:30:00+02:00",
+      "endDate": "2027-01-20T17:15:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/fb70d1e1630c4aa98532b19297cfddc4.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7496"
-    },
-    {
-      "id": "digitaf-8011",
-      "title": "מסיבת השינה של הדובים- גילי 2-3",
-      "summary": null,
-      "location": null,
-      "price": "חינם (בהרשמה מראש)",
-      "startDate": "2026-12-28T16:30:00+02:00",
-      "endDate": "2026-12-30T17:15:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/d6ad7614b8374a2ebad305696f9de39d.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=8011"
-    },
-    {
-      "id": "digitaf-10495",
-      "title": "חברים עוזרים לאחרים- גילי 2-3",
-      "summary": null,
-      "location": null,
-      "price": "חינם (בהרשמה מראש)",
-      "startDate": "2026-12-28T16:30:00+02:00",
-      "endDate": "2026-12-28T16:30:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/098b0a5087854224829b13dd231de4de.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=10495"
-    },
-    {
-      "id": "digitaf-6287",
-      "title": "שון הארנבון - תיאטרון בובות לגיל 1.5-3",
-      "summary": null,
-      "location": null,
-      "price": "חינם (בהרשמה מראש)",
-      "startDate": "2026-12-28T17:15:00+02:00",
-      "endDate": "2026-12-29T17:15:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/55451922b26e4822ba8604f716ac7333.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=6287"
-    },
-    {
-      "id": "digitaf-7706",
-      "title": "חשיפה למסכים בגיל הרך",
-      "summary": null,
-      "location": null,
-      "price": "חינם בהרשמה מראש",
-      "startDate": "2026-12-28T20:30:00+02:00",
-      "endDate": "2027-01-26T20:30:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/349101c6a2854a238c57230113bea9b5.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7706"
-    },
-    {
-      "id": "digitaf-1290",
-      "title": "קורס החייאה ועזרה ראשונה לתינוקות",
-      "summary": null,
-      "location": null,
-      "price": "חינם (בהרשמה מראש)",
-      "startDate": "2026-12-29T09:30:00+02:00",
-      "endDate": "2027-01-22T09:30:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/ab69bd29ea3d430ca9d8935a3e377c15.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=1290"
-    },
-    {
-      "id": "digitaf-3520",
-      "title": "חיבוק ושיר עם רן זמיר- לידה עד זחילה",
-      "summary": null,
-      "location": null,
-      "price": "חינם (בהרשמה מראש)",
-      "startDate": "2026-12-29T10:30:00+02:00",
-      "endDate": "2026-12-29T10:30:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/2ee16ddbf38042bf86bd16ccda66b4fe.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=3520"
-    },
-    {
-      "id": "digitaf-2525",
-      "title": "מנגינה ליום חורפי - לידה עד זחילה",
-      "summary": null,
-      "location": null,
-      "price": "חינם (בהרשמה מראש)",
-      "startDate": "2026-12-29T10:30:00+02:00",
-      "endDate": "2026-12-30T11:15:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/e307aac79fb94a2aacfe10d9605389c1.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=2525"
-    },
-    {
-      "id": "digitaf-7998",
-      "title": "צלילים מרפאים- זחילה עד עמידה",
-      "summary": null,
-      "location": null,
-      "price": "חינם (בהרשמה מראש)",
-      "startDate": "2026-12-29T10:30:00+02:00",
-      "endDate": "2026-12-30T11:00:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/612fe3dd9fc94bc58f3557b7d0d96126.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7998"
-    },
-    {
-      "id": "digitaf-8780",
-      "title": "בוקר עם גולי והגיטרה- עמידה עד גיל 2",
-      "summary": null,
-      "location": null,
-      "price": "חינם (הרשמה מראש)",
-      "startDate": "2026-12-29T10:30:00+02:00",
-      "endDate": "2026-12-31T10:30:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/ee310012d3a24463bbf1e7ef1d3d5048.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=8780"
-    },
-    {
-      "id": "digitaf-1919",
-      "title": "דיגיטף: סיור עגלות מודרך בשרונה",
-      "summary": null,
-      "location": null,
-      "price": "חינם (בהרשמה מראש)",
-      "startDate": "2026-12-29T11:00:00+02:00",
-      "endDate": "2026-12-29T12:30:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/d7bc6155edb0428db83c6a13447136b4.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=1919"
-    },
-    {
-      "id": "digitaf-9914",
-      "title": "דיגיטף: סיור מנשאים מודרך בבית ביאליק",
-      "summary": null,
-      "location": "ביאליק 22",
-      "price": "25 ₪ בלבד",
-      "startDate": "2026-12-29T11:00:00+02:00",
-      "endDate": "2027-01-12T11:00:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/29b94235380940e79b04e5d661bc6484.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=9914"
-    },
-    {
-      "id": "digitaf-5073",
-      "title": "פילאטיס לאחר לידה - בריכת גורדון",
-      "summary": null,
-      "location": null,
-      "price": "15 ₪ (במקום 40 ₪)",
-      "startDate": "2026-12-29T11:10:00+02:00",
-      "endDate": "2026-12-29T12:00:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/d945a51f46b74bb399aea9fb8049db78.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=5073"
-    },
-    {
-      "id": "digitaf-7394",
-      "title": "גולי והגיטרה ששרה - שלב זחילה עד עמידה",
-      "summary": null,
-      "location": null,
-      "price": "חינם (בהרשמה מראש)",
-      "startDate": "2026-12-29T11:15:00+02:00",
-      "endDate": "2026-12-30T11:15:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/1156d5fa29694b85bb64c052515bddfc.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7394"
-    },
-    {
-      "id": "digitaf-2523",
-      "title": "חורף מוזיקלי עם קרן והגיטרה",
-      "summary": null,
-      "location": null,
-      "price": "חינם (בהרשמה מראש)",
-      "startDate": "2026-12-29T11:15:00+02:00",
-      "endDate": "2026-12-30T10:30:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/07b6872d7ae94309baab594206ccc083.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=2523"
-    },
-    {
-      "id": "digitaf-7997",
-      "title": "צלילים מרפאים- לידה עד זחילה",
-      "summary": null,
-      "location": null,
-      "price": "חינם (בהרשמה מראש)",
-      "startDate": "2026-12-29T11:15:00+02:00",
-      "endDate": "2026-12-30T11:45:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/644877d89895447fb7eca0cd3299cccd.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7997"
-    },
-    {
-      "id": "digitaf-2199",
-      "title": "משחקיה מודרכת - \"משחקים ביחד\".",
-      "summary": null,
-      "location": null,
-      "price": "חינם בהרשמה מראש",
-      "startDate": "2026-12-29T11:30:00+02:00",
-      "endDate": "2027-01-26T11:00:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/a0a39ed3704740a48f1dd89229f67136.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=2199"
-    },
-    {
-      "id": "digitaf-4683",
-      "title": "השירים, המשחקים - שלב זחילה עד עמידה",
-      "summary": null,
-      "location": null,
-      "price": "חינם (בהרשמה מראש)",
-      "startDate": "2026-12-29T11:45:00+02:00",
-      "endDate": "2026-12-29T11:45:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/6a1fd32b089841a3b3b251ab8841a5c4.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=4683"
     },
     {
       "id": "digitaf-5720",
@@ -251,7 +64,7 @@
       "location": null,
       "price": "חינם (בהרשמה מראש)",
       "startDate": "2026-12-29T16:30:00+02:00",
-      "endDate": "2026-12-30T17:15:00+02:00",
+      "endDate": "2027-01-13T17:15:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/UploadPic/81ffe424538248fe9c6d5b38dcd7a10c.png?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=5720"
     },
@@ -276,17 +89,6 @@
       "endDate": "2026-12-29T16:30:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/6b0fe34faf6d4006b8b7c2c2cc5c86cd.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=9589"
-    },
-    {
-      "id": "digitaf-14790",
-      "title": "מסיבת השינה של הדובים - הליכה עד 2",
-      "summary": null,
-      "location": null,
-      "price": "חינם בהרשמה מראש",
-      "startDate": "2026-12-29T16:30:00+02:00",
-      "endDate": "2026-12-30T16:30:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/28c3aebf8b6544e392e173570ef0dcdb.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=14790"
     },
     {
       "id": "digitaf-7791",
@@ -339,9 +141,42 @@
       "location": null,
       "price": "חינם (בהרשמה מראש)",
       "startDate": "2026-12-30T10:30:00+02:00",
-      "endDate": "2026-12-30T10:30:00+02:00",
+      "endDate": "2027-01-27T10:30:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/3b7e137afd5d44cb9d381b8c6b080b86.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=4492"
+    },
+    {
+      "id": "digitaf-2523",
+      "title": "חורף מוזיקלי עם קרן והגיטרה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2026-12-30T10:30:00+02:00",
+      "endDate": "2027-01-18T16:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/07b6872d7ae94309baab594206ccc083.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=2523"
+    },
+    {
+      "id": "digitaf-8780",
+      "title": "בוקר עם גולי והגיטרה- עמידה עד גיל 2",
+      "summary": null,
+      "location": null,
+      "price": "חינם (הרשמה מראש)",
+      "startDate": "2026-12-30T10:30:00+02:00",
+      "endDate": "2027-01-05T10:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/ee310012d3a24463bbf1e7ef1d3d5048.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=8780"
+    },
+    {
+      "id": "digitaf-7998",
+      "title": "צלילים מרפאים- זחילה עד עמידה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2026-12-30T11:00:00+02:00",
+      "endDate": "2027-01-27T11:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/612fe3dd9fc94bc58f3557b7d0d96126.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7998"
     },
     {
       "id": "digitaf-7049",
@@ -350,9 +185,31 @@
       "location": null,
       "price": "חינם (בהרשמה מראש)",
       "startDate": "2026-12-30T11:15:00+02:00",
-      "endDate": "2026-12-30T11:15:00+02:00",
+      "endDate": "2027-01-27T11:15:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/70bc5fe06e554ce8826e7853fd4c0d6e.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7049"
+    },
+    {
+      "id": "digitaf-7394",
+      "title": "גולי והגיטרה ששרה - שלב זחילה עד עמידה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2026-12-30T11:15:00+02:00",
+      "endDate": "2027-01-05T11:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/1156d5fa29694b85bb64c052515bddfc.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7394"
+    },
+    {
+      "id": "digitaf-2525",
+      "title": "מנגינה ליום חורפי - לידה עד זחילה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2026-12-30T11:15:00+02:00",
+      "endDate": "2026-12-30T11:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/e307aac79fb94a2aacfe10d9605389c1.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=2525"
     },
     {
       "id": "digitaf-1776",
@@ -361,9 +218,20 @@
       "location": null,
       "price": "חינם (בהרשמה מראש)",
       "startDate": "2026-12-30T11:30:00+02:00",
-      "endDate": "2026-12-30T11:30:00+02:00",
+      "endDate": "2027-01-27T11:30:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/0adaebe6fd3540659e9d72bec4e4b4bf.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=1776"
+    },
+    {
+      "id": "digitaf-7997",
+      "title": "צלילים מרפאים- לידה עד זחילה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2026-12-30T11:45:00+02:00",
+      "endDate": "2027-01-27T10:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/644877d89895447fb7eca0cd3299cccd.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7997"
     },
     {
       "id": "digitaf-8907",
@@ -383,9 +251,31 @@
       "location": null,
       "price": "חינם (בהרשמה מראש)",
       "startDate": "2026-12-30T16:30:00+02:00",
-      "endDate": "2026-12-30T16:30:00+02:00",
+      "endDate": "2027-01-31T17:15:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/UploadPic/7f1d85e125f34524b047f8266217382a.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=9836"
+    },
+    {
+      "id": "digitaf-14790",
+      "title": "מסיבת השינה של הדובים - הליכה עד 2",
+      "summary": null,
+      "location": null,
+      "price": "חינם בהרשמה מראש",
+      "startDate": "2026-12-30T16:30:00+02:00",
+      "endDate": "2027-01-11T16:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/28c3aebf8b6544e392e173570ef0dcdb.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=14790"
+    },
+    {
+      "id": "digitaf-8011",
+      "title": "מסיבת השינה של הדובים- גילי 2-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2026-12-30T17:15:00+02:00",
+      "endDate": "2027-01-13T16:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/d6ad7614b8374a2ebad305696f9de39d.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=8011"
     },
     {
       "id": "digitaf-8012",
@@ -394,7 +284,7 @@
       "location": null,
       "price": "חינם (בהרשמה מראש)",
       "startDate": "2026-12-30T17:30:00+02:00",
-      "endDate": "2026-12-30T17:30:00+02:00",
+      "endDate": "2027-01-18T17:15:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/ccd1f0d31f2d4929bb05cf54c3e7d4f2.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=8012"
     },
@@ -432,13 +322,24 @@
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=6802"
     },
     {
+      "id": "digitaf-8005",
+      "title": "צלילים ותנועות- חודשיים עד התהפכות",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2026-12-31T10:00:00+02:00",
+      "endDate": "2026-12-31T10:00:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/ed652968408e431dbc58c41311774cb5.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=8005"
+    },
+    {
       "id": "digitaf-3113",
       "title": "איך עושה סיפור? זחילה עד עמידה",
       "summary": null,
       "location": null,
       "price": "חינם (בהרשמה מראש)",
       "startDate": "2026-12-31T10:30:00+02:00",
-      "endDate": "2026-12-31T10:30:00+02:00",
+      "endDate": "2027-01-28T10:15:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/a2c3dd888c874756bc0551eadfa4881f.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=3113"
     },
@@ -460,7 +361,7 @@
       "location": null,
       "price": "חינם (בהרשמה מראש)",
       "startDate": "2026-12-31T11:15:00+02:00",
-      "endDate": "2026-12-31T11:15:00+02:00",
+      "endDate": "2027-01-28T09:30:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/3c7f5a0cc96c400495887f001f5f2f97.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=3112"
     },
@@ -493,7 +394,7 @@
       "location": null,
       "price": "חינם (בהרשמה מראש)",
       "startDate": "2026-12-31T16:30:00+02:00",
-      "endDate": "2026-12-31T16:30:00+02:00",
+      "endDate": "2027-01-17T10:30:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/d43bedcdb0f54a229da50edd12bc1236.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=12676"
     },
@@ -515,9 +416,31 @@
       "location": null,
       "price": "חינם (בהרשמה מראש)",
       "startDate": "2026-12-31T17:15:00+02:00",
-      "endDate": "2026-12-31T17:15:00+02:00",
+      "endDate": "2027-01-14T17:15:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/18eeccd7abfe4f46b856948a0f036632.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=9837"
+    },
+    {
+      "id": "digitaf-7177",
+      "title": "איך לצלם בסמארטפון? הורי דיגיטף",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-03T09:30:00+02:00",
+      "endDate": "2027-01-26T10:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/934546d33bc54c1fb033df013a6bc6a0.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7177"
+    },
+    {
+      "id": "digitaf-1919",
+      "title": "דיגיטף: סיור עגלות מודרך בשרונה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-03T11:00:00+02:00",
+      "endDate": "2027-01-03T12:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/d7bc6155edb0428db83c6a13447136b4.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=1919"
     },
     {
       "id": "digitaf-1444",
@@ -542,6 +465,171 @@
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=1565"
     },
     {
+      "id": "digitaf-4394",
+      "title": "מוזיקה זה כל העניין - זחילה עד עמידה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-03T16:30:00+02:00",
+      "endDate": "2027-01-14T16:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/1b7c5ce1ad4d4c6697579d7d526b1634.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=4394"
+    },
+    {
+      "id": "digitaf-5851",
+      "title": "טיול של זחל - גיל 1.5-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-03T16:30:00+02:00",
+      "endDate": "2027-01-03T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/58d5e5cd766f4cf78c31d0eb7a69777c.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=5851"
+    },
+    {
+      "id": "digitaf-8019",
+      "title": "רותי בארץ החלומות- שביל החברים- הליכה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-03T16:30:00+02:00",
+      "endDate": "2027-01-27T16:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/a4fbc5b27a294e3392e5c1faac0ff85c.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=8019"
+    },
+    {
+      "id": "digitaf-11334",
+      "title": "שבלול יוצא לטיול- הליכה עד גיל 3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-03T16:30:00+02:00",
+      "endDate": "2027-01-03T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/e0aec1fc136f42b486d49f699c5db456.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=11334"
+    },
+    {
+      "id": "digitaf-14067",
+      "title": "הופ הענק - שעת סיפור לגילי 3-2",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-03T16:30:00+02:00",
+      "endDate": "2027-01-03T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/d87a0848379b4cf698c1d4df75bb5da4.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=14067"
+    },
+    {
+      "id": "digitaf-2000",
+      "title": "רכבת הצעצועים- גילי 2-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-03T17:15:00+02:00",
+      "endDate": "2027-01-14T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/1eca08e7e5e94962889edaceced13979.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=2000"
+    },
+    {
+      "id": "digitaf-10011",
+      "title": "רותי בארץ החלומות- שביל החברים 2-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-03T17:15:00+02:00",
+      "endDate": "2027-01-27T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/cf085792c9034862b8aa70512f12e053.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=10011"
+    },
+    {
+      "id": "digitaf-4683",
+      "title": "השירים, המשחקים - שלב זחילה עד עמידה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-04T10:30:00+02:00",
+      "endDate": "2027-01-26T10:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/6a1fd32b089841a3b3b251ab8841a5c4.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=4683"
+    },
+    {
+      "id": "digitaf-8167",
+      "title": "תיפוף על הגוף - לידה עד זחילה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-04T10:30:00+02:00",
+      "endDate": "2027-01-28T10:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/c5c35a6a78ac4dac998fc207e8509375.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=8167"
+    },
+    {
+      "id": "digitaf-8168",
+      "title": "תיפוף על הגוף - זחילה עד עמידה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-04T11:15:00+02:00",
+      "endDate": "2027-01-28T11:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/f7fe8b5f9d054c9aa9e42dcff24ac044.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=8168"
+    },
+    {
+      "id": "digitaf-4681",
+      "title": "פלא של ירח - 1.5-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-04T16:30:00+02:00",
+      "endDate": "2027-01-04T16:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/f0be0f1ee2194c69a7ad950203900947.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=4681"
+    },
+    {
+      "id": "digitaf-4184",
+      "title": "ארנבון ובלון- גילי 2-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-04T16:30:00+02:00",
+      "endDate": "2027-01-04T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/515a1a319c6f4cce87dbeb53db60a443.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=4184"
+    },
+    {
+      "id": "digitaf-5847",
+      "title": "קול הסיפור עם ישראל והגיטרה גילי 1.5-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-04T16:30:00+02:00",
+      "endDate": "2027-01-27T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/b0f3c13ef57d402ca11d7ba7d17867a2.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=5847"
+    },
+    {
+      "id": "digitaf-12531",
+      "title": "יש לי שאלה! - שעת סיפור לגילי 1.5-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-04T16:30:00+02:00",
+      "endDate": "2027-01-27T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/ec9e787dfffa400e83d26d445604fcd5.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=12531"
+    },
+    {
+      "id": "digitaf-14761",
+      "title": "פטריות אחרי הגשם- יצירה לגילי 2-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-04T16:30:00+02:00",
+      "endDate": "2027-01-28T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/67b074a55c6843219fec1e25da51d456.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=14761"
+    },
+    {
       "id": "digitaf-1524",
       "title": "סדנת שיקום רצפת אגן בשילוב פילאטיס",
       "summary": null,
@@ -551,6 +639,28 @@
       "endDate": "2027-01-05T16:30:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/UploadPic/321934753b19401383cc22cd176e3eb3.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=1524"
+    },
+    {
+      "id": "digitaf-3520",
+      "title": "חיבוק ושיר עם רן זמיר- לידה עד זחילה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-05T10:30:00+02:00",
+      "endDate": "2027-01-27T11:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/2ee16ddbf38042bf86bd16ccda66b4fe.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=3520"
+    },
+    {
+      "id": "digitaf-5073",
+      "title": "פילאטיס לאחר לידה - בריכת גורדון",
+      "summary": null,
+      "location": null,
+      "price": "15 ₪ (במקום 40 ₪)",
+      "startDate": "2027-01-05T11:10:00+02:00",
+      "endDate": "2027-01-26T12:00:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/d945a51f46b74bb399aea9fb8049db78.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=5073"
     },
     {
       "id": "digitaf-4512",
@@ -564,6 +674,39 @@
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=4512"
     },
     {
+      "id": "digitaf-2451",
+      "title": "חורף חם וגשם גם - לגילי 2-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-05T16:30:00+02:00",
+      "endDate": "2027-01-25T16:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/b74ed7d3515b4d63b7c237ec26ddcd91.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=2451"
+    },
+    {
+      "id": "digitaf-11870",
+      "title": "תנועה לקטנטנים- לידה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-05T16:30:00+02:00",
+      "endDate": "2027-01-28T10:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/b1fa176f9c454c778350889eb1c74f35.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=11870"
+    },
+    {
+      "id": "digitaf-11871",
+      "title": "תנועה למתחילים- לידה עד זחילה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-05T17:15:00+02:00",
+      "endDate": "2027-01-28T11:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/923ff0f135e945238248c18c3f24225f.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=11871"
+    },
+    {
       "id": "digitaf-2491",
       "title": "התפתחות השפה מלידה עד 6 חודשים",
       "summary": null,
@@ -575,6 +718,28 @@
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=2491"
     },
     {
+      "id": "digitaf-1679",
+      "title": "כרמל מטיילת בזמן - זחילה עד עמידה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-06T10:30:00+02:00",
+      "endDate": "2027-01-18T10:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/f7f0ae9de56c44f79541b3feef897ebc.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=1679"
+    },
+    {
+      "id": "digitaf-2244",
+      "title": "נעלי בית חמימות- יצירה להורי דיגיטף",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-06T10:30:00+02:00",
+      "endDate": "2027-01-25T11:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/300f90bef83846a89213e0f088357c33.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=2244"
+    },
+    {
       "id": "digitaf-1462",
       "title": "עיסוי תינוקות - מגיל חודש עד זחילה.",
       "summary": null,
@@ -584,6 +749,28 @@
       "endDate": "2027-01-19T12:15:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/UploadPic/bddea6bac8cc4acbb675f4432f377f4f.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=1462"
+    },
+    {
+      "id": "digitaf-14286",
+      "title": "פילאטיס לאחר לידה- ביכורי העתים",
+      "summary": null,
+      "location": "מרכז ביכורי העתים",
+      "price": "20 ₪ (במקום 55 ₪)",
+      "startDate": "2027-01-06T11:00:00+02:00",
+      "endDate": "2027-01-06T11:00:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/102be117fa5f43c29a4aef64a66dd98f.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=14286"
+    },
+    {
+      "id": "digitaf-1680",
+      "title": "כרמל מטיילת בזמן - הליכה עד גיל 3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-06T11:15:00+02:00",
+      "endDate": "2027-01-12T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/86382b2f627c44a88a8d067f179050f6.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=1680"
     },
     {
       "id": "digitaf-5677",
@@ -630,6 +817,39 @@
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=1464"
     },
     {
+      "id": "digitaf-7528",
+      "title": "קול הסיפורים עם ישראל והגיטרה- זחילה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-06T16:30:00+02:00",
+      "endDate": "2027-01-27T16:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/ae9fa097498849e39f7050e689953a7a.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7528"
+    },
+    {
+      "id": "digitaf-3114",
+      "title": "איך עושה סיפור? הליכה עד גיל 3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-06T17:15:00+02:00",
+      "endDate": "2027-01-25T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/81c819a5804b45a0bfe28a443fc16277.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=3114"
+    },
+    {
+      "id": "digitaf-1290",
+      "title": "קורס החייאה ועזרה ראשונה לתינוקות",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-07T10:00:00+02:00",
+      "endDate": "2027-01-18T09:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/ab69bd29ea3d430ca9d8935a3e377c15.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=1290"
+    },
+    {
       "id": "digitaf-1463",
       "title": "יוגה לשלב זחילה",
       "summary": null,
@@ -639,6 +859,17 @@
       "endDate": "2027-01-07T12:00:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/UploadPic/19c23a160503439e8d3aea838ee4b8e6.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=1463"
+    },
+    {
+      "id": "digitaf-7490",
+      "title": "שירים וחיוכים עם אורן - זחילה עד עמידה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-07T16:30:00+02:00",
+      "endDate": "2027-01-20T16:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/69bb8a97654c4dc3b93b87d7527d079f.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7490"
     },
     {
       "id": "digitaf-14593",
@@ -658,20 +889,31 @@
       "location": null,
       "price": "חינם (בהרשמה מראש)",
       "startDate": "2027-01-07T17:15:00+02:00",
-      "endDate": "2027-01-07T17:15:00+02:00",
+      "endDate": "2027-01-21T17:15:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/268a6a8026ee4200a1da772baf213f4c.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7393"
     },
     {
-      "id": "digitaf-14756",
-      "title": "הטבת דיגיטף לבוקר לאמהות שבדרך",
+      "id": "digitaf-8908",
+      "title": "אגדה בצלילים לגילי 2-3",
       "summary": null,
-      "location": "​",
-      "price": "70 ₪ (במקום 100 ₪)",
-      "startDate": "2027-01-08T08:30:00+02:00",
-      "endDate": "2027-01-08T08:30:00+02:00",
-      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/e52c6f4aebdc4136897e5cfa5d0ddb3d.jpg?RenditionID=9",
-      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=14756"
+      "location": null,
+      "price": "חינם (הרשמה מראש)",
+      "startDate": "2027-01-07T17:15:00+02:00",
+      "endDate": "2027-01-26T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/d6e05a0de11f43b48c69d308eaf8ed37.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=8908"
+    },
+    {
+      "id": "digitaf-13412",
+      "title": "חגיגת ט\"ו בשבט עם אורן- הליכה עד 3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-07T17:15:00+02:00",
+      "endDate": "2027-01-07T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/71dafce1d43c49688878ba6a93bb2397.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=13412"
     },
     {
       "id": "digitaf-14669",
@@ -683,6 +925,138 @@
       "endDate": "2027-01-30T09:30:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/5bdff40936d3441f8a0abdaa049208b5.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=14669"
+    },
+    {
+      "id": "digitaf-9522",
+      "title": "סיפור של חורף- שלב זחילה עד עמידה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-10T16:30:00+02:00",
+      "endDate": "2027-01-26T16:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/56ebd58d033c46a0afe7d7c2ff177e2c.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=9522"
+    },
+    {
+      "id": "digitaf-14769",
+      "title": "יוגה חיות - זחילה עד צעדים ראשונים",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-10T16:30:00+02:00",
+      "endDate": "2027-01-28T16:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/218aa0aca41140438dce10cf7d8b9c21.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=14769"
+    },
+    {
+      "id": "digitaf-7489",
+      "title": "אורן והגיטרה - שרים יחד - הליכה עד 3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-10T17:15:00+02:00",
+      "endDate": "2027-01-20T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/baf3d19e4bb54e389406e0732ba5d9fc.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7489"
+    },
+    {
+      "id": "digitaf-7491",
+      "title": "רותי בארץ החלומות - הבית שלי- 2-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-10T17:15:00+02:00",
+      "endDate": "2027-01-10T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/87a629255ce9408db8e5002c16d19bd2.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7491"
+    },
+    {
+      "id": "digitaf-6228",
+      "title": "סיפור של חורף - הליכה עד 3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-10T17:15:00+02:00",
+      "endDate": "2027-01-26T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/cc63d6062f714ddfbc02c79b42cef6e7.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=6228"
+    },
+    {
+      "id": "digitaf-11875",
+      "title": "נהנים בתנועה- הליכה עד גיל 2",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-10T17:15:00+02:00",
+      "endDate": "2027-01-21T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/e015aabddf2d4f7cb0a0492862088892.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=11875"
+    },
+    {
+      "id": "digitaf-14770",
+      "title": "יוגה חיות להורים וקטנטנים 1.5-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-10T17:15:00+02:00",
+      "endDate": "2027-01-28T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/7896e73d82494f8f85a30f04a97f5e31.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=14770"
+    },
+    {
+      "id": "digitaf-2199",
+      "title": "משחקיה מודרכת - \"משחקים ביחד\".",
+      "summary": null,
+      "location": null,
+      "price": "חינם בהרשמה מראש",
+      "startDate": "2027-01-11T10:00:00+02:00",
+      "endDate": "2027-01-26T11:00:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/a0a39ed3704740a48f1dd89229f67136.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=2199"
+    },
+    {
+      "id": "digitaf-2604",
+      "title": "הכנת תאטרון בובות גרביים - הורי דיגיטף",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-11T10:30:00+02:00",
+      "endDate": "2027-01-18T11:00:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/f2789902ff514d6194a3dfa8af52950b.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=2604"
+    },
+    {
+      "id": "digitaf-10238",
+      "title": "חוות החיות של דורון- עמידה עד גיל 2",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-11T10:30:00+02:00",
+      "endDate": "2027-01-11T10:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/57c84009465f4616bfd89bb2d597f1be.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=10238"
+    },
+    {
+      "id": "digitaf-6863",
+      "title": "התנועה הראשונה שלי-חודשיים עד התהפכות",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-11T13:00:00+02:00",
+      "endDate": "2027-01-11T13:00:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/df9498082cb4467b8e8effa8b8e1029d.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=6863"
+    },
+    {
+      "id": "digitaf-4115",
+      "title": "עכבר העיר ועכבר הכפר לגיל 2-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-11T16:30:00+02:00",
+      "endDate": "2027-01-12T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/bbf6853a72984a7c8b663f23b296fc82.png?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=4115"
     },
     {
       "id": "digitaf-2492",
@@ -707,6 +1081,17 @@
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=2823"
     },
     {
+      "id": "digitaf-9914",
+      "title": "דיגיטף: סיור מנשאים מודרך בבית ביאליק",
+      "summary": null,
+      "location": "ביאליק 22",
+      "price": "25 ₪ בלבד",
+      "startDate": "2027-01-12T11:00:00+02:00",
+      "endDate": "2027-01-12T11:00:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/29b94235380940e79b04e5d661bc6484.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=9914"
+    },
+    {
       "id": "digitaf-11035",
       "title": "סדנת ציור תינוקות במוזיאון נחום גוטמן",
       "summary": null,
@@ -716,6 +1101,17 @@
       "endDate": "2027-01-12T12:00:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/c433453aabe0404d9f2443dd6d126a88.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=11035"
+    },
+    {
+      "id": "digitaf-7392",
+      "title": "משחקי מסלול עם מושפיט- גילי 1.5-2",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-12T16:30:00+02:00",
+      "endDate": "2027-01-12T16:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/14ac48f87f8a42aab54c1f5922406ffe.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7392"
     },
     {
       "id": "digitaf-12253",
@@ -729,6 +1125,17 @@
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=12253"
     },
     {
+      "id": "digitaf-7611",
+      "title": "לואי התרנגול- עמידה עד 2",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-13T10:30:00+02:00",
+      "endDate": "2027-01-13T10:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/040442d193fd47b5ac026ab541533ec9.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7611"
+    },
+    {
       "id": "digitaf-11022",
       "title": "דיגיטף: סיור עגלות מודרך במוזיאון הטבע",
       "summary": null,
@@ -738,6 +1145,105 @@
       "endDate": "2027-01-13T11:00:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/f7d6f0a26f504c26a2d6fc169d033759.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=11022"
+    },
+    {
+      "id": "digitaf-4116",
+      "title": "כלבלב מחפש חברים- גילי 1.5-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-13T16:30:00+02:00",
+      "endDate": "2027-01-13T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/66eb774a4485442a8a8080828c318fe9.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=4116"
+    },
+    {
+      "id": "digitaf-14462",
+      "title": "טיול עם ארנב - זחילה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-13T16:30:00+02:00",
+      "endDate": "2027-01-13T16:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/d44b58974de04a2da6dec2cefd37022b.jpeg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=14462"
+    },
+    {
+      "id": "digitaf-3404",
+      "title": "במשחק ובשיר עם רן זמיר- שלב זחילה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-14T10:30:00+02:00",
+      "endDate": "2027-01-27T10:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/aa382687db6a45f281628f55e30ceb52.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=3404"
+    },
+    {
+      "id": "digitaf-5187",
+      "title": "נשיקות ודגדוגים - זחילה עד עמידה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-17T10:30:00+02:00",
+      "endDate": "2027-01-25T11:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/155880529e784baeae4645d99383e130.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=5187"
+    },
+    {
+      "id": "digitaf-1781",
+      "title": "ספר רך לבייבי -יצירה להורי דיגיטף",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-17T10:30:00+02:00",
+      "endDate": "2027-01-17T10:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/5eae86b5a6434742a89ea96d641973cb.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=1781"
+    },
+    {
+      "id": "digitaf-7666",
+      "title": "חיבוק ומנגינה- לידה עד זחילה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-17T11:15:00+02:00",
+      "endDate": "2027-01-25T10:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/1fe252b3ab304ab09101fa10487db73d.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7666"
+    },
+    {
+      "id": "digitaf-3619",
+      "title": "חברים ושבלול יוצאים לטיול גילי 2-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-17T16:30:00+02:00",
+      "endDate": "2027-01-17T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/03379bad9201403d97179e1b96b732e5.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=3619"
+    },
+    {
+      "id": "digitaf-9590",
+      "title": "ההפתעה של חולי החולד- הליכה עד גיל 3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-17T16:30:00+02:00",
+      "endDate": "2027-01-31T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/688256d6b61b4d548fb363a895fea47a.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=9590"
+    },
+    {
+      "id": "digitaf-8854",
+      "title": "אגדה בצליל- שלב הליכה עד גיל 2",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-17T17:00:00+02:00",
+      "endDate": "2027-01-19T16:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/e6ffd7c69b6d4d20831de6ac1bf2a084.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=8854"
     },
     {
       "id": "digitaf-13386",
@@ -773,6 +1279,39 @@
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=12373"
     },
     {
+      "id": "digitaf-14940",
+      "title": "סרט עם הבייבי - פגוש את הכלה",
+      "summary": null,
+      "location": "​",
+      "price": "25 ₪ (במקום 43 ₪)",
+      "startDate": "2027-01-18T11:00:00+02:00",
+      "endDate": "2027-01-18T11:00:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/95395ba58fa94e65b9c62691a1c17527.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=14940"
+    },
+    {
+      "id": "digitaf-2825",
+      "title": "בגינה שלי- שעת סיפור לגילי 1.5-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-18T17:15:00+02:00",
+      "endDate": "2027-01-18T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/94d5a8990d054e58a35ce20ffdcaf4b7.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=2825"
+    },
+    {
+      "id": "digitaf-2288",
+      "title": "מנגינה לסתיו - זחילה עד עמידה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-19T10:30:00+02:00",
+      "endDate": "2027-01-19T10:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/7f10ec27ec2941f6bd6677bd4e7a3ed5.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=2288"
+    },
+    {
       "id": "digitaf-11023",
       "title": "דיגיטף: סיור מנשאים בנחום גוטמן לאמנות",
       "summary": null,
@@ -782,6 +1321,28 @@
       "endDate": "2027-01-19T12:00:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/36d0fa1e59b5424fb4cdb05b0e472276.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=11023"
+    },
+    {
+      "id": "digitaf-11061",
+      "title": "ניקו הכריש מחפש חברים-הליכה עד 2",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-19T16:30:00+02:00",
+      "endDate": "2027-01-19T16:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/2581553413764e3087f1491529e72b83.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=11061"
+    },
+    {
+      "id": "digitaf-5640",
+      "title": "ניקו הכריש מחפש חברים- גילי 2-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-19T17:15:00+02:00",
+      "endDate": "2027-01-19T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/071030111aee4ee788f925625b49b8d5.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=5640"
     },
     {
       "id": "digitaf-13385",
@@ -817,6 +1378,17 @@
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=3221"
     },
     {
+      "id": "digitaf-12685",
+      "title": "דיגיטף: סיור עגלות מאחורי הקלעים-קאמרי",
+      "summary": null,
+      "location": null,
+      "price": "חינם בהרשמה מראש",
+      "startDate": "2027-01-20T11:00:00+02:00",
+      "endDate": "2027-01-20T12:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/91c3734ca72a4a3292a68c5b4a3e5af9.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=12685"
+    },
+    {
       "id": "digitaf-3222",
       "title": "מפגש התפתחות המשחק מלידה עד זחילה",
       "summary": null,
@@ -826,6 +1398,61 @@
       "endDate": "2027-01-20T11:15:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/UploadPic/7d85016e0bca4efba9ca0c1f6cd23be8.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=3222"
+    },
+    {
+      "id": "digitaf-4690",
+      "title": "צפי הצפרדע בטיול מיוחד - גיל 1.5-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-20T16:30:00+02:00",
+      "endDate": "2027-01-21T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/fc2399bef9764fd4865c5c59b60e6551.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=4690"
+    },
+    {
+      "id": "digitaf-8238",
+      "title": "היפה היי- היפופוטמית מעולם אחר 2-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-20T16:30:00+02:00",
+      "endDate": "2027-01-20T16:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/5fc3af3a4bac4346a5f44278ba58bfca.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=8238"
+    },
+    {
+      "id": "digitaf-6232",
+      "title": "יום הולדת לאילן - 2-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-20T16:30:00+02:00",
+      "endDate": "2027-01-20T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/ca4e08dc463d406c8187374e9bca79aa.png?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=6232"
+    },
+    {
+      "id": "digitaf-6939",
+      "title": "ממלכת החושים- שלב עמידה עד גיל 2",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-21T10:30:00+02:00",
+      "endDate": "2027-01-21T10:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/fd041cd3668a4cc4b9c16026993bb8f7.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=6939"
+    },
+    {
+      "id": "digitaf-6229",
+      "title": "העץ שאני- תיאטרון בובות לגיל 2-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-21T11:15:00+02:00",
+      "endDate": "2027-01-21T11:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/91f7c067c9fb4317a2691128f08044a9.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=6229"
     },
     {
       "id": "digitaf-12168",
@@ -839,6 +1466,17 @@
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=12168"
     },
     {
+      "id": "digitaf-9491",
+      "title": "ההורה שאני- מעגל שיח על החוויה ההורית",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-25T10:30:00+02:00",
+      "endDate": "2027-01-25T10:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/49591fb384b1423eb67855e85eae3b43.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=9491"
+    },
+    {
       "id": "digitaf-4073",
       "title": "מעגל הורים- סדנה ייחודית לאבות",
       "summary": null,
@@ -850,6 +1488,83 @@
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=4073"
     },
     {
+      "id": "digitaf-6866",
+      "title": "שרשרת דגלונים לבייבי - יצירה להורים",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-26T10:00:00+02:00",
+      "endDate": "2027-01-26T11:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/41838ed905aa401c952afa9535e80d1e.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=6866"
+    },
+    {
+      "id": "digitaf-8236",
+      "title": "משפחה של כלי נגינה- זחילה עד עמידה",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-26T10:30:00+02:00",
+      "endDate": "2027-01-26T16:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/9c4c9a143273412d9fea087150ed1d8b.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=8236"
+    },
+    {
+      "id": "digitaf-2641",
+      "title": "קופיפי ופרפר - גיל 2-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-26T17:15:00+02:00",
+      "endDate": "2027-01-26T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/698bebb23bcd4c349633638d9cafc75c.png?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=2641"
+    },
+    {
+      "id": "digitaf-8235",
+      "title": "משפחה בקצב שלי- הליכה עד 3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-26T17:15:00+02:00",
+      "endDate": "2027-01-26T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/4c16504fdc0b40b9be20831a18544b28.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=8235"
+    },
+    {
+      "id": "digitaf-7706",
+      "title": "חשיפה למסכים בגיל הרך",
+      "summary": null,
+      "location": null,
+      "price": "חינם בהרשמה מראש",
+      "startDate": "2027-01-26T20:30:00+02:00",
+      "endDate": "2027-01-26T20:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/349101c6a2854a238c57230113bea9b5.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=7706"
+    },
+    {
+      "id": "digitaf-2452",
+      "title": "מה זה זה? שעת סיפור לשלב הליכה עד 2",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-27T16:30:00+02:00",
+      "endDate": "2027-01-27T16:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/106f34697c82496aa0bd4776c6c5065e.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=2452"
+    },
+    {
+      "id": "digitaf-9385",
+      "title": "סדנת חזון הורי- מפגש להורי דיגיטף",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-28T10:30:00+02:00",
+      "endDate": "2027-01-28T10:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/ba14fc7d763a49538b948487a3401459.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=9385"
+    },
+    {
       "id": "digitaf-13271",
       "title": "מסע חושי מלידה ועד 4 חודשים",
       "summary": null,
@@ -859,6 +1574,39 @@
       "endDate": "2027-01-28T12:00:00+02:00",
       "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/33416afbbd5c468e9ea9a6c1edb6c5d0.jpg?RenditionID=9",
       "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=13271"
+    },
+    {
+      "id": "digitaf-2517",
+      "title": "אריה ועוד חיות",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-31T16:30:00+02:00",
+      "endDate": "2027-01-31T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/UploadPic/5d0f5f3107084f44a6fc0c685f13f2bd.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=2517"
+    },
+    {
+      "id": "digitaf-2830",
+      "title": "פלאי חושים - צעדים ראשונים עד גיל 1.5",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-31T16:30:00+02:00",
+      "endDate": "2027-01-31T16:30:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/c719931367594352a26b38ba971cc09e.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=2830"
+    },
+    {
+      "id": "digitaf-4389",
+      "title": "על קיפודים וחברים לגילי 2-3",
+      "summary": null,
+      "location": null,
+      "price": "חינם (בהרשמה מראש)",
+      "startDate": "2027-01-31T17:15:00+02:00",
+      "endDate": "2027-01-31T17:15:00+02:00",
+      "imageURL": "https://www.tel-aviv.gov.il/BenefitsPic/13496f86d90c407f94549e1cf8aeda3b.jpg?RenditionID=9",
+      "link": "https://www.tel-aviv.gov.il/Pages/MainItemPage.aspx?WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776&ListID=9dd2da03-5c43-462a-b5b2-d087c179b16c&ItemID=4389"
     }
   ],
   "karamel": [
